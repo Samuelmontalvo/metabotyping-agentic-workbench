@@ -123,6 +123,21 @@ class DiscoveryRecommenderTests(unittest.TestCase):
 
         self.assertNotEqual(recommendation.recommendation_class, "excluded")
 
+    def test_undocumented_human_status_is_not_reported_as_a_failed_criterion(self):
+        def recommend(human):
+            publication = PublicationRecord(
+                study_id="S", title="Exercise metabolomics", human=human, exercise=True, metabolomics=True
+            )
+            return build_recommendations([publication], {})[0]
+
+        undocumented, non_human = recommend(None), recommend(False)
+
+        # Neither may be promoted, but only one of them is documented as non-human.
+        self.assertEqual(undocumented.recommendation_class, "excluded")
+        self.assertIn("human (not documented", undocumented.rationale)
+        self.assertEqual(non_human.recommendation_class, "excluded")
+        self.assertNotIn("not documented", non_human.rationale)
+
     def test_required_criteria_change_eligibility(self):
         publication = PublicationRecord(
             study_id="NO-GENETICS",

@@ -79,6 +79,46 @@ committed pilot artifacts and the documented command.
   (`SYN-EXER-NODATA` 0.484 vs 0.33), which the availability-gate proposal in the
   review document addresses and this release does not.
 
+### Fixed — undocumented human status
+
+- **A blank human status was read as documented non-human.** `load_publications`
+  parsed `human` as a two-valued boolean, so a blank, `unknown`, or
+  `not_reported` cell became `False`: the study was reported as
+  `out_of_scope_non_human` and lost its overall score. The scope gate already
+  handled unknown status; the reader never let one through.
+  `PublicationRecord.human` is now three-valued and defaults to unknown.
+- **Both live readers misread the species field.** `scripts/fetch_live_records.py`
+  wrote `false` for a study with no species or with human plus another organism.
+  The Metabolomics Workbench adapter looked for the word "human" anywhere in the
+  record, so mouse studies titled "inoculated with human microbiota" were scored
+  as human. Both now use `species.human_status_from_species`: human when every
+  listed species is human, non-human when none is, otherwise `unknown` for
+  review. Over the 4,499-study local corpus snapshot this changes 87 calls by the
+  fetch script and 119 by the adapter, and the two no longer disagree.
+- The recommender still excludes a study whose human status is undocumented, but
+  says it is not documented instead of reporting a failed criterion. The
+  literature screen marks such a record uncertain and escalates it instead of
+  calling it irrelevant.
+
+No committed fixture or live record had an undocumented status, so no committed
+output changed and the scoring rule set stays at 0.3.0.
+
+### Changed — agent contracts
+
+- **Fifteen agent contracts contradicted or omitted rules the code enforces.**
+  The scope gate, analyte-keyed unit conversions, the gender/sex caveat, and the
+  volcano identity and multiple-testing rules had not reached `.claude/agents`
+  or `.codex/agents`. Both mirrors now state them, along with the full set of
+  benchmark metrics, gene-lane retrieval states, literature evidence tiers, and
+  missing-lane kinds. The two deprecated aliases follow their canonical roles.
+- **The agent gate could not see those gaps.** It scores headings and guardrail
+  words, so every manifest scored 1.000 regardless.
+  `tests/test_skill_agent_evaluation.py` now reads the states and metric names
+  from code and fails when a contract omits one.
+- Seven more roles that only review, audit, or score evidence declare
+  `tools: Read, Grep, Glob, Bash`, matching the eight scoped in 0.2.1. Roles that
+  produce cards, mappings, plans, or figures keep their inherited tools.
+
 ### Fixed — reproducibility
 
 - **Committed `data/extracted/` did not match `run-pilot`.** The ten study cards

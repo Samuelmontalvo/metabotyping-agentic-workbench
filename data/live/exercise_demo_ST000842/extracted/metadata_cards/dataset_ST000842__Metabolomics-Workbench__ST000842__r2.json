@@ -1,0 +1,24 @@
+{
+  "accession": "ST000842",
+  "assay_platform": "MS HILIC QTOF; MS Reversed phase QTOF; MS Reversed phase Triple TOF; MS Reversed phase Triple quadrupole",
+  "biospecimen_timing": "Sample type:Muscles; Sample type:Plasma; Sample type:Pooled sample; Visit #:1; Visit #:4; Visit #:5; Visit #:Pooled muscles; Visit #:Pooled plasma",
+  "data_availability": "public",
+  "documented_absent_modalities": [],
+  "has_codebook": true,
+  "has_data_files": true,
+  "has_metadata": true,
+  "mirage_flags": [],
+  "modalities": [
+    "metabolomics",
+    "exercise"
+  ],
+  "provenance": {
+    "row_key": "ST000842::Metabolomics Workbench::ST000842::row-2",
+    "source": "data/live/exercise_demo_ST000842/normalized/repository_records.csv",
+    "source_row_number": 2
+  },
+  "repository": "Metabolomics Workbench",
+  "sample_matrix": "Blood",
+  "sample_size": 62,
+  "study_id": "ST000842"
+}

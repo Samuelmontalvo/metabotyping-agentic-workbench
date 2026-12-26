@@ -1,0 +1,88 @@
+{
+  "bulk_contexts": {
+    "disease": {
+      "endpoint": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST/disease",
+      "missing_value_row_count": 0,
+      "response_sha256": "c3180a883744730541967a9fda2388ddc80d1f891530b9da84cae88fbb347360",
+      "row_count": 2896
+    },
+    "sample_source": {
+      "endpoint": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST/source",
+      "missing_value_row_count": 1,
+      "response_sha256": "bfa12eb89ef21bbe26bf9686e9934b053a22bf0427c49b1548e2e6a9638602c7",
+      "row_count": 4935
+    }
+  },
+  "candidate_ids_sha256": "9b34d4927489927ab88c9bb4825f4162065cb4ff5ce0ca60b0b7bf800c3d3eec",
+  "candidate_rows_sha256": "e8fb78c3c1cd886394b9a0450c5d625844edb4203a50b8196e947a4c4e754617",
+  "candidate_species_counts": {
+    "Homo sapiens": 40,
+    "Mus musculus": 18
+  },
+  "coverage": "Seven exact MW study-title expressions plus source/disease labels for returned study IDs; no ontology expansion or project-title corpus sweep.",
+  "lane": "exploratory_disease_title_keyword_search",
+  "limitations": [
+    "A title hit is a candidate, not a reviewed lung-cancer study.",
+    "Homo sapiens includes human-derived cell lines and does not establish participants.",
+    "Project-only lung-cancer labels, uninformative titles, and missing annotations remain recall gaps.",
+    "MW sample-row counts are not participant or animal counts."
+  ],
+  "persistence_boundary": "Only study summaries and aggregated source/disease values are persisted; no sample-factor rows or quantitative metabolite matrices are written.",
+  "query_expressions": [
+    {
+      "endpoint": "https://www.metabolomicsworkbench.org/rest/study/study_title/lung%20cancer/summary",
+      "keyword": "lung cancer",
+      "reported_hits": 49,
+      "response_sha256": "9b350244a46ee07bf6c5aef41dfd50b96254f94201bced9281edfd188d8e7398",
+      "status": "ok"
+    },
+    {
+      "endpoint": "https://www.metabolomicsworkbench.org/rest/study/study_title/lung%20adenocarcinoma/summary",
+      "keyword": "lung adenocarcinoma",
+      "reported_hits": 3,
+      "response_sha256": "0917bac4837bdf4ff840489188b28781f7979844ae33263a154724b122660c63",
+      "status": "ok"
+    },
+    {
+      "endpoint": "https://www.metabolomicsworkbench.org/rest/study/study_title/lung%20carcinoma/summary",
+      "keyword": "lung carcinoma",
+      "reported_hits": 0,
+      "response_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "status": "no_hits"
+    },
+    {
+      "endpoint": "https://www.metabolomicsworkbench.org/rest/study/study_title/non-small%20cell%20lung/summary",
+      "keyword": "non-small cell lung",
+      "reported_hits": 16,
+      "response_sha256": "49a2206e3549419dcb176af97b064663b1b5ca22e758c6ea2372a648c944884d",
+      "status": "ok"
+    },
+    {
+      "endpoint": "https://www.metabolomicsworkbench.org/rest/study/study_title/NSCLC/summary",
+      "keyword": "NSCLC",
+      "reported_hits": 13,
+      "response_sha256": "ff1bf6a2f55a2cffab97420eb010ae2df01de6e2c1dd89a09568fd39ae24eb28",
+      "status": "ok"
+    },
+    {
+      "endpoint": "https://www.metabolomicsworkbench.org/rest/study/study_title/lung%20tumor/summary",
+      "keyword": "lung tumor",
+      "reported_hits": 3,
+      "response_sha256": "f20ab3b67c533a1ec0a98529a2d688a67868016704f635ddda0373d8e95c0df7",
+      "status": "ok"
+    },
+    {
+      "endpoint": "https://www.metabolomicsworkbench.org/rest/study/study_title/lung%20neoplasm/summary",
+      "keyword": "lung neoplasm",
+      "reported_hits": 0,
+      "response_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "status": "no_hits"
+    }
+  ],
+  "rat_result": "0 Rattus norvegicus record(s) returned by the seven exact title expressions. This is title-query coverage, not proof of repository absence.",
+  "retrieved_utc": "2026-09-06T17:21:46+00:00",
+  "schema_version": "mw-lung-cancer-title-candidates-1.1",
+  "source": "metabolomics_workbench_rest",
+  "species_source": "MW study-summary species field; repository-reported and not independently verified against publications.",
+  "unique_candidate_count": 58
+}

@@ -56,9 +56,9 @@ discovers `.claude/skills/*/SKILL.md` and `.claude/agents/*.md` automatically an
 reads `CLAUDE.md` as project memory. Confirm with `/agents` and `/skills`; you
 should see 25 agent files (23 canonical roles plus 2 deprecated aliases) and 25
 skills. Invoke a skill by name with `/<skill-name>`, or just describe the task and
-let the dispatcher route it. Eight advisory and critic agents declare
-`tools: Read, Grep, Glob, Bash` so they are not dispatched holding `Write` or
-`Edit`; that is defence in depth, not the real boundary, which is enforced
+let the dispatcher route it. Agents that only review, audit, or score evidence
+declare `tools: Read, Grep, Glob, Bash` so they are not dispatched holding
+`Write` or `Edit`; that is defence in depth, not the real boundary, which is enforced
 deterministically by `review/validation.py` when a packet is ingested.
 
 **Codex.** Open the repository root and read `AGENTS.md`. The mirrored contracts

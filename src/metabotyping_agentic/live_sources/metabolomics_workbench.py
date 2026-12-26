@@ -24,6 +24,7 @@ from ..extraction.variable_inventory import extract_variable_inventory
 from ..io import ensure_dir, parse_int, write_csv_rows, write_json
 from ..reports.render import render_evaluation_report, render_motrpac_alignment_report
 from ..sample_matrix import has_blood_derived_sample_matrix
+from ..species import human_status_from_species
 
 BASE_URL = "https://www.metabolomicsworkbench.org/rest"
 DEFAULT_TIMEOUT_SECONDS = 30
@@ -51,6 +52,58 @@ Fetcher = Callable[[str], Any]
 AvailabilityChecker = Callable[[str], bool]
 
 
+# mwTab contains both descriptive metadata and participant/sample-level or
+# quantitative tables. Keep both the section and field allowlists intentionally
+# narrow: callers use the result to classify study design, organism, specimen,
+# treatment, and assay type, not to ingest observations.
+MWTAB_CLASSIFICATION_METADATA_FIELDS: dict[str, tuple[str, ...]] = {
+    "METABOLOMICS WORKBENCH": ("STUDY_ID", "ANALYSIS_ID", "PROJECT_ID", "VERSION"),
+    "PROJECT": ("PROJECT_TITLE", "PROJECT_SUMMARY"),
+    "STUDY": ("STUDY_TITLE", "STUDY_SUMMARY", "STUDY_TYPE"),
+    "SUBJECT": (
+        "SUBJECT_TYPE",
+        "SUBJECT_SPECIES",
+        "TAXONOMY_ID",
+        "GENOTYPE_STRAIN",
+        "DISEASE",
+    ),
+    "COLLECTION": (
+        "COLLECTION_SUMMARY",
+        "SAMPLE_TYPE",
+        "COLLECTION_METHOD",
+        "COLLECTION_TIME",
+        "STORAGE_CONDITIONS",
+    ),
+    "TREATMENT": (
+        "TREATMENT_SUMMARY",
+        "TREATMENT",
+        "TREATMENT_DOSE",
+        "TREATMENT_DURATION",
+    ),
+    "SAMPLEPREP": ("SAMPLEPREP_SUMMARY", "PROCESSING_METHOD", "EXTRACTION_METHOD"),
+    "CHROMATOGRAPHY": ("CHROMATOGRAPHY_TYPE", "INSTRUMENT_NAME", "COLUMN_NAME"),
+    "ANALYSIS": ("ANALYSIS_TYPE",),
+    "MS": ("INSTRUMENT_NAME", "INSTRUMENT_TYPE", "MS_TYPE", "ION_MODE", "ION_SOURCE"),
+    "NMR": (
+        "INSTRUMENT_NAME",
+        "INSTRUMENT_TYPE",
+        "NMR_EXPERIMENT_TYPE",
+        "SPECTROMETER_FREQUENCY",
+    ),
+}
+
+MWTAB_CLASSIFICATION_METADATA_SECTIONS = tuple(MWTAB_CLASSIFICATION_METADATA_FIELDS)
+
+MWTAB_EXCLUDED_DATA_SECTIONS = (
+    "SUBJECT_SAMPLE_FACTORS",
+    "MS_METABOLITE_DATA",
+    "NMR_METABOLITE_DATA",
+    "METABOLITE_DATA",
+    "METABOLITES",
+    "DATA",
+)
+
+
 def fetch_json(url: str, timeout: int = DEFAULT_TIMEOUT_SECONDS) -> Any:
     """Fetch JSON from a public URL using only the Python standard library."""
 
@@ -74,16 +127,372 @@ def fetch_json(url: str, timeout: int = DEFAULT_TIMEOUT_SECONDS) -> Any:
 def endpoint_has_content(url: str, timeout: int = DEFAULT_TIMEOUT_SECONDS) -> bool:
     """Check whether an endpoint returns a non-empty successful response without storing it."""
 
+    return bool(probe_endpoint(url, timeout=timeout)["has_content"])
+
+
+def probe_endpoint(url: str, timeout: int = DEFAULT_TIMEOUT_SECONDS) -> dict[str, Any]:
+    """Probe one public endpoint without collapsing HTTP, timeout, and empty states."""
+
     request = Request(url, headers={"Accept": "application/json", "User-Agent": USER_AGENT})
     try:
         with urlopen(request, timeout=timeout) as response:  # nosec B310 - explicit public data adapter
-            return 200 <= response.status < 300 and bool(response.read(1))
-    except (HTTPError, URLError, TimeoutError):
-        return False
+            first_byte = response.read(1)
+            http_status = int(response.status)
+            has_content = 200 <= http_status < 300 and bool(first_byte)
+            return {
+                "status": "available" if has_content else "empty_success",
+                "http_status": http_status,
+                "has_content": has_content,
+                "content_type": str(response.headers.get("Content-Type") or ""),
+                "content_length": str(response.headers.get("Content-Length") or ""),
+                "last_modified": str(response.headers.get("Last-Modified") or ""),
+                "final_url": str(response.geturl()),
+                "first_byte_hex": first_byte.hex(),
+            }
+    except HTTPError as exc:
+        result = {
+            "status": "http_error",
+            "http_status": exc.code,
+            "has_content": False,
+            "content_type": str(exc.headers.get("Content-Type") or "") if exc.headers else "",
+            "final_url": str(exc.geturl()),
+        }
+        exc.close()
+        return result
+    except TimeoutError:
+        return {"status": "timeout", "http_status": None, "has_content": False}
+    except URLError as exc:
+        status = "timeout" if isinstance(exc.reason, TimeoutError) else "transport_error"
+        return {"status": status, "http_status": None, "has_content": False}
 
 
 def _study_url(study_id: str, output: str) -> str:
     return f"{BASE_URL}/study/study_id/{study_id}/{output}"
+
+
+def _analysis_mwtab_url(analysis_id: str) -> str:
+    """Return the analysis-scoped mwTab JSON endpoint."""
+
+    return f"{BASE_URL}/study/analysis_id/{quote(analysis_id, safe='')}/mwtab/json"
+
+
+def _canonical_mwtab_section_name(name: Any) -> str:
+    normalized = str(name).strip().lstrip("#").upper()
+    normalized = re.sub(r"[\s-]+", "_", normalized)
+    if normalized == "METABOLOMICS_WORKBENCH":
+        return "METABOLOMICS WORKBENCH"
+    if normalized == "SAMPLE_PREP":
+        return "SAMPLEPREP"
+    return normalized
+
+
+def _is_excluded_mwtab_section(name: Any) -> bool:
+    """Identify sample-factor and quantitative table section names."""
+
+    canonical = _canonical_mwtab_section_name(name)
+    return (
+        canonical in MWTAB_EXCLUDED_DATA_SECTIONS
+        or "METABOLITE_DATA" in canonical
+        or canonical.endswith("_DATA_MATRIX")
+    )
+
+
+def _mwtab_mapping(payload: Any) -> dict[str, Any]:
+    """Coerce a parsed (or raw textual) mwTab JSON response to a mapping."""
+
+    if isinstance(payload, (bytes, bytearray)):
+        try:
+            payload = payload.decode("utf-8")
+        except UnicodeDecodeError as exc:
+            raise ValueError("mwTab response bytes are not valid UTF-8") from exc
+    if isinstance(payload, str):
+        try:
+            payload = json.loads(payload)
+        except json.JSONDecodeError as exc:
+            raise ValueError("mwTab response is not valid JSON") from exc
+    if isinstance(payload, list) and len(payload) == 1 and isinstance(payload[0], dict):
+        payload = payload[0]
+    if not isinstance(payload, dict):
+        raise ValueError("mwTab JSON must be an object")
+    return payload
+
+
+def _classification_mwtab_sections(
+    payload: Any,
+) -> tuple[dict[str, Any], list[str], list[str], list[str], list[str]]:
+    """Return scalar allowlisted fields and names-only omission diagnostics."""
+
+    mapping = _mwtab_mapping(payload)
+    sections: dict[str, Any] = {}
+    excluded: set[str] = set()
+    omitted: set[str] = set()
+    omitted_fields: set[str] = set()
+    shape_violations: set[str] = set()
+    for original_name, value in mapping.items():
+        canonical = _canonical_mwtab_section_name(original_name)
+        if canonical in MWTAB_CLASSIFICATION_METADATA_FIELDS:
+            if canonical in sections:
+                shape_violations.add(f"{canonical}:duplicate_section")
+                continue
+            if not isinstance(value, dict):
+                shape_violations.add(f"{canonical}:section_not_object")
+                continue
+            allowed_fields = set(MWTAB_CLASSIFICATION_METADATA_FIELDS[canonical])
+            safe_fields: dict[str, Any] = {}
+            for original_field, field_value in value.items():
+                field = _canonical_mwtab_section_name(original_field)
+                locator = f"{canonical}.{field}"
+                if isinstance(field_value, (dict, list, tuple, set)):
+                    shape_violations.add(locator)
+                    continue
+                if field in allowed_fields:
+                    safe_fields[field] = field_value
+                elif _is_excluded_mwtab_section(field):
+                    excluded.add(locator)
+                else:
+                    omitted_fields.add(locator)
+            if safe_fields:
+                sections[canonical] = safe_fields
+        elif _is_excluded_mwtab_section(canonical):
+            excluded.add(canonical)
+        else:
+            omitted.add(canonical)
+    return (
+        sections,
+        sorted(excluded),
+        sorted(omitted),
+        sorted(omitted_fields),
+        sorted(shape_violations),
+    )
+
+
+def _mwtab_identity_error(
+    sections: dict[str, Any],
+    *,
+    expected_study_id: str,
+    expected_analysis_id: str,
+) -> str | None:
+    header = sections.get("METABOLOMICS WORKBENCH")
+    if not isinstance(header, dict):
+        return "mwTab response lacks an allowlisted METABOLOMICS WORKBENCH identity section."
+    returned_study_id = str(header.get("STUDY_ID") or "").strip().upper()
+    returned_analysis_id = str(header.get("ANALYSIS_ID") or "").strip().upper()
+    if returned_study_id != expected_study_id or returned_analysis_id != expected_analysis_id:
+        return (
+            "mwTab identity mismatch: "
+            f"expected {expected_study_id}/{expected_analysis_id}, "
+            f"received {returned_study_id or 'missing'}/{returned_analysis_id or 'missing'}."
+        )
+    return None
+
+
+def _classification_dimensions(
+    merged_sections: dict[str, list[dict[str, Any]]],
+) -> dict[str, bool]:
+    observed: dict[str, set[str]] = {}
+    for section, entries in merged_sections.items():
+        for entry in entries:
+            metadata = entry.get("metadata", {})
+            if isinstance(metadata, dict):
+                observed.setdefault(section, set()).update(metadata)
+    return {
+        "study_context": bool(
+            observed.get("PROJECT", set()) & {"PROJECT_TITLE", "PROJECT_SUMMARY"}
+            or observed.get("STUDY", set())
+            & {"STUDY_TITLE", "STUDY_SUMMARY", "STUDY_TYPE"}
+        ),
+        "organism_context": bool(
+            observed.get("SUBJECT", set())
+            & {"SUBJECT_TYPE", "SUBJECT_SPECIES", "TAXONOMY_ID"}
+        ),
+        "specimen_context": bool(
+            observed.get("COLLECTION", set())
+            & {"COLLECTION_SUMMARY", "SAMPLE_TYPE", "COLLECTION_METHOD"}
+        ),
+    }
+
+
+def _analysis_ids(payload: Any) -> list[str]:
+    analysis_ids: list[str] = []
+    seen: set[str] = set()
+    for record in _records(payload):
+        value = record.get("analysis_id") or record.get("ANALYSIS_ID")
+        analysis_id = str(value or "").strip().upper()
+        if analysis_id and analysis_id not in seen:
+            seen.add(analysis_id)
+            analysis_ids.append(analysis_id)
+    return analysis_ids
+
+
+def fetch_mwtab_classification_metadata(
+    study_id: str,
+    *,
+    fetcher: Fetcher = fetch_json,
+) -> dict[str, Any]:
+    """Fetch analysis-level mwTab metadata without sample or abundance tables.
+
+    The returned mapping is safe for study-classification review: it includes
+    only explicitly allowlisted scalar fields. ``SUBJECT_SAMPLE_FACTORS`` and
+    metabolite/data matrices are never returned, including when hidden under an
+    unexpected nested alias. Each analysis keeps its own URL, status, error (if
+    any), and safe metadata; ``merged_sections`` adds an analysis-attributed
+    view without collapsing conflicting values.
+
+    Retrieval failures and malformed analysis responses are represented as
+    records and make ``complete`` false. This prevents a partial response from
+    being interpreted as complete metadata coverage.
+    """
+
+    normalized_study_id = study_id.strip().upper()
+    if not normalized_study_id:
+        raise ValueError("study_id must not be empty")
+
+    index_url = _study_url(quote(normalized_study_id, safe=""), "analysis")
+    result: dict[str, Any] = {
+        "study_id": normalized_study_id,
+        "source_system": "metabolomics_workbench_mwtab",
+        "analysis_index": {
+            "source_url": index_url,
+            "status": "pending",
+            "analysis_ids": [],
+        },
+        "allowed_sections": list(MWTAB_CLASSIFICATION_METADATA_SECTIONS),
+        "allowed_fields": {
+            section: list(fields)
+            for section, fields in MWTAB_CLASSIFICATION_METADATA_FIELDS.items()
+        },
+        "excluded_sections": list(MWTAB_EXCLUDED_DATA_SECTIONS),
+        "analyses": [],
+        "merged_sections": {},
+        "analysis_count": 0,
+        "successful_analysis_count": 0,
+        "failed_analysis_count": 0,
+        "status": "failed",
+        "complete": False,
+        "retrieval_complete": False,
+        "classification_sufficient": False,
+        "classification_dimensions": {
+            "study_context": False,
+            "organism_context": False,
+            "specimen_context": False,
+        },
+        "missing_classification_dimensions": [
+            "study_context",
+            "organism_context",
+            "specimen_context",
+        ],
+    }
+
+    try:
+        index_payload = fetcher(index_url)
+    except Exception as exc:  # fetchers may expose source-specific exception types
+        result["analysis_index"]["status"] = "fetch_error"
+        result["analysis_index"]["error"] = f"{type(exc).__name__}: {exc}"
+        return result
+
+    analysis_ids = _analysis_ids(index_payload)
+    result["analysis_index"]["analysis_ids"] = analysis_ids
+    if not analysis_ids:
+        result["analysis_index"]["status"] = "no_analysis_ids"
+        result["analysis_index"]["error"] = (
+            "Analysis index returned no identifiable analysis_id values."
+        )
+        return result
+    result["analysis_index"]["status"] = "ok"
+
+    merged_sections: dict[str, list[dict[str, Any]]] = {}
+    analyses: list[dict[str, Any]] = []
+    for analysis_id in analysis_ids:
+        source_url = _analysis_mwtab_url(analysis_id)
+        analysis_result: dict[str, Any] = {
+            "analysis_id": analysis_id,
+            "source_url": source_url,
+            "status": "pending",
+            "metadata_sections": {},
+            "excluded_sections_found": [],
+            "omitted_sections_found": [],
+            "omitted_fields_found": [],
+            "shape_violations_found": [],
+        }
+        try:
+            payload = fetcher(source_url)
+        except Exception as exc:  # one bad analysis must not discard the others
+            analysis_result["status"] = "fetch_error"
+            analysis_result["error"] = f"{type(exc).__name__}: {exc}"
+            analyses.append(analysis_result)
+            continue
+
+        try:
+            sections, excluded, omitted, omitted_fields, shape_violations = (
+                _classification_mwtab_sections(payload)
+            )
+        except (TypeError, ValueError) as exc:
+            analysis_result["status"] = "parse_error"
+            analysis_result["error"] = str(exc)
+            analyses.append(analysis_result)
+            continue
+
+        analysis_result["excluded_sections_found"] = excluded
+        analysis_result["omitted_sections_found"] = omitted
+        analysis_result["omitted_fields_found"] = omitted_fields
+        analysis_result["shape_violations_found"] = shape_violations
+        if shape_violations:
+            analysis_result["status"] = "shape_error"
+            analysis_result["error"] = (
+                "mwTab allowed section contained nested or duplicate content; "
+                "the analysis metadata was rejected."
+            )
+            analyses.append(analysis_result)
+            continue
+
+        identity_error = _mwtab_identity_error(
+            sections,
+            expected_study_id=normalized_study_id,
+            expected_analysis_id=analysis_id,
+        )
+        if identity_error:
+            analysis_result["status"] = "identity_error"
+            analysis_result["error"] = identity_error
+            analyses.append(analysis_result)
+            continue
+
+        analysis_result["metadata_sections"] = sections
+        if not sections:
+            analysis_result["status"] = "no_allowed_metadata"
+            analysis_result["error"] = "mwTab JSON contained no allowed classification metadata sections."
+            analyses.append(analysis_result)
+            continue
+
+        analysis_result["status"] = "ok"
+        analyses.append(analysis_result)
+        for section_name, metadata in sections.items():
+            merged_sections.setdefault(section_name, []).append(
+                {
+                    "analysis_id": analysis_id,
+                    "source_url": source_url,
+                    "metadata": metadata,
+                }
+            )
+
+    result["analyses"] = analyses
+    result["merged_sections"] = merged_sections
+    successful = sum(record["status"] == "ok" for record in analyses)
+    result["analysis_count"] = len(analysis_ids)
+    result["successful_analysis_count"] = successful
+    result["failed_analysis_count"] = len(analysis_ids) - successful
+    dimensions = _classification_dimensions(merged_sections)
+    result["classification_dimensions"] = dimensions
+    result["missing_classification_dimensions"] = sorted(
+        name for name, present in dimensions.items() if not present
+    )
+    result["classification_sufficient"] = all(dimensions.values())
+    if successful == len(analysis_ids):
+        result["status"] = "complete"
+        result["complete"] = True
+        result["retrieval_complete"] = True
+    elif successful:
+        result["status"] = "partial"
+    return result
 
 
 def _records(payload: Any) -> list[dict[str, Any]]:
@@ -113,9 +522,12 @@ def _contains_any(text: str, patterns: list[str]) -> bool:
     return any(re.search(pattern, text) for pattern in patterns)
 
 
-def _infer_publication_flags(summary: dict[str, Any], factor_summary: dict[str, Any]) -> dict[str, bool]:
+def _infer_publication_flags(
+    summary: dict[str, Any], factor_summary: dict[str, Any]
+) -> dict[str, bool | None]:
     text = _text_blob(summary, factor_summary)
-    human = _contains_any(text, [r"\bhomo sapiens\b", r"\bhuman\b"])
+    # Species, not title words: mice given human microbiota are not a human study.
+    human = human_status_from_species(summary.get("species"))
     exercise = _contains_any(
         text,
         [
@@ -140,7 +552,7 @@ def _infer_publication_flags(summary: dict[str, Any], factor_summary: dict[str, 
     }
 
 
-def _modalities(flags: dict[str, bool]) -> str:
+def _modalities(flags: dict[str, bool | None]) -> str:
     names = [
         "metabolomics",
         "exercise",
@@ -199,7 +611,7 @@ def _publication_row(
     study_id: str,
     summary: dict[str, Any],
     factor_summary: dict[str, Any],
-    flags: dict[str, bool],
+    flags: dict[str, bool | None],
 ) -> dict[str, Any]:
     title = summary.get("study_title") or f"Metabolomics Workbench study {study_id}"
     notes = [
@@ -210,12 +622,17 @@ def _publication_row(
         notes.append(f"License: {summary['license']}.")
     if factor_summary.get("factor_value_count"):
         notes.append(f"Unique factor labels summarized: {factor_summary['factor_value_count']}.")
+    if flags["human"] is None:
+        notes.append(
+            f"Human status unknown: the species field reads {str(summary.get('species') or '')!r}; "
+            "confirm from the source."
+        )
     return {
         "study_id": study_id,
         "title": title,
         "doi": "not_reported",
         "pmid": "not_reported",
-        "human": flags["human"],
+        "human": "unknown" if flags["human"] is None else flags["human"],
         "exercise": flags["exercise"],
         "actigraphy": flags["actigraphy"],
         "metabolomics": flags["metabolomics"],
@@ -235,7 +652,7 @@ def _repository_row(
     factor_summary: dict[str, Any],
     metabolite_count: int,
     data_endpoint_available: bool,
-    flags: dict[str, bool],
+    flags: dict[str, bool | None],
 ) -> dict[str, Any]:
     sample_count = parse_int(summary.get("number_of_samples")) or factor_summary.get("sample_count")
     return {

@@ -1,0 +1,758 @@
+{
+  "schema_version": "mw-rat-lung-cancer-structured-audit-1.2",
+  "retrieved_at_utc": "2026-09-06T17:24:55+00:00",
+  "result": {
+    "rat_lung_cancer_candidate_count": 0,
+    "rat_lung_cancer_candidates": [],
+    "candidate_definition": "Rattus norvegicus record with at least one lung/pulmonary evidence hit and at least one oncology evidence hit across title, disease, or sample-source metadata. A candidate is not a verified primary lung-cancer experiment.",
+    "interpretation": "No Rattus norvegicus lung-cancer candidate was identified by the cross-field structured-metadata screen. This is a repository-coverage result, not proof that no such experiment exists or that an unannotated MW record cannot exist. 180 rat record(s) have a missing/blank title, disease, or sample-source screening field."
+  },
+  "coverage": {
+    "rat_study_count": 259,
+    "rat_studies_with_oncology_evidence_count": 4,
+    "rat_studies_with_lung_evidence_count": 14,
+    "rat_studies_missing_frozen_summary_count": 2,
+    "rat_studies_missing_frozen_summary_ids": [
+      "ST005014",
+      "ST005086"
+    ],
+    "rat_studies_missing_title_count": 0,
+    "rat_studies_missing_title_ids": [],
+    "rat_studies_missing_disease_index_count": 180,
+    "rat_studies_missing_disease_index_ids": [
+      "ST000017",
+      "ST000120",
+      "ST000165",
+      "ST000167",
+      "ST000235",
+      "ST000236",
+      "ST000237",
+      "ST000253",
+      "ST000297",
+      "ST000343",
+      "ST000377",
+      "ST000401",
+      "ST000415",
+      "ST000509",
+      "ST000600",
+      "ST000666",
+      "ST000671",
+      "ST000710",
+      "ST000749",
+      "ST000750",
+      "ST000755",
+      "ST000756",
+      "ST000758",
+      "ST000759",
+      "ST000776",
+      "ST000778",
+      "ST000832",
+      "ST001264",
+      "ST001492",
+      "ST001526",
+      "ST001668",
+      "ST001744",
+      "ST001745",
+      "ST001832",
+      "ST001833",
+      "ST001836",
+      "ST001837",
+      "ST001870",
+      "ST002579",
+      "ST002580",
+      "ST002581",
+      "ST002582",
+      "ST002583",
+      "ST002588",
+      "ST002589",
+      "ST002590",
+      "ST002591",
+      "ST002592",
+      "ST002593",
+      "ST002594",
+      "ST002595",
+      "ST002596",
+      "ST002597",
+      "ST002598",
+      "ST002599",
+      "ST002600",
+      "ST002601",
+      "ST002602",
+      "ST002603",
+      "ST002604",
+      "ST002605",
+      "ST002606",
+      "ST002607",
+      "ST002608",
+      "ST002609",
+      "ST002610",
+      "ST002611",
+      "ST002612",
+      "ST002613",
+      "ST002614",
+      "ST002615",
+      "ST002616",
+      "ST002617",
+      "ST002618",
+      "ST002619",
+      "ST002620",
+      "ST002621",
+      "ST002622",
+      "ST002623",
+      "ST002624",
+      "ST002625",
+      "ST002626",
+      "ST002627",
+      "ST002628",
+      "ST002629",
+      "ST002630",
+      "ST002631",
+      "ST002632",
+      "ST002633",
+      "ST002634",
+      "ST002635",
+      "ST002636",
+      "ST002637",
+      "ST002638",
+      "ST002639",
+      "ST002640",
+      "ST002641",
+      "ST002642",
+      "ST002643",
+      "ST002644",
+      "ST002645",
+      "ST002646",
+      "ST002647",
+      "ST002648",
+      "ST002649",
+      "ST002650",
+      "ST002651",
+      "ST002652",
+      "ST002653",
+      "ST002654",
+      "ST002655",
+      "ST002656",
+      "ST002657",
+      "ST002658",
+      "ST002659",
+      "ST002660",
+      "ST002661",
+      "ST002662",
+      "ST002663",
+      "ST002664",
+      "ST002665",
+      "ST002666",
+      "ST002667",
+      "ST002668",
+      "ST002669",
+      "ST002670",
+      "ST002671",
+      "ST002672",
+      "ST002673",
+      "ST002674",
+      "ST002675",
+      "ST002676",
+      "ST002677",
+      "ST002678",
+      "ST002679",
+      "ST002680",
+      "ST002682",
+      "ST002683",
+      "ST002684",
+      "ST002685",
+      "ST002686",
+      "ST002687",
+      "ST002688",
+      "ST002689",
+      "ST002690",
+      "ST002691",
+      "ST002693",
+      "ST002694",
+      "ST002695",
+      "ST002758",
+      "ST002759",
+      "ST002760",
+      "ST002761",
+      "ST002772",
+      "ST002794",
+      "ST002915",
+      "ST002916",
+      "ST003003",
+      "ST003302",
+      "ST003688",
+      "ST003689",
+      "ST003877",
+      "ST004153",
+      "ST004175",
+      "ST004176",
+      "ST004231",
+      "ST004350",
+      "ST004471",
+      "ST004472",
+      "ST004473",
+      "ST004474",
+      "ST004475",
+      "ST004476",
+      "ST004477",
+      "ST004652",
+      "ST004689",
+      "ST004796",
+      "ST004797",
+      "ST004798",
+      "ST005040"
+    ],
+    "rat_studies_with_blank_only_disease_rows_count": 0,
+    "rat_studies_with_blank_only_disease_rows_ids": [],
+    "rat_studies_missing_sample_source_index_count": 0,
+    "rat_studies_missing_sample_source_index_ids": [],
+    "rat_studies_with_blank_only_sample_source_rows_count": 0,
+    "rat_studies_with_blank_only_sample_source_rows_ids": [],
+    "rat_studies_with_complete_screening_metadata_count": 79,
+    "rat_studies_with_any_screening_metadata_gap_count": 180,
+    "rat_screening_metadata_coverage_status": "coverage_gaps_present",
+    "species_source_row_count": 4828,
+    "disease_source_row_count": 2896,
+    "sample_source_row_count": 4935,
+    "species_rows_missing_latin_name": 0,
+    "disease_rows_missing_value": 0,
+    "sample_source_rows_missing_value": 1,
+    "title_keyword_query_count": 7,
+    "title_keyword_rat_result": "0 Rattus norvegicus record(s) returned by the seven exact title expressions. This is title-query coverage, not proof of repository absence."
+  },
+  "near_misses": {
+    "rat_lung_or_pulmonary_context_without_oncology_evidence": [
+      {
+        "study_id": "ST000253",
+        "study_title": "NIH WCMC Pilot & Feasibility Project:  Metabolomics of Neonatal Pulmonary Hypertension",
+        "species": "Rattus norvegicus",
+        "sample_sources": [
+          "Blood",
+          "Lung"
+        ],
+        "disease_values": [],
+        "metadata_coverage_status": {
+          "title": "title_present",
+          "disease_index": "study_id_not_present_in_index",
+          "sample_source_index": "values_present"
+        },
+        "lung_evidence": [
+          "title:NIH WCMC Pilot & Feasibility Project:  Metabolomics of Neonatal Pulmonary Hypertension",
+          "source:Lung"
+        ],
+        "oncology_evidence": [],
+        "analysis_type": "LC-MS",
+        "number_of_samples": "32",
+        "release_date": "2015-09-14",
+        "study_url": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST000253"
+      },
+      {
+        "study_id": "ST002608",
+        "study_title": "MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Targeted Amines",
+        "species": "Rattus norvegicus",
+        "sample_sources": [
+          "Lung"
+        ],
+        "disease_values": [],
+        "metadata_coverage_status": {
+          "title": "title_present",
+          "disease_index": "study_id_not_present_in_index",
+          "sample_source_index": "values_present"
+        },
+        "lung_evidence": [
+          "title:MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Targeted Amines",
+          "source:Lung"
+        ],
+        "oncology_evidence": [],
+        "analysis_type": "LC-MS",
+        "number_of_samples": "50",
+        "release_date": "2023-10-06",
+        "study_url": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002608"
+      },
+      {
+        "study_id": "ST002609",
+        "study_title": "MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Targeted Ethanolamides",
+        "species": "Rattus norvegicus",
+        "sample_sources": [
+          "Lung"
+        ],
+        "disease_values": [],
+        "metadata_coverage_status": {
+          "title": "title_present",
+          "disease_index": "study_id_not_present_in_index",
+          "sample_source_index": "values_present"
+        },
+        "lung_evidence": [
+          "title:MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Targeted Ethanolamides",
+          "source:Lung"
+        ],
+        "oncology_evidence": [],
+        "analysis_type": "LC-MS",
+        "number_of_samples": "78",
+        "release_date": "2023-10-06",
+        "study_url": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002609"
+      },
+      {
+        "study_id": "ST002610",
+        "study_title": "MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Targeted Oxylipins",
+        "species": "Rattus norvegicus",
+        "sample_sources": [
+          "Lung"
+        ],
+        "disease_values": [],
+        "metadata_coverage_status": {
+          "title": "title_present",
+          "disease_index": "study_id_not_present_in_index",
+          "sample_source_index": "values_present"
+        },
+        "lung_evidence": [
+          "title:MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Targeted Oxylipins",
+          "source:Lung"
+        ],
+        "oncology_evidence": [],
+        "analysis_type": "LC-MS",
+        "number_of_samples": "79",
+        "release_date": "2023-10-06",
+        "study_url": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002610"
+      },
+      {
+        "study_id": "ST002611",
+        "study_title": "MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Targeted Tricarboxylic Acid Cycle",
+        "species": "Rattus norvegicus",
+        "sample_sources": [
+          "Lung"
+        ],
+        "disease_values": [],
+        "metadata_coverage_status": {
+          "title": "title_present",
+          "disease_index": "study_id_not_present_in_index",
+          "sample_source_index": "values_present"
+        },
+        "lung_evidence": [
+          "title:MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Targeted Tricarboxylic Acid Cycle",
+          "source:Lung"
+        ],
+        "oncology_evidence": [],
+        "analysis_type": "GC-MS",
+        "number_of_samples": "50",
+        "release_date": "2023-10-06",
+        "study_url": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002611"
+      },
+      {
+        "study_id": "ST002668",
+        "study_title": "MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Untargeted HILIC-Positive",
+        "species": "Rattus norvegicus",
+        "sample_sources": [
+          "Lung"
+        ],
+        "disease_values": [],
+        "metadata_coverage_status": {
+          "title": "title_present",
+          "disease_index": "study_id_not_present_in_index",
+          "sample_source_index": "values_present"
+        },
+        "lung_evidence": [
+          "title:MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Untargeted HILIC-Positive",
+          "source:Lung"
+        ],
+        "oncology_evidence": [],
+        "analysis_type": "LC-MS",
+        "number_of_samples": "66",
+        "release_date": "2023-10-06",
+        "study_url": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002668"
+      },
+      {
+        "study_id": "ST002669",
+        "study_title": "MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Untargeted Ion-Pair Negative",
+        "species": "Rattus norvegicus",
+        "sample_sources": [
+          "Lung"
+        ],
+        "disease_values": [],
+        "metadata_coverage_status": {
+          "title": "title_present",
+          "disease_index": "study_id_not_present_in_index",
+          "sample_source_index": "values_present"
+        },
+        "lung_evidence": [
+          "title:MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Untargeted Ion-Pair Negative",
+          "source:Lung"
+        ],
+        "oncology_evidence": [],
+        "analysis_type": "LC-MS",
+        "number_of_samples": "91",
+        "release_date": "2023-10-06",
+        "study_url": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002669"
+      },
+      {
+        "study_id": "ST002670",
+        "study_title": "MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Untargeted Lipidomics, Reversed-Phase Negative",
+        "species": "Rattus norvegicus",
+        "sample_sources": [
+          "Lung"
+        ],
+        "disease_values": [],
+        "metadata_coverage_status": {
+          "title": "title_present",
+          "disease_index": "study_id_not_present_in_index",
+          "sample_source_index": "values_present"
+        },
+        "lung_evidence": [
+          "title:MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Untargeted Lipidomics, Reversed-Phase Negative",
+          "source:Lung"
+        ],
+        "oncology_evidence": [],
+        "analysis_type": "LC-MS",
+        "number_of_samples": "69",
+        "release_date": "2023-10-06",
+        "study_url": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002670"
+      },
+      {
+        "study_id": "ST002671",
+        "study_title": "MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Untargeted Lipidomics, Reversed-Phase Positive",
+        "species": "Rattus norvegicus",
+        "sample_sources": [
+          "Lung"
+        ],
+        "disease_values": [],
+        "metadata_coverage_status": {
+          "title": "title_present",
+          "disease_index": "study_id_not_present_in_index",
+          "sample_source_index": "values_present"
+        },
+        "lung_evidence": [
+          "title:MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Untargeted Lipidomics, Reversed-Phase Positive",
+          "source:Lung"
+        ],
+        "oncology_evidence": [],
+        "analysis_type": "LC-MS",
+        "number_of_samples": "69",
+        "release_date": "2023-10-06",
+        "study_url": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002671"
+      },
+      {
+        "study_id": "ST002672",
+        "study_title": "MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Untargeted Reversed-Phase Negative",
+        "species": "Rattus norvegicus",
+        "sample_sources": [
+          "Lung"
+        ],
+        "disease_values": [],
+        "metadata_coverage_status": {
+          "title": "title_present",
+          "disease_index": "study_id_not_present_in_index",
+          "sample_source_index": "values_present"
+        },
+        "lung_evidence": [
+          "title:MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Untargeted Reversed-Phase Negative",
+          "source:Lung"
+        ],
+        "oncology_evidence": [],
+        "analysis_type": "LC-MS",
+        "number_of_samples": "91",
+        "release_date": "2023-10-06",
+        "study_url": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002672"
+      },
+      {
+        "study_id": "ST002673",
+        "study_title": "MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Untargeted Reversed-Phase Positive",
+        "species": "Rattus norvegicus",
+        "sample_sources": [
+          "Lung"
+        ],
+        "disease_values": [],
+        "metadata_coverage_status": {
+          "title": "title_present",
+          "disease_index": "study_id_not_present_in_index",
+          "sample_source_index": "values_present"
+        },
+        "lung_evidence": [
+          "title:MoTrPAC: Endurance exercise training study in young adult rats, Tissue:Lung - Untargeted Reversed-Phase Positive",
+          "source:Lung"
+        ],
+        "oncology_evidence": [],
+        "analysis_type": "LC-MS",
+        "number_of_samples": "90",
+        "release_date": "2023-10-06",
+        "study_url": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002673"
+      },
+      {
+        "study_id": "ST002721",
+        "study_title": "Repeated Exposure to Wood Smoke Alters Pulmonary Gene and Metabolic Profiles",
+        "species": "Rattus norvegicus",
+        "sample_sources": [
+          "Lung"
+        ],
+        "disease_values": [
+          "Environmental exposure"
+        ],
+        "metadata_coverage_status": {
+          "title": "title_present",
+          "disease_index": "values_present",
+          "sample_source_index": "values_present"
+        },
+        "lung_evidence": [
+          "title:Repeated Exposure to Wood Smoke Alters Pulmonary Gene and Metabolic Profiles",
+          "source:Lung"
+        ],
+        "oncology_evidence": [],
+        "analysis_type": "LC-MS",
+        "number_of_samples": "32",
+        "release_date": "2024-05-13",
+        "study_url": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002721"
+      },
+      {
+        "study_id": "ST002765",
+        "study_title": "Disorder of Lipids Induced by Gestational Asthma and its Effect on the Development of Fetal Lung Function and Fetal Health",
+        "species": "Rattus norvegicus",
+        "sample_sources": [
+          "Amniotic fluid"
+        ],
+        "disease_values": [
+          "Asthma"
+        ],
+        "metadata_coverage_status": {
+          "title": "title_present",
+          "disease_index": "values_present",
+          "sample_source_index": "values_present"
+        },
+        "lung_evidence": [
+          "title:Disorder of Lipids Induced by Gestational Asthma and its Effect on the Development of Fetal Lung Function and Fetal Health"
+        ],
+        "oncology_evidence": [],
+        "analysis_type": "LC-MS",
+        "number_of_samples": "12",
+        "release_date": "2024-01-01",
+        "study_url": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002765"
+      },
+      {
+        "study_id": "ST002794",
+        "study_title": "Metabolomics Study on Plasma and Lung Tissue of Rats Exposed to Whole Thorax Irradiation.",
+        "species": "Rattus norvegicus",
+        "sample_sources": [
+          "Blood"
+        ],
+        "disease_values": [],
+        "metadata_coverage_status": {
+          "title": "title_present",
+          "disease_index": "study_id_not_present_in_index",
+          "sample_source_index": "values_present"
+        },
+        "lung_evidence": [
+          "title:Metabolomics Study on Plasma and Lung Tissue of Rats Exposed to Whole Thorax Irradiation."
+        ],
+        "oncology_evidence": [],
+        "analysis_type": "LC-MS",
+        "number_of_samples": "535",
+        "release_date": "2023-08-10",
+        "study_url": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002794"
+      }
+    ],
+    "rat_oncology_records_without_lung_evidence": [
+      {
+        "study_id": "ST001075",
+        "study_title": "Integrated metabolome and transcriptome analyses provide novel insight into colon cancer modulation by the gut microbiota",
+        "species": "Rattus norvegicus",
+        "sample_sources": [
+          "Feces"
+        ],
+        "disease_values": [
+          "Cancer"
+        ],
+        "metadata_coverage_status": {
+          "title": "title_present",
+          "disease_index": "values_present",
+          "sample_source_index": "values_present"
+        },
+        "lung_evidence": [],
+        "oncology_evidence": [
+          "title:Integrated metabolome and transcriptome analyses provide novel insight into colon cancer modulation by the gut microbiota",
+          "disease:Cancer"
+        ],
+        "analysis_type": "GC-MS",
+        "number_of_samples": "13",
+        "release_date": "2019-01-22",
+        "study_url": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST001075"
+      },
+      {
+        "study_id": "ST002354",
+        "study_title": "Combination of TP-252 and Naproxen elicit tumor protective Eicosanoid changes.",
+        "species": "Rattus norvegicus",
+        "sample_sources": [
+          "Blood",
+          "Colon"
+        ],
+        "disease_values": [
+          "Cancer"
+        ],
+        "metadata_coverage_status": {
+          "title": "title_present",
+          "disease_index": "values_present",
+          "sample_source_index": "values_present"
+        },
+        "lung_evidence": [],
+        "oncology_evidence": [
+          "title:Combination of TP-252 and Naproxen elicit tumor protective Eicosanoid changes.",
+          "disease:Cancer"
+        ],
+        "analysis_type": "LC-MS",
+        "number_of_samples": "224",
+        "release_date": "2022-12-22",
+        "study_url": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002354"
+      },
+      {
+        "study_id": "ST002585",
+        "study_title": "Zinc treatment reverses and anti-Zn-regulated miRs suppress esophageal carcinomas in vivo",
+        "species": "Rattus norvegicus",
+        "sample_sources": [
+          "Epithelial cells"
+        ],
+        "disease_values": [
+          "Cancer"
+        ],
+        "metadata_coverage_status": {
+          "title": "title_present",
+          "disease_index": "values_present",
+          "sample_source_index": "values_present"
+        },
+        "lung_evidence": [],
+        "oncology_evidence": [
+          "disease:Cancer"
+        ],
+        "analysis_type": "GC-MS",
+        "number_of_samples": "22",
+        "release_date": "2023-05-15",
+        "study_url": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002585"
+      },
+      {
+        "study_id": "ST004603",
+        "study_title": "The effects of chemotherapy on brain regions: implications for chemobrain revealed through metabolomic profiling",
+        "species": "Rattus norvegicus",
+        "sample_sources": [
+          "Brain"
+        ],
+        "disease_values": [
+          "Cancer"
+        ],
+        "metadata_coverage_status": {
+          "title": "title_present",
+          "disease_index": "values_present",
+          "sample_source_index": "values_present"
+        },
+        "lung_evidence": [],
+        "oncology_evidence": [
+          "disease:Cancer"
+        ],
+        "analysis_type": "LC-MS",
+        "number_of_samples": "120",
+        "release_date": "2026-02-25",
+        "study_url": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST004603"
+      }
+    ]
+  },
+  "source_urls": {
+    "species": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST/species",
+    "disease": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST/disease",
+    "source": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST/source"
+  },
+  "frozen_title_source": {
+    "path": "data/live/mw_corpus_snapshot/study_summaries.json",
+    "retrieved_at_utc": "2026-08-24T04:29:22+00:00"
+  },
+  "title_keyword_source": {
+    "path": "data/live/lung_cancer_search/provenance.json",
+    "retrieved_at_utc": "2026-09-06T17:21:46+00:00",
+    "query_expressions": [
+      {
+        "endpoint": "https://www.metabolomicsworkbench.org/rest/study/study_title/lung%20cancer/summary",
+        "keyword": "lung cancer",
+        "reported_hits": 49,
+        "response_sha256": "9b350244a46ee07bf6c5aef41dfd50b96254f94201bced9281edfd188d8e7398",
+        "status": "ok"
+      },
+      {
+        "endpoint": "https://www.metabolomicsworkbench.org/rest/study/study_title/lung%20adenocarcinoma/summary",
+        "keyword": "lung adenocarcinoma",
+        "reported_hits": 3,
+        "response_sha256": "0917bac4837bdf4ff840489188b28781f7979844ae33263a154724b122660c63",
+        "status": "ok"
+      },
+      {
+        "endpoint": "https://www.metabolomicsworkbench.org/rest/study/study_title/lung%20carcinoma/summary",
+        "keyword": "lung carcinoma",
+        "reported_hits": 0,
+        "response_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "status": "no_hits"
+      },
+      {
+        "endpoint": "https://www.metabolomicsworkbench.org/rest/study/study_title/non-small%20cell%20lung/summary",
+        "keyword": "non-small cell lung",
+        "reported_hits": 16,
+        "response_sha256": "49a2206e3549419dcb176af97b064663b1b5ca22e758c6ea2372a648c944884d",
+        "status": "ok"
+      },
+      {
+        "endpoint": "https://www.metabolomicsworkbench.org/rest/study/study_title/NSCLC/summary",
+        "keyword": "NSCLC",
+        "reported_hits": 13,
+        "response_sha256": "ff1bf6a2f55a2cffab97420eb010ae2df01de6e2c1dd89a09568fd39ae24eb28",
+        "status": "ok"
+      },
+      {
+        "endpoint": "https://www.metabolomicsworkbench.org/rest/study/study_title/lung%20tumor/summary",
+        "keyword": "lung tumor",
+        "reported_hits": 3,
+        "response_sha256": "f20ab3b67c533a1ec0a98529a2d688a67868016704f635ddda0373d8e95c0df7",
+        "status": "ok"
+      },
+      {
+        "endpoint": "https://www.metabolomicsworkbench.org/rest/study/study_title/lung%20neoplasm/summary",
+        "keyword": "lung neoplasm",
+        "reported_hits": 0,
+        "response_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "status": "no_hits"
+      }
+    ]
+  },
+  "limitations": [
+    "MW species, disease, and source values are submitter/repository metadata and may conflict.",
+    "The frozen all-study summaries predate this audit; missing current rat summaries are fetched individually and current title-keyword results provide a second title-search layer.",
+    "Records lacking both disease annotation and informative title/source text remain a recall gap.",
+    "Blank structured-index annotation values are retained and counted as coverage gaps, not converted to negative evidence.",
+    "Sample counts are MW sample rows, not participant or animal counts.",
+    "No sample-level factor rows or quantitative matrices were persisted by this audit."
+  ],
+  "input_checksums": {
+    "data/live/mw_corpus_snapshot/study_summaries.json": "7d608f4bd750f4b3eddbab9dd69ac85c968afad89bd1b84ad1727f463cce2311",
+    "data/live/mw_corpus_snapshot/manifest.json": "2a16f18bd5a75d88ce79a4ae595a8f0008639c79dfd55ee054d87eae84e64952",
+    "data/live/lung_cancer_search/provenance.json": "df994cc4555e0b9d104161b6e084dcf6454521378ba4434a7a971db5ad751724"
+  },
+  "live_response_checksums_sha256": {
+    "disease": "c3180a883744730541967a9fda2388ddc80d1f891530b9da84cae88fbb347360",
+    "source": "bfa12eb89ef21bbe26bf9686e9934b053a22bf0427c49b1548e2e6a9638602c7",
+    "species": "d5a4bd5ef3a94fec1d7535d5b4c00ed9ef3672ef88c39cc932bfddaaa4f7f09d"
+  },
+  "current_summary_supplements": [
+    {
+      "study_id": "ST005014",
+      "source_url": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST005014/summary",
+      "status": "ok",
+      "response_sha256": "8ab3e6749410b477bd7e6540aba35065b959711940cdb43042d664c133b7189d",
+      "study_title": "Platelet-Engineered AAV Gene Therapy Targets Myocardial CD36 and Reprograms Fatty Acid Metabolism for Heart Regeneration and Repair",
+      "species": "Rattus norvegicus",
+      "release_date": "2026-09-02",
+      "analysis_type": "LC-MS",
+      "number_of_samples": "4"
+    },
+    {
+      "study_id": "ST005086",
+      "source_url": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST005086/summary",
+      "status": "ok",
+      "response_sha256": "2dd2afe942fee4a00e46cccb4739fd47758acea158856fe7a843cbb73defead0",
+      "study_title": "Accelerated intra-plasma metabolism drives species-selective lysophosphatidylcholine depletion after cardiac arrest: targeted quantification of PC, LPC, LPA, FFA, and choline metabolites in rat plasma",
+      "species": "Rattus norvegicus",
+      "release_date": "2026-09-04",
+      "analysis_type": "LC-MS",
+      "number_of_samples": "30"
+    }
+  ]
+}

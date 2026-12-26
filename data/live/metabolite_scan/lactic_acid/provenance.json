@@ -1,8 +1,11 @@
 {
-  "generated_utc": "2026-08-19T20:35:48.127701+00:00",
+  "generated_utc": "2026-09-09T23:35:51.220795+00:00",
   "query_original": "Lactic acid",
-  "name_variants_searched": [],
+  "name_variants_searched": [
+    "Lactate"
+  ],
   "normalized_match_keys": [
+    "lactate",
     "lacticacid"
   ],
   "match_basis": "normalized name containment across source name columns",

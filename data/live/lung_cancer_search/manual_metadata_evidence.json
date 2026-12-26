@@ -1,0 +1,283 @@
+{
+  "persistence_boundary": "Only scalar allowlisted mwTab classification fields, field-level locators, excerpts, and digests are represented. No sample-factor row, sample ID, raw filename, or quantitative value is persisted.",
+  "records": [
+    {
+      "analysis_ids": [
+        "AN000121",
+        "AN000122"
+      ],
+      "analysis_index_url": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST000076/analysis",
+      "claims": {
+        "cell_line": {
+          "field_value_sha256": "5fcc318b6fd6824261ac1c2964fd49e05b6f30b182a34965234986deb8108020",
+          "source_locators": [
+            {
+              "analysis_id": "AN000121",
+              "field": "GENOTYPE_STRAIN",
+              "section": "SUBJECT",
+              "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN000121/mwtab/json"
+            },
+            {
+              "analysis_id": "AN000122",
+              "field": "GENOTYPE_STRAIN",
+              "section": "SUBJECT",
+              "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN000122/mwtab/json"
+            }
+          ],
+          "value": "A549"
+        },
+        "project_title": {
+          "field_value_sha256": "24d808c693cde1c036abd24d1d3169224260770ab40f19a44c345749de1ad5e6",
+          "source_locators": [
+            {
+              "analysis_id": "AN000121",
+              "field": "PROJECT_TITLE",
+              "section": "PROJECT",
+              "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN000121/mwtab/json"
+            },
+            {
+              "analysis_id": "AN000122",
+              "field": "PROJECT_TITLE",
+              "section": "PROJECT",
+              "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN000122/mwtab/json"
+            }
+          ],
+          "value": "CESB Lung Cancer Project"
+        },
+        "subject_species": {
+          "field_value_sha256": "186455ade807ca3fbf75535f1931939b270092a77de6ca85349a4d36095a4a1b",
+          "source_locators": [
+            {
+              "analysis_id": "AN000121",
+              "field": "SUBJECT_SPECIES",
+              "section": "SUBJECT",
+              "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN000121/mwtab/json"
+            },
+            {
+              "analysis_id": "AN000122",
+              "field": "SUBJECT_SPECIES",
+              "section": "SUBJECT",
+              "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN000122/mwtab/json"
+            }
+          ],
+          "value": "Homo sapiens"
+        },
+        "subject_type": {
+          "field_value_sha256": "9b28d8e88a9d228e500048e3af955a6038a15b53ee434c3b1c62ab5ea3e3651d",
+          "source_locators": [
+            {
+              "analysis_id": "AN000121",
+              "field": "SUBJECT_TYPE",
+              "section": "SUBJECT",
+              "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN000121/mwtab/json"
+            },
+            {
+              "analysis_id": "AN000122",
+              "field": "SUBJECT_TYPE",
+              "section": "SUBJECT",
+              "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN000122/mwtab/json"
+            }
+          ],
+          "value": "cell culture"
+        }
+      },
+      "evidence_role": "project_and_human_cell_line_classification",
+      "safe_metadata_sha256": "dd8dd804475ed37e0e48cdf22ea8d2821273fb45c0280b3b55e38f5423674b12",
+      "study_id": "ST000076"
+    },
+    {
+      "analysis_ids": [
+        "AN002548",
+        "AN002549"
+      ],
+      "analysis_index_url": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST001527/analysis",
+      "claims": {
+        "ex_vivo_collection_context": {
+          "evidence_excerpt": "placed into 1mL 13C labeled glucose medium; incubated ... for 24h",
+          "full_field_value_sha256": "e81324dfd0594b97a0c3626b204848fd2561a39d02285df04ca09062676e5f46",
+          "source_locators": [
+            {
+              "analysis_id": "AN002548",
+              "field": "COLLECTION_SUMMARY",
+              "section": "COLLECTION",
+              "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002548/mwtab/json"
+            },
+            {
+              "analysis_id": "AN002549",
+              "field": "COLLECTION_SUMMARY",
+              "section": "COLLECTION",
+              "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002549/mwtab/json"
+            }
+          ],
+          "value": "tissue placed in labeled-glucose medium and incubated for 24 hours"
+        },
+        "isotope_context": {
+          "evidence_excerpt": "13C-glucose enrichment",
+          "full_field_value_sha256": "ce37c3c9dd55885c660453a3d57b056cc245aa7b1c4a172018662e5c036f15f2",
+          "source_locators": [
+            {
+              "analysis_id": "AN002548",
+              "field": "STUDY_SUMMARY",
+              "section": "STUDY",
+              "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002548/mwtab/json"
+            },
+            {
+              "analysis_id": "AN002549",
+              "field": "STUDY_SUMMARY",
+              "section": "STUDY",
+              "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002549/mwtab/json"
+            }
+          ],
+          "value": "13C-glucose enrichment"
+        },
+        "repository_sample_type": {
+          "field_value_sha256": "3a77e573271e4d73bb2bf78a125666ce8efc2e6b600b82a711ed1f208d116909",
+          "source_locators": [
+            {
+              "analysis_id": "AN002548",
+              "field": "SAMPLE_TYPE",
+              "section": "COLLECTION",
+              "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002548/mwtab/json"
+            },
+            {
+              "analysis_id": "AN002549",
+              "field": "SAMPLE_TYPE",
+              "section": "COLLECTION",
+              "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002549/mwtab/json"
+            }
+          ],
+          "value": "Tumor cells"
+        },
+        "study_context": {
+          "evidence_excerpt": "fresh, patient-derived non-small cell lung cancer (NSCLC) core biopsies; before initial treatment",
+          "full_field_value_sha256": "ce37c3c9dd55885c660453a3d57b056cc245aa7b1c4a172018662e5c036f15f2",
+          "source_locators": [
+            {
+              "analysis_id": "AN002548",
+              "field": "STUDY_SUMMARY",
+              "section": "STUDY",
+              "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002548/mwtab/json"
+            },
+            {
+              "analysis_id": "AN002549",
+              "field": "STUDY_SUMMARY",
+              "section": "STUDY",
+              "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002549/mwtab/json"
+            }
+          ],
+          "value": "patient-derived NSCLC core biopsies collected before initial treatment"
+        }
+      },
+      "evidence_role": "patient_derived_pre_treatment_ex_vivo_context",
+      "safe_metadata_sha256": "4ec3fb390d7311154aed70b723f8b15e21260e25a538385b9f1bff0753e5cc81",
+      "study_id": "ST001527"
+    },
+    {
+      "analysis_ids": [
+        "AN003471"
+      ],
+      "analysis_index_url": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST002120/analysis",
+      "claims": {
+        "project_reported_patient_count": {
+          "evidence_excerpt": "metabolic profiling of 227 tissue samples from 79 lung cancer patients",
+          "full_field_value_sha256": "d921a8ffbdb1454e888c8f92ecfbf7f7a9cad35394f7094f329b04fc2bd3a27e",
+          "source_locators": [
+            {
+              "analysis_id": "AN003471",
+              "field": "PROJECT_SUMMARY",
+              "section": "PROJECT",
+              "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN003471/mwtab/json"
+            }
+          ],
+          "value": 79
+        },
+        "project_reported_tissue_sample_count": {
+          "evidence_excerpt": "metabolic profiling of 227 tissue samples from 79 lung cancer patients",
+          "full_field_value_sha256": "d921a8ffbdb1454e888c8f92ecfbf7f7a9cad35394f7094f329b04fc2bd3a27e",
+          "source_locators": [
+            {
+              "analysis_id": "AN003471",
+              "field": "PROJECT_SUMMARY",
+              "section": "PROJECT",
+              "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN003471/mwtab/json"
+            }
+          ],
+          "value": 227
+        }
+      },
+      "evidence_role": "project_reported_sample_and_patient_counts",
+      "safe_metadata_sha256": "c776b594d65032c8b80e641f836351cc2329fe5b640bfa3f9906b0106f3d49f6",
+      "study_id": "ST002120"
+    },
+    {
+      "analysis_ids": [
+        "AN007310",
+        "AN007311"
+      ],
+      "analysis_index_url": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST004375/analysis",
+      "claims": {
+        "repository_collection_context": {
+          "evidence_excerpt": "393P epithelial cells were cultured",
+          "full_field_value_sha256": "046c9cf35b47c60bd4ba4342e61a231d10125ecdecec775cac31bd71a41b3679",
+          "source_locators": [
+            {
+              "analysis_id": "AN007310",
+              "field": "COLLECTION_SUMMARY",
+              "section": "COLLECTION",
+              "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN007310/mwtab/json"
+            },
+            {
+              "analysis_id": "AN007311",
+              "field": "COLLECTION_SUMMARY",
+              "section": "COLLECTION",
+              "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN007311/mwtab/json"
+            }
+          ],
+          "value": "393P epithelial cells"
+        },
+        "repository_model_context": {
+          "evidence_excerpt": "393P syngeneic model of radioresistant lung cancer",
+          "full_field_value_sha256": "121605868dd69b99ae245d6e1d3acedcf9252d7831865c9b9308b34c9ca31b02",
+          "source_locators": [
+            {
+              "analysis_id": "AN007310",
+              "field": "STUDY_SUMMARY",
+              "section": "STUDY",
+              "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN007310/mwtab/json"
+            },
+            {
+              "analysis_id": "AN007311",
+              "field": "STUDY_SUMMARY",
+              "section": "STUDY",
+              "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN007311/mwtab/json"
+            }
+          ],
+          "value": "393P syngeneic model"
+        },
+        "repository_subject_species": {
+          "field_value_sha256": "186455ade807ca3fbf75535f1931939b270092a77de6ca85349a4d36095a4a1b",
+          "source_locators": [
+            {
+              "analysis_id": "AN007310",
+              "field": "SUBJECT_SPECIES",
+              "section": "SUBJECT",
+              "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN007310/mwtab/json"
+            },
+            {
+              "analysis_id": "AN007311",
+              "field": "SUBJECT_SPECIES",
+              "section": "SUBJECT",
+              "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN007311/mwtab/json"
+            }
+          ],
+          "value": "Homo sapiens"
+        }
+      },
+      "evidence_role": "repository_species_identity_concern",
+      "safe_metadata_sha256": "090d995c3f98a7e8fce6a42de0dd238db976d197d1f004638fe70523289f8648",
+      "study_id": "ST004375"
+    }
+  ],
+  "retrieved_at_utc": "2026-09-06T17:22:18+00:00",
+  "schema_version": "mw-lung-cancer-manual-metadata-evidence-1.0"
+}

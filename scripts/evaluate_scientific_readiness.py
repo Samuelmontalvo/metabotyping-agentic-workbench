@@ -54,8 +54,10 @@ GATES = (
         "provenance_and_multi_repository_safety",
         "Retains explicit source provenance, one-to-many repository records, conservative source routing, and checksum-bound unseen-cohort inputs.",
         (
+            "test_audit_mw_lung_cancer",
             "test_metadata_extraction",
             "test_live_sources_metabolomics_workbench",
+            "test_mw_lung_cancer_report",
             "test_source_registry",
             "test_cohort_generalization",
         ),

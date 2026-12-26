@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from ..io import parse_bool, read_csv_rows
+from ..io import parse_bool, parse_optional_bool, read_csv_rows
 from ..models import PublicationRecord
 
 
@@ -17,7 +17,7 @@ def load_publications(path: str | Path) -> list[PublicationRecord]:
                 title=row["title"],
                 doi=row.get("doi") or "not_reported",
                 pmid=row.get("pmid") or "not_reported",
-                human=parse_bool(row.get("human")),
+                human=parse_optional_bool(row.get("human")),
                 exercise=parse_bool(row.get("exercise")),
                 actigraphy=parse_bool(row.get("actigraphy")),
                 metabolomics=parse_bool(row.get("metabolomics")),

@@ -74,6 +74,17 @@ def parse_bool(value: Any) -> bool:
     return str(value).strip().lower() in {"1", "true", "yes", "y"}
 
 
+def parse_optional_bool(value: Any) -> bool | None:
+    """Return a stated boolean, or ``None`` when the cell is blank or states neither.
+
+    Use this where "not documented" must stay distinct from "documented as false".
+    """
+
+    if parse_bool(value):
+        return True
+    return False if str(value).strip().lower() in {"0", "false", "no", "n"} else None
+
+
 def parse_int(value: Any) -> int | None:
     value = str(value).strip()
     if not value or value.lower() in {"unknown", "not_reported", "not_available"}:

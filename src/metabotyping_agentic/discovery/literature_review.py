@@ -291,14 +291,16 @@ def _matches(text: str, patterns: Iterable[str]) -> bool:
     return any(re.search(pattern, text) for pattern in patterns)
 
 
-def _flag(value: bool, basis: str) -> str:
+def _flag(value: bool | None, basis: str) -> str:
     """Render a screening flag with its evidence basis attached.
 
     ``unknown`` is a distinct value from ``no``: a text sweep that found nothing in a
-    record with no abstract has not established absence.
+    record with no abstract has not established absence, and neither has a blank field.
     """
 
     if basis == "structured_field":
+        if value is None:
+            return "unknown:structured_field"
         return "yes:structured_field" if value else "no:structured_field"
     if value:
         return "yes:text_inference"
@@ -523,7 +525,9 @@ def _evidence_tier(record: dict[str, Any]) -> str:
 
 def _species_scope(text: str, has_abstract: bool, structured: dict[str, Any] | None) -> tuple[str, str]:
     if structured is not None:
-        return ("human" if structured.get("human") else "non_human_or_unstated", "structured_field")
+        if structured.get("human") is None:
+            return "not_stated_in_retrieved_text", "structured_field"
+        return ("human" if structured["human"] else "non_human_or_unstated", "structured_field")
     human = _matches(text, HUMAN_PATTERNS)
     rodent = _matches(text, RODENT_PATTERNS)
     other_animal = _matches(text, OTHER_ANIMAL_PATTERNS)
@@ -588,7 +592,7 @@ def screen_record(
 
     def flag(name: str, patterns: Iterable[str]) -> str:
         if structured is not None:
-            return _flag(bool(structured.get(name)), "structured_field")
+            return _flag(structured.get(name), "structured_field")
         return _flag(_matches(text, patterns), text_basis)
 
     human_flag = flag("human", HUMAN_PATTERNS)
@@ -628,7 +632,11 @@ def screen_record(
         # An abstract was returned but names no species and no decisive modality, so the
         # record is unresolved for a different reason than a missing abstract.
         screen_class = "screening_uncertain_insufficient_text"
-        screen_basis_parts.append("uncertain_reason=species_not_stated_in_abstract")
+        screen_basis_parts.append(
+            "uncertain_reason=species_not_stated_in_abstract"
+            if structured is None
+            else "uncertain_reason=human_status_not_documented"
+        )
     else:
         screen_class = "non_relevant_context"
 
@@ -716,7 +724,11 @@ def build_escalations(screened: Iterable[dict[str, Any]], retrieval_provenance: 
                 {
                     "record_key": row["record_key"],
                     "escalation": "unscreenable_record",
-                    "reason": "retrieved record carries no abstract and no decisive title signal",
+                    "reason": (
+                        "the source record does not say whether participants were human"
+                        if "uncertain_reason=human_status_not_documented" in row["screen_basis"]
+                        else "retrieved record carries no abstract and no decisive title signal"
+                    ),
                     "decision_needed": "obtain full text or exclude explicitly; do not treat as screened-out",
                     "title": row["title"],
                     "record_url": row["record_url"],

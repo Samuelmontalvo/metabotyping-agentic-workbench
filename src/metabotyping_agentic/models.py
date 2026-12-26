@@ -77,7 +77,8 @@ class PublicationRecord(WorkbenchModel):
     title: str
     doi: str = "not_reported"
     pmid: str = "not_reported"
-    human: bool = False
+    # ``None`` means the source does not say; only ``False`` documents a non-human study.
+    human: bool | None = None
     exercise: bool = False
     actigraphy: bool = False
     metabolomics: bool = False

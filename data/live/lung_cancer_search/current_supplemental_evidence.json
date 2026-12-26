@@ -1,0 +1,141 @@
+{
+  "persistence_boundary": "No local_sample_id, mb_sample_id, raw filename, sample-level factor row, or quantitative metabolite value is persisted; full responses are represented only by aggregate counts and SHA-256 digests.",
+  "records": [
+    {
+      "aggregate_factor_evidence": {
+        "factor_row_count": 123,
+        "factor_rows_with_blank_raw_data_value": 123,
+        "factor_rows_with_raw_data_filename": 0,
+        "factor_rows_without_raw_data_key": 0,
+        "lung_cancer_type_factor_row_count": 6,
+        "lung_cell_line_evidence": {
+          "A549": {
+            "derivation_counts": {
+              "local_sample_id_exact_or_numeric_suffix": 2
+            },
+            "row_count": 2
+          },
+          "NCI-H1299": {
+            "derivation_counts": {
+              "local_sample_id_exact_or_numeric_suffix": 2
+            },
+            "row_count": 2
+          },
+          "NCI-H441": {
+            "derivation_counts": {
+              "local_sample_id_exact_or_numeric_suffix": 2
+            },
+            "row_count": 2
+          }
+        },
+        "lung_cell_line_unresolved_row_count": 0,
+        "lung_cell_lines": [
+          "A549",
+          "NCI-H1299",
+          "NCI-H441"
+        ],
+        "sample_source_counts": {
+          "Cultured cells": 123
+        },
+        "species_counts": {
+          "not_reported": 123
+        }
+      },
+      "analyses": [
+        {
+          "analysis_id": "AN008703",
+          "analysis_summary": "None (Direct infusion) UNSPECIFIED ION MODE",
+          "analysis_type": "MS",
+          "chromatography_type": "None (Direct infusion)",
+          "ms_instrument_name": "Thermo Q Exactive Orbitrap",
+          "ms_instrument_type": "Orbitrap",
+          "study_id": "ST005114",
+          "units": "pmol"
+        }
+      ],
+      "availability": {
+        "interpretation_boundary": "Each probe records a nonempty 2xx response, empty 2xx response, exact HTTP error, timeout, or transport error. Probe failure is not converted to asset absence, and blank or absent factor raw_data fields (as recorded by the field-state counts) do not establish that raw files are globally absent.",
+        "named_metabolite_download": {
+          "content_length": "",
+          "content_type": "text/html; charset=UTF-8",
+          "final_url": "https://www.metabolomicsworkbench.org/data/data_table_output.php?STUDY_ID=ST005114&STUDY_TYPE=MS&RESULT_TYPE=1",
+          "first_byte_hex": "20",
+          "has_content": true,
+          "http_status": 200,
+          "last_modified": "",
+          "status": "available"
+        },
+        "structured_data_endpoint": {
+          "has_content": false,
+          "http_status": null,
+          "status": "timeout"
+        },
+        "supplementary_archive": {
+          "content_length": "2306149",
+          "content_type": "application/zip",
+          "final_url": "https://www.metabolomicsworkbench.org/studydownload/ST005114_SUPPLEMENTARY.zip",
+          "first_byte_hex": "50",
+          "has_content": true,
+          "http_status": 200,
+          "last_modified": "Tue, 25 Aug 2026 17:20:15 GMT",
+          "status": "available"
+        }
+      },
+      "discovery_basis": "reviewer-nominated post-snapshot accession plus current structured metadata and aggregate factor verification",
+      "inclusion_status": "supplemental_candidate_requires_human_review",
+      "missing_or_unknown_evidence": {
+        "analysis_fields_not_reported": [
+          "ion_source"
+        ],
+        "factor_species": "not reported in 123 of 123 factor rows; Homo sapiens comes from the summary",
+        "post_snapshot_discovery_universe": "not preserved by this targeted supplement refresher",
+        "raw_file_availability": "unknown/incomplete; observed 0 nonblank, 123 blank, and 0 absent raw_data field(s) across 123 factor rows; this metadata-only probe does not establish repository-wide absence"
+      },
+      "response_checksums_sha256": {
+        "analysis": "90db78ded83f866114fb8dbf108481efdef99d113bf4027bbe5fad5fcbe5e06f",
+        "disease": "18a7618e319464c60b7597d94f90d7be5435fa7a425db4f83fcf91fced3f6b4a",
+        "factors": "39c588b2776f3dff29bdc40ea5b2b4494df96948a93bfa0a20530c2210b417b3",
+        "source": "f4b3a36388d6f88019877f70500b244cb72869fc3a1a7300d57bcb73ab6c7698",
+        "summary": "61420d8280cc6efc9d9cc339983a89fcba35a9fff4764f344e71d8bd6763f892"
+      },
+      "review_class": "human_in_vitro_cell_post_snapshot_factor_verified",
+      "review_questions": [
+        "Confirm the lung-line assignments and whether all six rows are biological or technical replicates.",
+        "Determine whether raw instrument files exist despite blank or absent factor raw_data fields.",
+        "Keep this cultured-cell evidence separate from human-participant cohorts."
+      ],
+      "source_urls": {
+        "analysis": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST005114/analysis",
+        "disease": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST005114/disease",
+        "factors": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST005114/factors",
+        "named_metabolite_download": "https://www.metabolomicsworkbench.org/data/data_table_output.php?STUDY_ID=ST005114&STUDY_TYPE=MS&RESULT_TYPE=1",
+        "project_doi": "https://doi.org/10.21228/M8X29C",
+        "source": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST005114/source",
+        "structured_data": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST005114/data",
+        "study_page": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST005114",
+        "summary": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST005114/summary",
+        "supplementary_archive": "https://www.metabolomicsworkbench.org/studydownload/ST005114_SUPPLEMENTARY.zip"
+      },
+      "structured_context": {
+        "disease_values": [
+          "Cancer"
+        ],
+        "sample_sources": [
+          "Cancer cells"
+        ]
+      },
+      "study_id": "ST005114",
+      "summary": {
+        "analysis_type": "MS(Dir. Inf.)",
+        "license": "CC BY 4.0",
+        "number_of_samples": "123",
+        "release_date": "2026-08-27",
+        "species": "Homo sapiens",
+        "study_id": "ST005114",
+        "study_title": "Lipidomes of 59 human cancer cell lines across 11 cancer types plus 3 immortalised reference lines"
+      }
+    }
+  ],
+  "retrieved_at_utc": "2026-09-06T17:24:35+00:00",
+  "schema_version": "mw-lung-cancer-current-supplements-1.1"
+}

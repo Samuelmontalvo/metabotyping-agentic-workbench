@@ -3,13 +3,14 @@
     "error": 0,
     "expected_failure": 0,
     "failed": 0,
-    "passed": 337,
+    "passed": 377,
     "skipped": 0,
     "unexpected_success": 0
   },
   "discovered_modules": [
     "test_analysis_linalg",
     "test_assay_harmonization",
+    "test_audit_mw_lung_cancer",
     "test_benchmark",
     "test_biomarker_reproduction",
     "test_cli_frontend_parity",
@@ -31,6 +32,7 @@
     "test_models",
     "test_motrpac_alignment",
     "test_motrpac_volcano_compare",
+    "test_mw_lung_cancer_report",
     "test_network_boundary",
     "test_pilot_reproducibility",
     "test_quality_scoring",
@@ -67,7 +69,7 @@
         "error": 0,
         "expected_failure": 0,
         "failed": 0,
-        "passed": 11,
+        "passed": 12,
         "skipped": 0,
         "unexpected_success": 0
       },
@@ -87,34 +89,38 @@
       ],
       "purpose": "Validates stable core-model serialization, inclusion criteria, repository-aware recommendation rules, and mirage detection.",
       "status": "pass",
-      "tests": 11
+      "tests": 12
     },
     {
       "counts": {
         "error": 0,
         "expected_failure": 0,
         "failed": 0,
-        "passed": 27,
+        "passed": 61,
         "skipped": 0,
         "unexpected_success": 0
       },
       "missing_modules": [],
       "modules": [
+        "test_audit_mw_lung_cancer",
         "test_metadata_extraction",
         "test_live_sources_metabolomics_workbench",
+        "test_mw_lung_cancer_report",
         "test_source_registry",
         "test_cohort_generalization"
       ],
       "name": "provenance_and_multi_repository_safety",
       "observed_modules": [
+        "test_audit_mw_lung_cancer",
         "test_cohort_generalization",
         "test_live_sources_metabolomics_workbench",
         "test_metadata_extraction",
+        "test_mw_lung_cancer_report",
         "test_source_registry"
       ],
       "purpose": "Retains explicit source provenance, one-to-many repository records, conservative source routing, and checksum-bound unseen-cohort inputs.",
       "status": "pass",
-      "tests": 27
+      "tests": 61
     },
     {
       "counts": {
@@ -190,7 +196,7 @@
         "error": 0,
         "expected_failure": 0,
         "failed": 0,
-        "passed": 10,
+        "passed": 14,
         "skipped": 0,
         "unexpected_success": 0
       },
@@ -204,7 +210,7 @@
       ],
       "purpose": "Checks paired Codex/Claude skill contracts, implementation links, and agent review boundaries.",
       "status": "pass",
-      "tests": 10
+      "tests": 14
     },
     {
       "counts": {
@@ -324,7 +330,7 @@
         "error": 0,
         "expected_failure": 0,
         "failed": 0,
-        "passed": 24,
+        "passed": 25,
         "skipped": 0,
         "unexpected_success": 0
       },
@@ -338,7 +344,7 @@
       ],
       "purpose": "Validates that an unreachable literature index is recorded as unavailable rather than as zero hits, that truncated or relevance-ranked sweeps are never declared complete, that unscreenable records and unlocated subject names stay unresolved instead of excluded, and that preprint, peer-reviewed and retracted records keep separate evidence tiers.",
       "status": "pass",
-      "tests": 24
+      "tests": 25
     },
     {
       "counts": {
@@ -416,7 +422,7 @@
   "nonpassing_tests": [],
   "schema_version": "1.0",
   "strict_release_gate_status": "pass",
-  "tests_run": 337,
+  "tests_run": 377,
   "unmapped_modules": [],
   "unmapped_nonpassing_tests": [],
   "validation_scope": "offline deterministic repository regression tests over synthetic fixtures and checksum-bound cached public artifacts"
