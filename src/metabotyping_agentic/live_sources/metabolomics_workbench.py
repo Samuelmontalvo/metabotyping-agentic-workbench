@@ -21,7 +21,7 @@ from ..evaluation.motrpac_alignment import align_motrpac
 from ..evaluation.quality_scoring import score_quality
 from ..extraction.metadata_cards import extract_metadata_cards
 from ..extraction.variable_inventory import extract_variable_inventory
-from ..io import ensure_dir, parse_int, write_csv_rows, write_json
+from ..io import ensure_dir, is_stated, parse_int, write_csv_rows, write_json
 from ..reports.render import render_evaluation_report, render_motrpac_alignment_report
 from ..sample_matrix import has_blood_derived_sample_matrix
 from ..species import human_status_from_species
@@ -294,7 +294,10 @@ def _classification_dimensions(
         for entry in entries:
             metadata = entry.get("metadata", {})
             if isinstance(metadata, dict):
-                observed.setdefault(section, set()).update(metadata)
+                # A field the submitter left blank is missing context, not evidence.
+                observed.setdefault(section, set()).update(
+                    field for field, value in metadata.items() if is_stated(value)
+                )
     return {
         "study_context": bool(
             observed.get("PROJECT", set()) & {"PROJECT_TITLE", "PROJECT_SUMMARY"}
@@ -340,7 +343,9 @@ def fetch_mwtab_classification_metadata(
 
     Retrieval failures and malformed analysis responses are represented as
     records and make ``complete`` false. This prevents a partial response from
-    being interpreted as complete metadata coverage.
+    being interpreted as complete metadata coverage. Null, blank, and placeholder
+    fields are returned as the source wrote them but do not count toward
+    ``classification_sufficient``.
     """
 
     normalized_study_id = study_id.strip().upper()

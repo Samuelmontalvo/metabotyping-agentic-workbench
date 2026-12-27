@@ -68,6 +68,29 @@ def to_plain(value: Any) -> Any:
     return value
 
 
+# What source records hold when nobody filled a field in.
+_UNSTATED_VALUES = frozenset(
+    {
+        "",
+        "-",
+        "n/a",
+        "na",
+        "none",
+        "unknown",
+        "unspecified",
+        "not_reported",
+        "not_available",
+        "not_applicable",
+    }
+)
+
+
+def is_stated(value: Any) -> bool:
+    """Return whether a source field says something, not a null, blank, or placeholder."""
+
+    return str(value).strip().lower().replace(" ", "_") not in _UNSTATED_VALUES
+
+
 def parse_bool(value: Any) -> bool:
     if isinstance(value, bool):
         return value

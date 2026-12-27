@@ -5,24 +5,13 @@ from __future__ import annotations
 import re
 from typing import Any
 
+from .io import is_stated
+
 _HUMAN_NAME = re.compile(r"(?:human|homo sapiens)(?:\s*\((?:human|homo sapiens)\))?", re.IGNORECASE)
 _HUMAN_MENTION = re.compile(r"human|\bhomo\b|sapien", re.IGNORECASE)
 _SEPARATOR = re.compile(r"[;,+/|&]|\band\b", re.IGNORECASE)
-# What repositories store when nobody named a species.
-_UNSTATED = {
-    "",
-    "-",
-    "n/a",
-    "na",
-    "none",
-    "unknown",
-    "unspecified",
-    "not_reported",
-    "not_available",
-    "not_applicable",
-    "mixed",
-    "various",
-}
+# Several species, none of them named.
+_UNNAMED = {"mixed", "various"}
 
 
 def human_status_from_species(species: Any) -> bool | None:
@@ -35,7 +24,7 @@ def human_status_from_species(species: Any) -> bool | None:
     """
 
     text = str(species or "").strip()
-    if text.lower().replace(" ", "_") in _UNSTATED:
+    if not is_stated(text) or text.lower() in _UNNAMED:
         return None
     names = [name.strip() for name in _SEPARATOR.split(text) if name.strip()]
     if names and all(_HUMAN_NAME.fullmatch(name) for name in names):

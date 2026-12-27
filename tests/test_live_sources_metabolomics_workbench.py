@@ -342,6 +342,40 @@ class MetabolomicsWorkbenchLiveSourceTests(unittest.TestCase):
             ["organism_context", "specimen_context", "study_context"],
         )
 
+    def test_mwtab_helper_does_not_count_undocumented_fields_as_context(self):
+        def classify(title, species, sample_type):
+            mwtab = {
+                "METABOLOMICS WORKBENCH": {
+                    "STUDY_ID": "ST000111",
+                    "ANALYSIS_ID": "AN000111",
+                },
+                "STUDY": {"STUDY_TITLE": title},
+                "SUBJECT": {"SUBJECT_SPECIES": species},
+                "COLLECTION": {"SAMPLE_TYPE": sample_type},
+            }
+            index = {"analysis_id": "AN000111"}
+            return fetch_mwtab_classification_metadata(
+                "ST000111",
+                fetcher=lambda url: mwtab if url.endswith("/mwtab/json") else index,
+            )
+
+        every_dimension = ["organism_context", "specimen_context", "study_context"]
+        for values, missing in (
+            (("", None, "   "), every_dimension),
+            (("-", "N/A", "Not reported"), every_dimension),
+            (("A title", "-", "Blood"), ["organism_context"]),
+            (("A title", "Homo sapiens", "Blood"), []),
+        ):
+            with self.subTest(values=values):
+                result = classify(*values)
+
+                self.assertEqual(result["missing_classification_dimensions"], missing)
+                self.assertEqual(result["classification_sufficient"], not missing)
+                # Retrieval still succeeded, and the source's own wording is kept.
+                self.assertTrue(result["retrieval_complete"])
+                subject = result["analyses"][0]["metadata_sections"]["SUBJECT"]
+                self.assertEqual(subject["SUBJECT_SPECIES"], values[1])
+
     def test_live_intake_normalizes_metadata_without_persisting_sample_rows(self):
         with tempfile.TemporaryDirectory() as tmp:
             result = ingest_metabolomics_workbench_study(

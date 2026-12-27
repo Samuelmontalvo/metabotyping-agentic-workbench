@@ -5,8 +5,8 @@ This report executes the repository's offline deterministic behavioral gates ove
 ## Result
 
 - Strict synthetic release gate: **PASS**.
-- Tests run: 377.
-- Counts: passed=377, failed=0, error=0, skipped=0, expected_failure=0, unexpected_success=0.
+- Tests run: 378.
+- Counts: passed=378, failed=0, error=0, skipped=0, expected_failure=0, unexpected_success=0.
 
 ## Behavioral gates
 
@@ -14,7 +14,7 @@ This report executes the repository's offline deterministic behavioral gates ove
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
 | `identity_and_assay_harmonization` | PASS | 13 | 13 | 0 | 0 | 0 | Blocks name-only identity, unresolved isomers, unsafe pooling, cross-study batch correction, and irreversible imputation. |
 | `discovery_and_core_model_contracts` | PASS | 12 | 12 | 0 | 0 | 0 | Validates stable core-model serialization, inclusion criteria, repository-aware recommendation rules, and mirage detection. |
-| `provenance_and_multi_repository_safety` | PASS | 61 | 61 | 0 | 0 | 0 | Retains explicit source provenance, one-to-many repository records, conservative source routing, and checksum-bound unseen-cohort inputs. |
+| `provenance_and_multi_repository_safety` | PASS | 62 | 62 | 0 | 0 | 0 | Retains explicit source provenance, one-to-many repository records, conservative source routing, and checksum-bound unseen-cohort inputs. |
 | `statistical_and_review_safety` | PASS | 14 | 14 | 0 | 0 | 0 | Keeps uncertain mappings or annotations review-gated and validates effect-search multiplicity semantics. |
 | `dataset_readiness_and_motrpac_alignment` | PASS | 12 | 12 | 0 | 0 | 0 | Validates deterministic dataset-readiness scoring and evidence-aware MoTrPAC metadata-alignment gates. |
 | `motrpac_style_plotting` | PASS | 26 | 26 | 0 | 0 | 0 | Validates MoTrPAC contrast/FDR semantics, release and coverage gates, hierarchy views, deterministic exports, and optional renderers. |
