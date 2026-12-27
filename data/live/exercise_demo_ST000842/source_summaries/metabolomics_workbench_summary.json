@@ -1,0 +1,35 @@
+{
+  "analysis_count": 8,
+  "biospecimen_timing": "Sample type:Muscles; Sample type:Plasma; Sample type:Pooled sample; Visit #:1; Visit #:4; Visit #:5; Visit #:Pooled muscles; Visit #:Pooled plasma",
+  "data_endpoint_available": true,
+  "data_endpoint_checked": true,
+  "metabolite_count": 833,
+  "note": "Sample-level factors and quantitative data matrices were not persisted.",
+  "sample_count": 62,
+  "sample_matrix": "Blood",
+  "source_urls": {
+    "analysis": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST000842/analysis",
+    "data": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST000842/data",
+    "factors": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST000842/factors",
+    "metabolites": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST000842/metabolites",
+    "summary": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST000842/summary"
+  },
+  "study_id": "ST000842",
+  "summary": {
+    "analysis_type": "LC-MS",
+    "institute": "University of Michigan",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "number_of_samples": "62",
+    "release_date": "2018-02-07",
+    "revision_comment": "-",
+    "revision_datetime": "-",
+    "revision_no": "1",
+    "species": "Homo sapiens",
+    "study_id": "ST000842",
+    "study_title": "Muscle and plasma before and after exercise",
+    "study_url": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?StudyID=ST000842",
+    "submission_date": "2017-08-02",
+    "version": "1"
+  }
+}

@@ -59,7 +59,14 @@ def score_publication(
     required_terms = criteria.required_terms if criteria is not None else ["human", "metabolomics"]
     unmet_required = [term for term in required_terms if not _term_present(publication, term)]
     if unmet_required:
-        rationale = "Excluded because required criteria were not satisfied: " + ", ".join(unmet_required) + "."
+        # Unknown evidence cannot be promoted, but it is not a documented failure either.
+        described = [
+            f"{term} (not documented; confirm from the source)"
+            if getattr(publication, _normalize_term(term), False) is None
+            else term
+            for term in unmet_required
+        ]
+        rationale = "Excluded because required criteria were not satisfied: " + ", ".join(described) + "."
         return Recommendation(
             study_id=publication.study_id,
             recommendation_class=RecommendationClass.EXCLUDED,

@@ -1,0 +1,834 @@
+study_id,source_variable,label,unit,timing,modality,description
+ST000842,AN001356::LPC 16:0,LPC 16:0,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 16:0 LYSO PC (M+HCOO)-; RefMet: LPC 16:0.
+ST000842,AN001356::LPE 18:0,LPE 18:0,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 18:0 LYSO-PE (M-H)-; RefMet: LPE 18:0.
+ST000842,AN001356::Lumazine,Lumazine,Counts,not_reported,metabolomics,"Metabolomics Workbench named metabolite. Reported name: 2,4-DIHYDROXYPTERIDINE (M-H)-; RefMet: Lumazine."
+ST000842,AN001356::2-Deoxy-glucose,2-Deoxy-glucose,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 2-DEOXY-D-GLUCOSE (M+Cl)-; RefMet: 2-Deoxy-glucose.
+ST000842,AN001356::2-Hydroxy-3-methylbutyric acid,2-Hydroxy-3-methylbutyric acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 2-HYDROXY-3-METHYLBUTYRIC ACID (M-H)-; RefMet: 2-Hydroxy-3-methylbutyric acid.
+ST000842,AN001356::Oxoadipic acid,Oxoadipic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 2-OXOADIPIC ACID (M-H)-; RefMet: Oxoadipic acid.
+ST000842,AN001356::Hydroxyphenyllactic acid,Hydroxyphenyllactic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 3-(4-HYDROXYPHENYL)LACTIC ACID (M-H)-; RefMet: Hydroxyphenyllactic acid.
+ST000842,AN001356::3-Dehydroshikimic acid,3-Dehydroshikimic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 3-DEHYDROSHIKIMIC ACID (M-H)-; RefMet: 3-Dehydroshikimic acid.
+ST000842,AN001356::3-Hydroxymethylglutaric acid,3-Hydroxymethylglutaric acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 3-HYDROXY-3-METHYLGLUTARIC ACID (M-H)-; RefMet: 3-Hydroxymethylglutaric acid.
+ST000842,AN001356::3-Methylxanthine,3-Methylxanthine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 3-METHYLXANTHINE (M-H)-; RefMet: 3-Methylxanthine.
+ST000842,AN001356::4-Hydroxybenzoic acid,4-Hydroxybenzoic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 4-HYDROXYBENZOIC ACID (M-H)-; RefMet: 4-Hydroxybenzoic acid.
+ST000842,AN001356::4-Nitrophenol,4-Nitrophenol,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 4-NITROPHENOL (M-H)-; RefMet: 4-Nitrophenol.
+ST000842,AN001356::4-Pyridoxic acid,4-Pyridoxic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 4-PYRIDOXIC ACID (M-H)-; RefMet: 4-Pyridoxic acid.
+ST000842,AN001356::5'-Methylthioadenosine,5'-Methylthioadenosine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 5'-METHYLTHIOADENOSINE (M+Cl)-; RefMet: 5'-Methylthioadenosine.
+ST000842,AN001356::Pyroglutamic acid,Pyroglutamic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 5-OXOPROLINE (M-H)-; RefMet: Pyroglutamic acid.
+ST000842,AN001356::Adipic acid,Adipic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ADIPIC ACID (M-H)-; RefMet: Adipic acid.
+ST000842,AN001356::2-Hydroxyisobutyric acid,2-Hydroxyisobutyric acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ALPHA-HYDROXYISOBUTYRIC ACID (M-H)-; RefMet: 2-Hydroxyisobutyric acid.
+ST000842,AN001356::2-Oxoglutaric acid,2-Oxoglutaric acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ALPHA-KETO-GLUTARIC ACID (M-H)-; RefMet: 2-Oxoglutaric acid.
+ST000842,AN001356::alpha-Linolenic acid,alpha-Linolenic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ALPHA-LINOLENIC ACID (M+HCOO)-; RefMet: alpha-Linolenic acid.
+ST000842,AN001356::Arachidic acid,Arachidic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ARACHIDIC ACID (M-H)-; RefMet: Arachidic acid.
+ST000842,AN001356::Arachidonic acid,Arachidonic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ARACHIDONIC ACID (M-H)-; RefMet: Arachidonic acid.
+ST000842,AN001356::Azelaic acid,Azelaic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: AZELAIC ACID (M-H)-; RefMet: Azelaic acid.
+ST000842,AN001356::Behenic acid,Behenic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: BEHENIC ACID (M-H)-; RefMet: Behenic acid.
+ST000842,AN001356::Benzoic acid,Benzoic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: BENZOIC ACID (M-H)-; RefMet: Benzoic acid.
+ST000842,AN001356::Biliverdin,Biliverdin,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: BILIVERDIN (M-H)-; RefMet: Biliverdin.
+ST000842,AN001356::Carnosine,Carnosine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CARNOSINE (M-H)-; RefMet: Carnosine.
+ST000842,AN001356::Cholic acid,Cholic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CHOLIC ACID (M-H)-; RefMet: Cholic acid.
+ST000842,AN001356::cis-Gondoic acid,cis-Gondoic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CIS-11-EICOSENOIC ACID (M-H)-; RefMet: cis-Gondoic acid.
+ST000842,AN001356::Adrenic acid,Adrenic acid,Counts,not_reported,metabolomics,"Metabolomics Workbench named metabolite. Reported name: CIS-7,10,13,16-DOCOSATETRAENOIC ACID (M+HCOO)-; RefMet: Adrenic acid."
+ST000842,AN001356::Citramalic acid,Citramalic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CITRAMALIC ACID (M-H)-; RefMet: Citramalic acid.
+ST000842,AN001356::Citric acid,Citric acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CITRIC ACID (M-H)-; RefMet: Citric acid.
+ST000842,AN001356::Corticosterone,Corticosterone,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CORTICOSTERONE (M+Cl)-; RefMet: Corticosterone.
+ST000842,AN001356::Cortisol,Cortisol,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CORTISOL (M+Cl)-; RefMet: Cortisol.
+ST000842,AN001356::Cortisone,Cortisone,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CORTISONE (M+Cl)-; RefMet: Cortisone.
+ST000842,AN001356::Creatine,Creatine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CREATINE (M-H)-; RefMet: Creatine.
+ST000842,AN001356::Dehydroascorbic acid,Dehydroascorbic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DEHYDROASCORBIC ACID (M-H)-; RefMet: Dehydroascorbic acid.
+ST000842,AN001356::Deoxyuridine,Deoxyuridine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DEOXYURIDINE (M+Cl)-; RefMet: Deoxyuridine.
+ST000842,AN001356::Docosahexaenoic acid,Docosahexaenoic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DOCOSAHEXAENOIC ACID (M-H)-; RefMet: Docosahexaenoic acid.
+ST000842,AN001356::Standard,Standard,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: EPIBRASSINOLIDE [ISTD] (M+HCOO)-; RefMet: Standard.
+ST000842,AN001356::cis-Erucic acid,cis-Erucic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ERUCIC ACID (M-H)-; RefMet: cis-Erucic acid.
+ST000842,AN001356::Fumaric acid,Fumaric acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: FUMARIC ACID (2M-H)-; RefMet: Fumaric acid.
+ST000842,AN001356::Gluconic acid,Gluconic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: GLUCONIC ACID (M-H)-; RefMet: Gluconic acid.
+ST000842,AN001356::Glucose,Glucose,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: GLUCOSE (M+Cl)-; RefMet: Glucose.
+ST000842,AN001356::Oxidized glutathione,Oxidized glutathione,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: GLUTATHIONE (OXIDIZED) (M-H)-; RefMet: Oxidized glutathione.
+ST000842,AN001356::Glyceric acid,Glyceric acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: GLYCERIC ACID (M-H)-; RefMet: Glyceric acid.
+ST000842,AN001356::Margaric acid,Margaric acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: HEPTADECANOIC ACID (M-H)-; RefMet: Margaric acid.
+ST000842,AN001356::Hippuric acid,Hippuric acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: HIPPURIC ACID (M-H)-; RefMet: Hippuric acid.
+ST000842,AN001356::Hyodeoxycholic acid,Hyodeoxycholic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: HYODEOXYCHOLIC ACID (M-H)-; RefMet: Hyodeoxycholic acid.
+ST000842,AN001356::Carboxyibuprofen,Carboxyibuprofen,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: IBUPROFEN CARBOXYLIC ACID (M-H)-; RefMet: Carboxyibuprofen.
+ST000842,AN001356::Ibuprofen,Ibuprofen,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: IBUPROFEN (M-H)-; RefMet: Ibuprofen.
+ST000842,AN001356::IMP,IMP,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: INOSINE 5'-PHOSPHATE (M-H)-; RefMet: IMP.
+ST000842,AN001356::Inosine,Inosine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: INOSINE (M+Cl)-; RefMet: Inosine.
+ST000842,AN001356::Isocitric acid,Isocitric acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ISOCITRIC ACID (M-H)-; RefMet: Isocitric acid.
+ST000842,AN001356::Lauric acid,Lauric acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: LAURIC ACID (M-H)-; RefMet: Lauric acid.
+ST000842,AN001356::Lignoceric acid,Lignoceric acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: LIGNOCERIC ACID (M-H)-; RefMet: Lignoceric acid.
+ST000842,AN001356::Linoleic acid,Linoleic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: LINOLEIC ACID (M-H)-; RefMet: Linoleic acid.
+ST000842,AN001356::Maleic acid,Maleic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: MALEIC ACID (M-H)-; RefMet: Maleic acid.
+ST000842,AN001356::Malic acid,Malic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: MALIC ACID (M-H)-; RefMet: Malic acid.
+ST000842,AN001356::Mandelic acid,Mandelic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: MANDELIC ACID #2 (M-H)-; RefMet: Mandelic acid.
+ST000842,AN001356::Methylmalonic acid,Methylmalonic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: METHYLMALONIC ACID (M-H)-; RefMet: Methylmalonic acid.
+ST000842,AN001356::Myristic acid,Myristic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: MYRISTIC ACID (M-H)-; RefMet: Myristic acid.
+ST000842,AN001356::Myristoleic acid,Myristoleic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: MYRISTOLEIC ACID (M-H)-; RefMet: Myristoleic acid.
+ST000842,AN001356::N-Acetylalanine,N-Acetylalanine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: N-ACETYL-L-ALANINE (M-H)-; RefMet: N-Acetylalanine.
+ST000842,AN001356::NAD,NAD,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: NAD (M-H)-; RefMet: NAD.
+ST000842,AN001356::Nervonic acid,Nervonic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: NERVONIC ACID (M-H)-; RefMet: Nervonic acid.
+ST000842,AN001356::MG 18:1,MG 18:1,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: OLEOYL-GLYCEROL (M+HCOO)-; RefMet: MG 18:1.
+ST000842,AN001356::Oxaloacetic acid,Oxaloacetic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: OXALOACETIC ACID (M-H)-[-H2O]; RefMet: Oxaloacetic acid.
+ST000842,AN001356::Palmitic acid,Palmitic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PALMITIC ACID (M-H)-; RefMet: Palmitic acid.
+ST000842,AN001356::Palmitoleic acid,Palmitoleic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PALMITOLEIC ACID (M-H)-; RefMet: Palmitoleic acid.
+ST000842,AN001356::Pantothenic acid,Pantothenic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PANTOTHENIC ACID (M+Cl)-; RefMet: Pantothenic acid.
+ST000842,AN001356::Phenylalanine,Phenylalanine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PHENYLALANINE (M-H)-; RefMet: Phenylalanine.
+ST000842,AN001356::Phosphocreatine,Phosphocreatine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PHOSPHOCREATINE (M-H)-; RefMet: Phosphocreatine.
+ST000842,AN001356::Phthalic acid,Phthalic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PHTHALIC ACID (M-H)-; RefMet: Phthalic acid.
+ST000842,AN001356::Phytanic acid,Phytanic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PHYTANIC ACID (M-H)-; RefMet: Phytanic acid.
+ST000842,AN001356::Pyruvic acid,Pyruvic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PYRUVIC ACID (M-H)-; RefMet: Pyruvic acid.
+ST000842,AN001356::Retinoic acid,Retinoic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: RETINOIC ACID (M-H)-; RefMet: Retinoic acid.
+ST000842,AN001356::Salicylic acid,Salicylic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SALICYLATE #2 (M-H)-; RefMet: Salicylic acid.
+ST000842,AN001356::Stearic acid,Stearic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: STEARIC ACID (M-H)-; RefMet: Stearic acid.
+ST000842,AN001356::Suberic acid,Suberic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SUBERIC ACID (M-H)-; RefMet: Suberic acid.
+ST000842,AN001356::Succinic acid,Succinic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SUCCINIC ACID (M-H)-; RefMet: Succinic acid.
+ST000842,AN001356::Theophylline,Theophylline,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: THEOPHYLLINE (M-H)-; RefMet: Theophylline.
+ST000842,AN001356::trans-Aconitic acid,trans-Aconitic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TRANS-ACONITIC ACID (M-H)-; RefMet: trans-Aconitic acid.
+ST000842,AN001356::trans-Vaccenic acid,trans-Vaccenic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TRANS-VACCENIC ACID (M-H)-; RefMet: trans-Vaccenic acid.
+ST000842,"AN001356::1,2,3-Propanetricarboxylic acid","1,2,3-Propanetricarboxylic acid",Counts,not_reported,metabolomics,"Metabolomics Workbench named metabolite. Reported name: TRICARBALLYLIC ACID (M-H)-[-H2O]; RefMet: 1,2,3-Propanetricarboxylic acid."
+ST000842,AN001356::Tricosylic acid,Tricosylic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TRICOSANOIC ACID (M-H)-; RefMet: Tricosylic acid.
+ST000842,AN001356::Tryptophan,Tryptophan,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TRYPTOPHAN (M-H)-; RefMet: Tryptophan.
+ST000842,AN001356::Tyrosine,Tyrosine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TYROSINE (M-H)-; RefMet: Tyrosine.
+ST000842,AN001356::Uric acid,Uric acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: URIC ACID (M-H)-; RefMet: Uric acid.
+ST000842,AN001356::Uridine,Uridine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: URIDINE (M+Cl)-; RefMet: Uridine.
+ST000842,AN001356::Ursodeoxycholic acid,Ursodeoxycholic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: URSODIOL (M+HCOO)-; RefMet: Ursodeoxycholic acid.
+ST000842,AN001357::LPC 16:0,LPC 16:0,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 16:0 LYSO PC (M+H)+; RefMet: LPC 16:0.
+ST000842,AN001357::LPE 18:0,LPE 18:0,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 18:0 LYSO-PE (M+H)+; RefMet: LPE 18:0.
+ST000842,AN001357::1-Aminocyclopropanecarboxylic acid,1-Aminocyclopropanecarboxylic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 1-AMINOCYCLOPROPANE-1-CARBOXYLIC ACID (M+H)+; RefMet: 1-Aminocyclopropanecarboxylic acid.
+ST000842,AN001357::1-Methyladenosine,1-Methyladenosine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 1-METHYLADENOSINE (M+H)+; RefMet: 1-Methyladenosine.
+ST000842,"AN001357::3',5' cyclic AMP","3',5' cyclic AMP",Counts,not_reported,metabolomics,"Metabolomics Workbench named metabolite. Reported name: 3',5'-CYCLIC AMP (M+H)+; RefMet: 3',5' cyclic AMP."
+ST000842,AN001357::3-Dehydroxycarnitine,3-Dehydroxycarnitine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 3-DEHYDROXYCARNITINE (M+H)+; RefMet: 3-Dehydroxycarnitine.
+ST000842,AN001357::CAR 12:0;OH,CAR 12:0;OH,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 3-HYDROXYLAUROYLCARNITINE (*) (M+H)+; RefMet: CAR 12:0;OH.
+ST000842,AN001357::3-O-Methyl-DOPA,3-O-Methyl-DOPA,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 3-METHOXYTYROSINE (M+H)+; RefMet: 3-O-Methyl-DOPA.
+ST000842,AN001357::3-Methylhistamine,3-Methylhistamine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 3-METHYLHISTAMINE (M+H)+; RefMet: 3-Methylhistamine.
+ST000842,AN001357::3alpha-Androstanediol,3alpha-Androstanediol,Counts,not_reported,metabolomics,"Metabolomics Workbench named metabolite. Reported name: 5ALPHA-ANDROSTANE-3ALPHA,17BETA-DIOL (M+Na)+; RefMet: 3alpha-Androstanediol."
+ST000842,AN001357::5-Aminopentanoic acid,5-Aminopentanoic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 5-AMINOPENTANOIC ACID (M+H)+; RefMet: 5-Aminopentanoic acid.
+ST000842,AN001357::5'-Methylthioadenosine,5'-Methylthioadenosine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 5'-METHYLTHIOADENOSINE (M+H)+; RefMet: 5'-Methylthioadenosine.
+ST000842,AN001357::CAR 2:0,CAR 2:0,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ACETYLCARNITINE (M+H)+; RefMet: CAR 2:0.
+ST000842,AN001357::Adipic acid,Adipic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ADIPIC ACID (M+Na)+; RefMet: Adipic acid.
+ST000842,AN001357::alpha-Tocopherol,alpha-Tocopherol,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ALPHA-TOCOPHEROL (M+H)+; RefMet: alpha-Tocopherol.
+ST000842,AN001357::Azelaic acid,Azelaic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: AZELAIC ACID (M+H)+[-H2O]; RefMet: Azelaic acid.
+ST000842,AN001357::Anserine,Anserine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: BETA-ALANYL-N(PAI)-METHYL-L-HISTIDINE (M+H)+; RefMet: Anserine.
+ST000842,AN001357::Biliverdin,Biliverdin,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: BILIVERDIN (M+H)+; RefMet: Biliverdin.
+ST000842,AN001357::bis(2-Ethylhexyl)phthalic acid,bis(2-Ethylhexyl)phthalic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: BIS(2-ETHYLHEXYL)PHTHALIC ACID (M+Na)+; RefMet: bis(2-Ethylhexyl)phthalic acid.
+ST000842,AN001357::Caffeine,Caffeine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CAFFEINE (M+H)+; RefMet: Caffeine.
+ST000842,AN001357::Carnitine,Carnitine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CARNITINE (M+H)+; RefMet: Carnitine.
+ST000842,AN001357::Carnosine,Carnosine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CARNOSINE (M+H)+; RefMet: Carnosine.
+ST000842,AN001357::Cholesterol,Cholesterol,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CHOLESTEROL (M+H)+[-H2O]; RefMet: Cholesterol.
+ST000842,AN001357::Citric acid,Citric acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CITRIC ACID (M+Na)+; RefMet: Citric acid.
+ST000842,AN001357::Citrulline,Citrulline,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CITRULLINE (M+Na)+; RefMet: Citrulline.
+ST000842,AN001357::Corticosterone,Corticosterone,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CORTICOSTERONE (M+Na)+; RefMet: Corticosterone.
+ST000842,AN001357::Cortisol,Cortisol,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CORTISOL (M+H)+; RefMet: Cortisol.
+ST000842,AN001357::Cortisone,Cortisone,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CORTISONE (M+H)+; RefMet: Cortisone.
+ST000842,AN001357::Creatine,Creatine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CREATINE (M+H)+; RefMet: Creatine.
+ST000842,AN001357::Capric acid,Capric acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DECANOIC ACID (2M+Na)+; RefMet: Capric acid.
+ST000842,AN001357::Dehydroepiandrosterone,Dehydroepiandrosterone,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DEHYDROEPIANDROSTERONE (M+H)+; RefMet: Dehydroepiandrosterone.
+ST000842,AN001357::Dehydroepiandrosterone sulfate,Dehydroepiandrosterone sulfate,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DEHYDROEPIANDROSTERONE SULFATE M+[-HSO4]; RefMet: Dehydroepiandrosterone sulfate.
+ST000842,AN001357::Desmosterol,Desmosterol,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DESMOSTEROL (M+H)+[-H2O]; RefMet: Desmosterol.
+ST000842,AN001357::DG 16:0_16:0,DG 16:0_16:0,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DIPALMITOYL-GLYCEROL (M+H)+[-H2O]; RefMet: DG 16:0_16:0.
+ST000842,AN001357::CAR 12:1,CAR 12:1,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DODECENOYLCARNITINE (*) II M+; RefMet: CAR 12:1.
+ST000842,AN001357::CAR 20:2,CAR 20:2,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: EICOSADIENOYLCARNITINE (*) (M+H)+; RefMet: CAR 20:2.
+ST000842,AN001357::CAR 20:0,CAR 20:0,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: EICOSANOYLCARNITINE (*) (M+H)+; RefMet: CAR 20:0.
+ST000842,AN001357::Flucytosine,Flucytosine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: FLUCYTOSINE (M+H)+; RefMet: Flucytosine.
+ST000842,AN001357::Glucose,Glucose,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: GLUCOSE (M+Na)+; RefMet: Glucose.
+ST000842,AN001357::Oxidized glutathione,Oxidized glutathione,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: GLUTATHIONE OXIDIZED (M+H2)+2; RefMet: Oxidized glutathione.
+ST000842,AN001357::MG 14:0,MG 14:0,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: GLYCEROL MYRISTATE (M+Na)+; RefMet: MG 14:0.
+ST000842,AN001357::Glycocholic acid,Glycocholic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: GLYCOCHOLIC ACID (M+H)+; RefMet: Glycocholic acid.
+ST000842,AN001357::Guanine,Guanine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: GUANINE (M+H)+; RefMet: Guanine.
+ST000842,AN001357::Guanosine,Guanosine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: GUANOSINE (M+H)+; RefMet: Guanosine.
+ST000842,AN001357::CAR 6:0,CAR 6:0,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: HEXANOYLCARNITINE (*) M+; RefMet: CAR 6:0.
+ST000842,AN001357::Hippuric acid,Hippuric acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: HIPPURIC ACID (M+H)+; RefMet: Hippuric acid.
+ST000842,AN001357::Histamine,Histamine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: HISTAMINE (M+H)+; RefMet: Histamine.
+ST000842,AN001357::Hypoxanthine,Hypoxanthine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: HYPOXANTHINE (M+H)+; RefMet: Hypoxanthine.
+ST000842,AN001357::Carboxyibuprofen,Carboxyibuprofen,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: IBUPROFEN CARBOXYLIC ACID (M+Na)+; RefMet: Carboxyibuprofen.
+ST000842,AN001357::Indoleacetic acid,Indoleacetic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: INDOLE-3-ACETIC ACID (M+H)+; RefMet: Indoleacetic acid.
+ST000842,AN001357::IMP,IMP,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: INOSINE 5'-PHOSPHATE (M+H)+; RefMet: IMP.
+ST000842,AN001357::Inosine,Inosine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: INOSINE (M+Na)+; RefMet: Inosine.
+ST000842,AN001357::CAR 3:0;2Me,CAR 3:0;2Me,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ISO-BUTYRYLCARNITINE (*) (M+H)+; RefMet: CAR 3:0;2Me.
+ST000842,AN001357::CAR 4:0;3Me,CAR 4:0;3Me,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ISOVALERYLCARNITINE (*) (M+H)+; RefMet: CAR 4:0;3Me.
+ST000842,AN001357::Kynurenic acid,Kynurenic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: KYNURENIC ACID (M+H)+; RefMet: Kynurenic acid.
+ST000842,AN001357::Kynurenine,Kynurenine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: KYNURENINE (M+H)+; RefMet: Kynurenine.
+ST000842,AN001357::Arginine,Arginine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: L-ARGININE (M+H)+; RefMet: Arginine.
+ST000842,AN001357::Leucine,Leucine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: LEUCINE (M+H)+; RefMet: Leucine.
+ST000842,AN001357::Histidine,Histidine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: L-HISTIDINE (M+H)+; RefMet: Histidine.
+ST000842,AN001357::Standard,Standard,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: L-TRYPTOPHAN-15N2 [ISTD] (M+H)+; RefMet: Standard.
+ST000842,AN001357::Lysine,Lysine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: LYSINE (M+H)+; RefMet: Lysine.
+ST000842,AN001357::Methionine,Methionine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: METHIONINE (M+H)+; RefMet: Methionine.
+ST000842,AN001357::Methyl beta-D-galactoside,Methyl beta-D-galactoside,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: METHYL BETA-D-GALACTOSIDE (M+Na)+; RefMet: Methyl beta-D-galactoside.
+ST000842,AN001357::N-6-Trimethyllysine,N-6-Trimethyllysine,Counts,not_reported,metabolomics,"Metabolomics Workbench named metabolite. Reported name: N6,N6,N6-TRIMETHYL-L-LYSINE (M+H)+; RefMet: N-6-Trimethyllysine."
+ST000842,AN001357::N-Acetylserine,N-Acetylserine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: N-ACETYL-DL-SERINE (M+H)+; RefMet: N-Acetylserine.
+ST000842,AN001357::N-Acetyl-D-tryptophan,N-Acetyl-D-tryptophan,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: N-ACETYL-D-TRYPTOPHAN (M+H)+; RefMet: N-Acetyl-D-tryptophan.
+ST000842,AN001357::NAD,NAD,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: NAD (M+H)+; RefMet: NAD.
+ST000842,AN001357::N(2)-Acetyllysine,N(2)-Acetyllysine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: N-ALPHA-ACETYL-L-LYSINE (M+H)+; RefMet: N(2)-Acetyllysine.
+ST000842,AN001357::Naproxen,Naproxen,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: NAPROXEN (M+H)+; RefMet: Naproxen.
+ST000842,AN001357::N-Cyclohexylformamide,N-Cyclohexylformamide,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: N-CYCLOHEXYLFORMAMIDE (M+H)+; RefMet: N-Cyclohexylformamide.
+ST000842,AN001357::Niacinamide,Niacinamide,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: NICOTINAMIDE (M+H)+; RefMet: Niacinamide.
+ST000842,AN001357::Xi-Norepinephrine,Xi-Norepinephrine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: NORADRENALINE (M+H)+[-H2O]; RefMet: Xi-Norepinephrine.
+ST000842,AN001357::CAR 8:0,CAR 8:0,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: OCTANOYLCARNITINE (*) (M+H)+; RefMet: CAR 8:0.
+ST000842,AN001357::CAR 8:1,CAR 8:1,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: OCTENOYLCARNITINE (*) M+; RefMet: CAR 8:1.
+ST000842,AN001357::Oleamide,Oleamide,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: OLEAMIDE (M+H)+; RefMet: Oleamide.
+ST000842,AN001357::Oleic acid,Oleic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: OLEIC ACID (M+Na)+; RefMet: Oleic acid.
+ST000842,AN001357::MG 18:1,MG 18:1,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: OLEOYL-GLYCEROL (M+H)+; RefMet: MG 18:1.
+ST000842,AN001357::Ophthalmic acid,Ophthalmic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: OPHTHALMIC ACID (M+H)+; RefMet: Ophthalmic acid.
+ST000842,AN001357::Ornithine,Ornithine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ORNITHINE (M+H)+; RefMet: Ornithine.
+ST000842,AN001357::Pantothenic acid,Pantothenic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PANTOTHENIC ACID (M+H)+; RefMet: Pantothenic acid.
+ST000842,AN001357::Phenylalanine,Phenylalanine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PHENYLALANINE (M+H)+; RefMet: Phenylalanine.
+ST000842,AN001357::Phosphocreatine,Phosphocreatine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PHOSPHOCREATINE (M+H)+; RefMet: Phosphocreatine.
+ST000842,AN001357::Proline,Proline,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PROLINE (M+H)+; RefMet: Proline.
+ST000842,AN001357::CAR 3:0,CAR 3:0,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PROPIONYLCARNITINE (*) (M+H)+; RefMet: CAR 3:0.
+ST000842,AN001357::Pyridoxal,Pyridoxal,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PYRIDOXAL (M+H)+[-H2O]; RefMet: Pyridoxal.
+ST000842,AN001357::S-Adenosylhomocysteine,S-Adenosylhomocysteine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: S-ADENOSYL-L-HOMOCYSTEINE (M+H)+; RefMet: S-Adenosylhomocysteine.
+ST000842,AN001357::sn-Glycero-3-phosphocholine,sn-Glycero-3-phosphocholine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SN-GLYCERO-3-PHOSPHOCHOLINE (M+H)+; RefMet: sn-Glycero-3-phosphocholine.
+ST000842,AN001357::Suberic acid,Suberic acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SUBERIC ACID (M+Na)+; RefMet: Suberic acid.
+ST000842,AN001357::CAR 14:1,CAR 14:1,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TETRADECENOYLCARNITINE (*) M+; RefMet: CAR 14:1.
+ST000842,AN001357::Theobromine,Theobromine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: THEOBROMINE (M+H)+; RefMet: Theobromine.
+ST000842,AN001357::Thyroxine,Thyroxine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: THYROXINE (M+H)+; RefMet: Thyroxine.
+ST000842,AN001357::Trimethylamine,Trimethylamine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TRIMETHYLAMINE (M+H)+; RefMet: Trimethylamine.
+ST000842,AN001357::Tryptophan,Tryptophan,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TRYPTOPHAN (M+H)+; RefMet: Tryptophan.
+ST000842,AN001357::Tyrosine,Tyrosine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TYROSINE (M+H)+; RefMet: Tyrosine.
+ST000842,AN001357::Uric acid,Uric acid,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: URIC ACID (M+H)+; RefMet: Uric acid.
+ST000842,AN001357::Uridine,Uridine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: URIDINE (M+Na)+; RefMet: Uridine.
+ST000842,AN001357::Valine,Valine,Counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: VALINE (M+H)+; RefMet: Valine.
+ST000842,AN001358::Arachidonic acid,Arachidonic acid,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: Arachidonic acid; RefMet: Arachidonic acid.
+ST000842,AN001358::CerP 32:1;O2,CerP 32:1;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CerP 32:1; [M-H]-@5.12; RefMet: CerP 32:1;O2.
+ST000842,AN001358::CerP 33:1;O2,CerP 33:1;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CerP 33:1; [M-H]-@5.49; RefMet: CerP 33:1;O2.
+ST000842,AN001358::CerP 34:1;O2,CerP 34:1;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CerP 34:1; [M-H]-@5.83; RefMet: CerP 34:1;O2.
+ST000842,AN001358::CerP 34:2;O2,CerP 34:2;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CerP 34:2; [M-H]-@5.29; RefMet: CerP 34:2;O2.
+ST000842,AN001358::CerP 35:1;O2,CerP 35:1;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CerP 35:1; [M-H]-@6.15; RefMet: CerP 35:1;O2.
+ST000842,AN001358::CerP 40:1;O2,CerP 40:1;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CerP 40:1; [M-H]-@7.69; RefMet: CerP 40:1;O2.
+ST000842,AN001358::CerP 42:1;O2,CerP 42:1;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CerP 42:1; [M-H]-@8.17; RefMet: CerP 42:1;O2.
+ST000842,AN001358::CerP 42:2;O2,CerP 42:2;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CerP 42:2; [M-H]-@7.66; RefMet: CerP 42:2;O2.
+ST000842,AN001358::CL 66:1,CL 66:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CL 66:1; [M-2H](2-)@6.22; RefMet: CL 66:1.
+ST000842,AN001358::CL 70:1,CL 70:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CL 70:1; [M-2H](2-)@6.02; RefMet: CL 70:1.
+ST000842,AN001358::CL 70:5,CL 70:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CL 70:5; [M-2H](2-)@5.92; RefMet: CL 70:5.
+ST000842,AN001358::CL 70:6,CL 70:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CL 70:6; [M-2H](2-)@9.10; RefMet: CL 70:6.
+ST000842,AN001358::CL 70:7,CL 70:7,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CL 70:7; [M-2H](2-)@8.87; RefMet: CL 70:7.
+ST000842,AN001358::CL 72:1,CL 72:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CL 72:1; [M-2H](2-)@7.15; RefMet: CL 72:1.
+ST000842,AN001358::CL 72:3,CL 72:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CL 72:3; [M-2H](2-)@6.76; RefMet: CL 72:3.
+ST000842,AN001358::CL 72:5,CL 72:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CL 72:5; [M-2H](2-)@6.23; RefMet: CL 72:5.
+ST000842,AN001358::CL 72:6,CL 72:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CL 72:6; [M-2H](2-)@9.35; RefMet: CL 72:6.
+ST000842,AN001358::CL 72:7,CL 72:7,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CL 72:7; [M-2H](2-)@9.15; RefMet: CL 72:7.
+ST000842,AN001358::CL 72:8,CL 72:8,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CL 72:8; [M-2H](2-)@8.94; RefMet: CL 72:8.
+ST000842,AN001358::CL 72:9,CL 72:9,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CL 72:9; [M-2H](2-)@8.79; RefMet: CL 72:9.
+ST000842,AN001358::CL 74:1,CL 74:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CL 74:1; [M-2H](2-)@6.67; RefMet: CL 74:1.
+ST000842,AN001358::CL 74:5,CL 74:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CL 74:5; [M-2H](2-)@5.99; RefMet: CL 74:5.
+ST000842,AN001358::CL 74:7,CL 74:7,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CL 74:7; [M-2H](2-)@6.10; RefMet: CL 74:7.
+ST000842,AN001358::CL 74:8,CL 74:8,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CL 74:8; [M-2H](2-)@9.20; RefMet: CL 74:8.
+ST000842,AN001358::CL 74:9,CL 74:9,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CL 74:9; [M-2H](2-)@9.04; RefMet: CL 74:9.
+ST000842,AN001358::CL 76:3,CL 76:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CL 76:3; [M-2H](2-)@7.33; RefMet: CL 76:3.
+ST000842,AN001358::CL 76:5,CL 76:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CL 76:5; [M-2H](2-)@6.92; RefMet: CL 76:5.
+ST000842,AN001358::CL 76:7,CL 76:7,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CL 76:7; [M-2H](2-)@6.70; RefMet: CL 76:7.
+ST000842,AN001358::CL 78:3,CL 78:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CL 78:3; [M-2H](2-)@6.10; RefMet: CL 78:3.
+ST000842,AN001358::CL 78:5,CL 78:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CL 78:5; [M-2H](2-)@6.38; RefMet: CL 78:5.
+ST000842,AN001358::CL 82:13,CL 82:13,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CL 82:13; [M-2H](2-)@6.29; RefMet: CL 82:13.
+ST000842,AN001358::CL 82:9,CL 82:9,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CL 82:9; [M-2H](2-)@7.08; RefMet: CL 82:9.
+ST000842,AN001358::Palmitic acid,Palmitic acid,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: FFA(16:0); RefMet: Palmitic acid.
+ST000842,AN001358::Stearic acid,Stearic acid,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: FFA(18:0); RefMet: Stearic acid.
+ST000842,AN001358::Octadecenoic acid,Octadecenoic acid,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: FFA(18:1); RefMet: Octadecenoic acid.
+ST000842,AN001358::Octadecadienoic acid,Octadecadienoic acid,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: FFA(18:2); RefMet: Octadecadienoic acid.
+ST000842,AN001358::Arachidic acid,Arachidic acid,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: FFA(20:0); RefMet: Arachidic acid.
+ST000842,AN001358::Heneicosenoic acid,Heneicosenoic acid,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: FFA(20:1); RefMet: Heneicosenoic acid.
+ST000842,AN001358::Eicosadienoic acid,Eicosadienoic acid,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: FFA(20:2); RefMet: Eicosadienoic acid.
+ST000842,AN001358::Behenic acid,Behenic acid,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: FFA(22:0); RefMet: Behenic acid.
+ST000842,AN001358::Docosenoic acid,Docosenoic acid,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: FFA(22:1); RefMet: Docosenoic acid.
+ST000842,AN001358::Docosadienoic acid,Docosadienoic acid,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: FFA(22:2); RefMet: Docosadienoic acid.
+ST000842,AN001358::Docosatrienoic acid,Docosatrienoic acid,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: FFA(22:3); RefMet: Docosatrienoic acid.
+ST000842,AN001358::Lignoceric acid,Lignoceric acid,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: FFA(24:0); RefMet: Lignoceric acid.
+ST000842,AN001358::Tetracosenoic acid,Tetracosenoic acid,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: FFA(24:1); RefMet: Tetracosenoic acid.
+ST000842,AN001358::Tetracosadienoic acid,Tetracosadienoic acid,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: FFA(24:2); RefMet: Tetracosadienoic acid.
+ST000842,AN001358::Tetracosatrienoic acid,Tetracosatrienoic acid,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: FFA(24:3); RefMet: Tetracosatrienoic acid.
+ST000842,AN001358::LPE 16:0,LPE 16:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPE 16:0; [M-H]-@1.66; RefMet: LPE 16:0.
+ST000842,AN001358::LPE 16:1,LPE 16:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPE 16:1; [M-H]-@1.20; RefMet: LPE 16:1.
+ST000842,AN001358::LPE 18:0,LPE 18:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPE 18:0; [M-H]-@2.44; RefMet: LPE 18:0.
+ST000842,AN001358::LPE 18:1,LPE 18:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPE 18:1; [M-H]-@1.75; RefMet: LPE 18:1.
+ST000842,AN001358::LPE 20:3,LPE 20:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPE 20:3; [M-H]-@1.61; RefMet: LPE 20:3.
+ST000842,AN001358::LPE 22:4,LPE 22:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPE 22:4; [M-H]-@1.86; RefMet: LPE 22:4.
+ST000842,AN001358::LPE 22:5,LPE 22:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPE 22:5; [M-H]-@1.72; RefMet: LPE 22:5.
+ST000842,AN001358::LPE 22:6,LPE 22:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPE 22:6; [M-H]-@1.29; RefMet: LPE 22:6.
+ST000842,AN001358::PA 34:1,PA 34:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PA 34:1; [M-H]-@6.70; RefMet: PA 34:1.
+ST000842,AN001358::PA 34:2,PA 34:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PA 34:2; [M-H]-@6.21; RefMet: PA 34:2.
+ST000842,AN001358::PA 35:1,PA 35:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PA 35:1; [M-H]-@6.16; RefMet: PA 35:1.
+ST000842,AN001358::PA 36:2,PA 36:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PA 36:2; [M-H]-@6.86; RefMet: PA 36:2.
+ST000842,AN001358::PA 36:3,PA 36:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PA 36:3; [M-H]-@6.18; RefMet: PA 36:3.
+ST000842,AN001358::PA 36:4,PA 36:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PA 36:4; [M-H]-@6.23; RefMet: PA 36:4.
+ST000842,AN001358::PA 37:2,PA 37:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PA 37:2; [M-H]-@6.37; RefMet: PA 37:2.
+ST000842,AN001358::PA 38:5,PA 38:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PA 38:5; [M-H]-@5.95; RefMet: PA 38:5.
+ST000842,AN001358::PA 38:6,PA 38:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PA 38:6; [M-H]-@6.09; RefMet: PA 38:6.
+ST000842,AN001358::PC 19:2,PC 19:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 19:2; [M-Ac-H]-@1.32; RefMet: PC 19:2.
+ST000842,AN001358::PC 26:0,PC 26:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 26:0; [M-Ac-H]-@4.59; RefMet: PC 26:0.
+ST000842,AN001358::PC 28:0,PC 28:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 28:0; [M-Ac-H]-@5.21; RefMet: PC 28:0.
+ST000842,AN001358::PC 29:0,PC 29:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 29:0; [M-Ac-H]-@5.54; RefMet: PC 29:0.
+ST000842,AN001358::PC 30:1,PC 30:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 30:1; [M-Ac-H]-@5.44; RefMet: PC 30:1.
+ST000842,AN001358::PC 30:2,PC 30:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 30:2; [M-Ac-H]-@4.87; RefMet: PC 30:2.
+ST000842,AN001358::PC 31:0,PC 31:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 31:0; [M-Ac-H]-@6.18; RefMet: PC 31:0.
+ST000842,AN001358::PC 31:1,PC 31:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 31:1; [M-Ac-H]-@5.76; RefMet: PC 31:1.
+ST000842,AN001358::PC 32:0,PC 32:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 32:0; [M-Ac-H]-@6.62; RefMet: PC 32:0.
+ST000842,AN001358::PC 32:1,PC 32:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 32:1; [M-Ac-H]-@6.05; RefMet: PC 32:1.
+ST000842,AN001358::PC 32:2,PC 32:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 32:2; [M-Ac-H]-@5.54; RefMet: PC 32:2.
+ST000842,AN001358::PC 33:0,PC 33:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 33:0; [M-Ac-H]-@6.84; RefMet: PC 33:0.
+ST000842,AN001358::PC 33:1,PC 33:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 33:1; [M-Ac-H]-@6.43; RefMet: PC 33:1.
+ST000842,AN001358::PC 33:2,PC 33:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 33:2; [M-Ac-H]-@5.96; RefMet: PC 33:2.
+ST000842,AN001358::PC 33:3,PC 33:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 33:3; [M-Ac-H]-@5.51; RefMet: PC 33:3.
+ST000842,AN001358::PC 34:1,PC 34:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 34:1; [M-Ac-H]-@6.67; RefMet: PC 34:1.
+ST000842,AN001358::PC 34:2,PC 34:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 34:2; [M-Ac-H]-@6.19; RefMet: PC 34:2.
+ST000842,AN001358::PC 34:3,PC 34:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 34:3; [M-Ac-H]-@5.80; RefMet: PC 34:3.
+ST000842,AN001358::PC 34:4,PC 34:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 34:4; [M-Ac-H]-@5.55; RefMet: PC 34:4.
+ST000842,AN001358::PC 35:1,PC 35:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 35:1; [M-Ac-H]-@6.95; RefMet: PC 35:1.
+ST000842,AN001358::PC 35:2,PC 35:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 35:2; [M-Ac-H]-@6.53; RefMet: PC 35:2.
+ST000842,AN001358::PC 36:0,PC 36:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 36:0; [M-Ac-H]-@7.72; RefMet: PC 36:0.
+ST000842,AN001358::PC 36:1,PC 36:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 36:1; [M-Ac-H]-@7.30; RefMet: PC 36:1.
+ST000842,AN001358::PC 36:2,PC 36:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 36:2; [M-Ac-H]-@6.85; RefMet: PC 36:2.
+ST000842,AN001358::PC 36:3,PC 36:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 36:3; [M-Ac-H]-@6.32; RefMet: PC 36:3.
+ST000842,AN001358::PC 36:5,PC 36:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 36:5; [M-Ac-H]-@5.69; RefMet: PC 36:5.
+ST000842,AN001358::PC 37:2,PC 37:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 37:2; [M-Ac-H]-@7.10; RefMet: PC 37:2.
+ST000842,AN001358::PC 37:3,PC 37:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 37:3; [M-Ac-H]-@6.70; RefMet: PC 37:3.
+ST000842,AN001358::PC 37:4,PC 37:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 37:4; [M-Ac-H]-@6.49; RefMet: PC 37:4.
+ST000842,AN001358::PC 37:5,PC 37:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 37:5; [M-Ac-H]-@5.98; RefMet: PC 37:5.
+ST000842,AN001358::PC 37:6,PC 37:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 37:6; [M-Ac-H]-@5.79; RefMet: PC 37:6.
+ST000842,AN001358::PC 38:1,PC 38:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 38:1; [M-Ac-H]-@7.71; RefMet: PC 38:1.
+ST000842,AN001358::PC 38:2,PC 38:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 38:2; [M-Ac-H]-@7.47; RefMet: PC 38:2.
+ST000842,AN001358::PC 38:3,PC 38:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 38:3; [M-Ac-H]-@7.09; RefMet: PC 38:3.
+ST000842,AN001358::PC 38:4,PC 38:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 38:4; [M-Ac-H]-@6.75; RefMet: PC 38:4.
+ST000842,AN001358::PC 38:5,PC 38:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 38:5; [M-Ac-H]-@6.37; RefMet: PC 38:5.
+ST000842,AN001358::PC 38:6,PC 38:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 38:6; [M-Ac-H]-@6.02; RefMet: PC 38:6.
+ST000842,AN001358::PC 38:7,PC 38:7,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 38:7; [M-Ac-H]-@5.51; RefMet: PC 38:7.
+ST000842,AN001358::PC 39:3,PC 39:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 39:3; [M-Ac-H]-@7.33; RefMet: PC 39:3.
+ST000842,AN001358::PC 39:5,PC 39:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 39:5; [M-Ac-H]-@6.51; RefMet: PC 39:5.
+ST000842,AN001358::PC 39:6,PC 39:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 39:6; [M-Ac-H]-@6.36; RefMet: PC 39:6.
+ST000842,AN001358::PC 40:2,PC 40:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 40:2; [M-Ac-H]-@7.83; RefMet: PC 40:2.
+ST000842,AN001358::PC 40:3,PC 40:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 40:3; [M-Ac-H]-@7.60; RefMet: PC 40:3.
+ST000842,AN001358::PC 40:4,PC 40:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 40:4; [M-Ac-H]-@7.32; RefMet: PC 40:4.
+ST000842,AN001358::PC 40:5,PC 40:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 40:5; [M-Ac-H]-@7.06; RefMet: PC 40:5.
+ST000842,AN001358::PC 40:6,PC 40:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 40:6; [M-Ac-H]-@6.65; RefMet: PC 40:6.
+ST000842,AN001358::PC 40:7,PC 40:7,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 40:7; [M-Ac-H]-@6.08; RefMet: PC 40:7.
+ST000842,AN001358::PC 40:8,PC 40:8,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 40:8; [M-Ac-H]-@5.79; RefMet: PC 40:8.
+ST000842,AN001358::PC 42:10,PC 42:10,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 42:10; [M-Ac-H]-@5.68; RefMet: PC 42:10.
+ST000842,AN001358::PC 42:9,PC 42:9,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 42:9; [M-Ac-H]-@5.90; RefMet: PC 42:9.
+ST000842,AN001358::PC 44:4,PC 44:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 44:4; [M-Ac-H]-@8.42; RefMet: PC 44:4.
+ST000842,AN001358::PC 44:5,PC 44:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 44:5; [M-Ac-H]-@8.09; RefMet: PC 44:5.
+ST000842,AN001358::PE 30:0,PE 30:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 30:0; [M-H]-@6.08; RefMet: PE 30:0.
+ST000842,AN001358::PE 32:0,PE 32:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 32:0; [M-H]-@6.68; RefMet: PE 32:0.
+ST000842,AN001358::PE 32:1,PE 32:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 32:1; [M-H]-@6.21; RefMet: PE 32:1.
+ST000842,AN001358::PE 32:2,PE 32:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 32:2; [M-H]-@5.74; RefMet: PE 32:2.
+ST000842,AN001358::PE 33:0,PE 33:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 33:0; [M-H]-@7.03; RefMet: PE 33:0.
+ST000842,AN001358::PE 33:1,PE 33:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 33:1; [M-H]-@6.55; RefMet: PE 33:1.
+ST000842,AN001358::PE 33:2,PE 33:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 33:2; [M-H]-@6.08; RefMet: PE 33:2.
+ST000842,AN001358::PE 34:0,PE 34:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 34:0; [M-H]-@6.53; RefMet: PE 34:0.
+ST000842,AN001358::PE 34:1,PE 34:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 34:1; [M-H]-@6.85; RefMet: PE 34:1.
+ST000842,AN001358::PE 34:2,PE 34:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 34:2; [M-H]-@6.41; RefMet: PE 34:2.
+ST000842,AN001358::PE 34:3,PE 34:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 34:3; [M-H]-@5.98; RefMet: PE 34:3.
+ST000842,AN001358::PE 34:4,PE 34:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 34:4; [M-H]-@5.70; RefMet: PE 34:4.
+ST000842,AN001358::PE 35:0,PE 35:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 35:0; [M-H]-@7.56; RefMet: PE 35:0.
+ST000842,AN001358::PE 35:1,PE 35:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 35:1; [M-H]-@7.12; RefMet: PE 35:1.
+ST000842,AN001358::PE 35:2,PE 35:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 35:2; [M-H]-@6.69; RefMet: PE 35:2.
+ST000842,AN001358::PE 35:3,PE 35:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 35:3; [M-H]-@6.22; RefMet: PE 35:3.
+ST000842,AN001358::PE 35:4,PE 35:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 35:4; [M-H]-@6.06; RefMet: PE 35:4.
+ST000842,AN001358::PE 36:0,PE 36:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 36:0; [M-H]-@7.26; RefMet: PE 36:0.
+ST000842,AN001358::PE 36:1,PE 36:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 36:1; [M-H]-@7.43; RefMet: PE 36:1.
+ST000842,AN001358::PE 36:2,PE 36:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 36:2; [M-H]-@6.97; RefMet: PE 36:2.
+ST000842,AN001358::PE 36:3,PE 36:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 36:3; [M-H]-@6.52; RefMet: PE 36:3.
+ST000842,AN001358::PE 36:4,PE 36:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 36:4; [M-H]-@6.24; RefMet: PE 36:4.
+ST000842,AN001358::PE 36:5,PE 36:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 36:5; [M-H]-@5.95; RefMet: PE 36:5.
+ST000842,AN001358::PE 37:2,PE 37:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 37:2; [M-H]-@6.62; RefMet: PE 37:2.
+ST000842,AN001358::PE 37:3,PE 37:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 37:3; [M-H]-@6.89; RefMet: PE 37:3.
+ST000842,AN001358::PE 37:4,PE 37:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 37:4; [M-H]-@6.66; RefMet: PE 37:4.
+ST000842,AN001358::PE 37:5,PE 37:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 37:5; [M-H]-@5.71; RefMet: PE 37:5.
+ST000842,AN001358::PE 37:6,PE 37:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 37:6; [M-H]-@5.96; RefMet: PE 37:6.
+ST000842,AN001358::PE 38:1,PE 38:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 38:1; [M-H]-@7.33; RefMet: PE 38:1.
+ST000842,AN001358::PE 38:2,PE 38:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 38:2; [M-H]-@6.83; RefMet: PE 38:2.
+ST000842,AN001358::PE 38:3,PE 38:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 38:3; [M-H]-@7.22; RefMet: PE 38:3.
+ST000842,AN001358::PE 38:4,PE 38:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 38:4; [M-H]-@7.00; RefMet: PE 38:4.
+ST000842,AN001358::PE 38:5,PE 38:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 38:5; [M-H]-@5.72; RefMet: PE 38:5.
+ST000842,AN001358::PE 38:6,PE 38:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 38:6; [M-H]-@6.07; RefMet: PE 38:6.
+ST000842,AN001358::PE 38:7,PE 38:7,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 38:7; [M-H]-@5.76; RefMet: PE 38:7.
+ST000842,AN001358::PE 39:4,PE 39:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 39:4; [M-H]-@7.12; RefMet: PE 39:4.
+ST000842,AN001358::PE 40:2,PE 40:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 40:2; [M-H]-@7.47; RefMet: PE 40:2.
+ST000842,AN001358::PE 40:3,PE 40:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 40:3; [M-H]-@7.05; RefMet: PE 40:3.
+ST000842,AN001358::PE 40:4,PE 40:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 40:4; [M-H]-@6.88; RefMet: PE 40:4.
+ST000842,AN001358::PE 40:5,PE 40:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 40:5; [M-H]-@6.32; RefMet: PE 40:5.
+ST000842,AN001358::PE 40:6,PE 40:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 40:6; [M-H]-@6.91; RefMet: PE 40:6.
+ST000842,AN001358::PE 40:7,PE 40:7,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 40:7; [M-H]-@6.36; RefMet: PE 40:7.
+ST000842,AN001358::PE 40:8,PE 40:8,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 40:8; [M-H]-@5.85; RefMet: PE 40:8.
+ST000842,AN001358::PE 42:1,PE 42:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 42:1; [M-H]-@8.83; RefMet: PE 42:1.
+ST000842,AN001358::PE 42:2,PE 42:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 42:2; [M-H]-@8.55; RefMet: PE 42:2.
+ST000842,AN001358::PE 42:4,PE 42:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 42:4; [M-H]-@8.06; RefMet: PE 42:4.
+ST000842,AN001358::PE 44:4,PE 44:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 44:4; [M-H]-@8.52; RefMet: PE 44:4.
+ST000842,AN001358::PG 32:0,PG 32:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PG 32:0; [M-H]-@5.74; RefMet: PG 32:0.
+ST000842,AN001358::PG 33:0,PG 33:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PG 33:0; [M-H]-@6.07; RefMet: PG 33:0.
+ST000842,AN001358::PG 34:1,PG 34:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PG 34:1; [M-H]-@5.84; RefMet: PG 34:1.
+ST000842,AN001358::PG 34:2,PG 34:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PG 34:2; [M-H]-@5.45; RefMet: PG 34:2.
+ST000842,AN001358::PG 35:1,PG 35:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PG 35:1; [M-H]-@6.13; RefMet: PG 35:1.
+ST000842,AN001358::PG 36:0,PG 36:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PG 36:0; [M-H]-@6.87; RefMet: PG 36:0.
+ST000842,AN001358::PG 36:2,PG 36:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PG 36:2; [M-H]-@6.08; RefMet: PG 36:2.
+ST000842,AN001358::PG 36:3,PG 36:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PG 36:3; [M-H]-@5.30; RefMet: PG 36:3.
+ST000842,AN001358::PG 36:4,PG 36:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PG 36:4; [M-H]-@4.95; RefMet: PG 36:4.
+ST000842,AN001358::PG 38:4,PG 38:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PG 38:4; [M-H]-@6.06; RefMet: PG 38:4.
+ST000842,AN001358::PG 38:5,PG 38:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PG 38:5; [M-H]-@5.50; RefMet: PG 38:5.
+ST000842,AN001358::PI 32:1,PI 32:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PI 32:1; [M-H]-@5.04; RefMet: PI 32:1.
+ST000842,AN001358::PI 34:1,PI 34:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PI 34:1; [M-H]-@5.70; RefMet: PI 34:1.
+ST000842,AN001358::PI 34:2,PI 34:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PI 34:2; [M-H]-@5.26; RefMet: PI 34:2.
+ST000842,AN001358::PI 35:2,PI 35:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PI 35:2; [M-H]-@5.59; RefMet: PI 35:2.
+ST000842,AN001358::PI 36:1,PI 36:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PI 36:1; [M-H]-@6.30; RefMet: PI 36:1.
+ST000842,AN001358::PI 36:2,PI 36:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PI 36:2; [M-H]-@5.88; RefMet: PI 36:2.
+ST000842,AN001358::PI 36:3,PI 36:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PI 36:3; [M-H]-@5.43; RefMet: PI 36:3.
+ST000842,AN001358::PI 36:4,PI 36:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PI 36:4; [M-H]-@5.24; RefMet: PI 36:4.
+ST000842,AN001358::PI 38:3,PI 38:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PI 38:3; [M-H]-@6.07; RefMet: PI 38:3.
+ST000842,AN001358::PI 38:4,PI 38:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PI 38:4; [M-H]-@5.86; RefMet: PI 38:4.
+ST000842,AN001358::PI 38:5,PI 38:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PI 38:5; [M-H]-@5.35; RefMet: PI 38:5.
+ST000842,AN001358::PI 38:6,PI 38:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PI 38:6; [M-H]-@5.13; RefMet: PI 38:6.
+ST000842,AN001358::PI 40:4,PI 40:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PI 40:4; [M-H]-@6.33; RefMet: PI 40:4.
+ST000842,AN001358::PI 40:5,PI 40:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PI 40:5; [M-H]-@6.01; RefMet: PI 40:5.
+ST000842,AN001358::PI 40:6,PI 40:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PI 40:6; [M-H]-@5.80; RefMet: PI 40:6.
+ST000842,AN001358::PE P-28:0,PE P-28:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 28:0; [M-H]-@5.79; RefMet: PE P-28:0.
+ST000842,AN001358::PE P-30:0,PE P-30:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 30:0; [M-H]-@6.45; RefMet: PE P-30:0.
+ST000842,AN001358::PE P-32:0,PE P-32:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 32:0; [M-H]-@7.07; RefMet: PE P-32:0.
+ST000842,AN001358::PE P-32:1,PE P-32:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 32:1; [M-H]-@6.58; RefMet: PE P-32:1.
+ST000842,AN001358::PE P-33:0,PE P-33:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 33:0; [M-H]-@7.21; RefMet: PE P-33:0.
+ST000842,AN001358::PE P-34:0,PE P-34:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 34:0; [M-H]-@7.22; RefMet: PE P-34:0.
+ST000842,AN001358::PE P-34:1,PE P-34:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 34:1; [M-H]-@7.19; RefMet: PE P-34:1.
+ST000842,AN001358::PE P-34:2,PE P-34:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 34:2; [M-H]-@6.67; RefMet: PE P-34:2.
+ST000842,AN001358::PE P-34:3,PE P-34:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 34:3; [M-H]-@6.31; RefMet: PE P-34:3.
+ST000842,AN001358::PE P-35:1,PE P-35:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 35:1; [M-H]-@7.45; RefMet: PE P-35:1.
+ST000842,AN001358::PE P-36:0,PE P-36:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 36:0; [M-H]-@7.71; RefMet: PE P-36:0.
+ST000842,AN001358::PE P-36:1,PE P-36:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 36:1; [M-H]-@7.73; RefMet: PE P-36:1.
+ST000842,AN001358::PE P-36:2,PE P-36:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 36:2; [M-H]-@7.29; RefMet: PE P-36:2.
+ST000842,AN001358::PE P-36:3,PE P-36:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 36:3; [M-H]-@6.90; RefMet: PE P-36:3.
+ST000842,AN001358::PE P-36:4,PE P-36:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 36:4; [M-H]-@6.65; RefMet: PE P-36:4.
+ST000842,AN001358::PE P-36:5,PE P-36:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 36:5; [M-H]-@6.32; RefMet: PE P-36:5.
+ST000842,AN001358::PE P-38:1,PE P-38:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 38:1; [M-H]-@8.24; RefMet: PE P-38:1.
+ST000842,AN001358::PE P-38:2,PE P-38:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 38:2; [M-H]-@7.88; RefMet: PE P-38:2.
+ST000842,AN001358::PE P-38:3,PE P-38:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 38:3; [M-H]-@7.50; RefMet: PE P-38:3.
+ST000842,AN001358::PE P-38:4,PE P-38:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 38:4; [M-H]-@7.19; RefMet: PE P-38:4.
+ST000842,AN001358::PE P-38:5,PE P-38:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 38:5; [M-H]-@6.75; RefMet: PE P-38:5.
+ST000842,AN001358::PE P-38:6,PE P-38:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 38:6; [M-H]-@6.54; RefMet: PE P-38:6.
+ST000842,AN001358::PE P-40:3,PE P-40:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 40:3; [M-H]-@8.07; RefMet: PE P-40:3.
+ST000842,AN001358::PE P-40:4,PE P-40:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 40:4; [M-H]-@7.76; RefMet: PE P-40:4.
+ST000842,AN001358::PE P-40:5,PE P-40:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 40:5; [M-H]-@7.42; RefMet: PE P-40:5.
+ST000842,AN001358::PE P-40:6,PE P-40:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 40:6; [M-H]-@7.17; RefMet: PE P-40:6.
+ST000842,AN001358::PE P-42:4,PE P-42:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 42:4; [M-H]-@8.03; RefMet: PE P-42:4.
+ST000842,AN001358::PE P-42:5,PE P-42:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 42:5; [M-H]-@7.86; RefMet: PE P-42:5.
+ST000842,AN001358::PE P-42:6,PE P-42:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 42:6; [M-H]-@7.73; RefMet: PE P-42:6.
+ST000842,AN001358::PS 34:2,PS 34:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PS 34:2; [M-H]-@5.36; RefMet: PS 34:2.
+ST000842,AN001358::PS 36:1,PS 36:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PS 36:1; [M-H]-@6.43; RefMet: PS 36:1.
+ST000842,AN001358::PS 36:2,PS 36:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PS 36:2; [M-H]-@6.01; RefMet: PS 36:2.
+ST000842,AN001358::PS 36:3,PS 36:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PS 36:3; [M-H]-@5.54; RefMet: PS 36:3.
+ST000842,AN001358::PS 38:3,PS 38:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PS 38:3; [M-H]-@6.22; RefMet: PS 38:3.
+ST000842,AN001358::PS 38:4,PS 38:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PS 38:4; [M-H]-@5.97; RefMet: PS 38:4.
+ST000842,AN001358::PS 38:5,PS 38:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PS 38:5; [M-H]-@5.57; RefMet: PS 38:5.
+ST000842,AN001358::PS 40:4,PS 40:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PS 40:4; [M-H]-@6.43; RefMet: PS 40:4.
+ST000842,AN001358::PS 40:5,PS 40:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PS 40:5; [M-H]-@6.12; RefMet: PS 40:5.
+ST000842,AN001358::PS 40:6,PS 40:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PS 40:6; [M-H]-@5.88; RefMet: PS 40:6.
+ST000842,AN001358::PS 40:7,PS 40:7,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PS 40:7; [M-H]-@5.45; RefMet: PS 40:7.
+ST000842,AN001358::PS 40:8,PS 40:8,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PS 40:8; [M-H]-@4.98; RefMet: PS 40:8.
+ST000842,AN001359::CE 16:0,CE 16:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CE(16:0); [M+NH4]+@10.98; RefMet: CE 16:0.
+ST000842,AN001359::CE 16:1,CE 16:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CE(16:1); [M+NH4]+@10.68; RefMet: CE 16:1.
+ST000842,AN001359::CE 17:1,CE 17:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CE(17:1); [M+NH4]+@10.87; RefMet: CE 17:1.
+ST000842,AN001359::CE 18:0,CE 18:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CE(18:0); [M+NH4]+@11.37; RefMet: CE 18:0.
+ST000842,AN001359::CE 18:1,CE 18:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CE(18:1); [M+NH4]+@10.91; RefMet: CE 18:1.
+ST000842,AN001359::CE 18:2,CE 18:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CE(18:2); [M+NH4]+@10.70; RefMet: CE 18:2.
+ST000842,AN001359::CE 18:3,CE 18:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CE(18:3); [M+NH4]+@10.51; RefMet: CE 18:3.
+ST000842,AN001359::CE 20:1,CE 20:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CE(20:1); [M+NH4]+@11.29; RefMet: CE 20:1.
+ST000842,AN001359::CE 20:2,CE 20:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CE(20:2); [M+NH4]+@11.07; RefMet: CE 20:2.
+ST000842,AN001359::CE 20:3,CE 20:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CE(20:3); [M+NH4]+@10.77; RefMet: CE 20:3.
+ST000842,AN001359::CE 20:4,CE 20:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CE(20:4); [M+NH4]+@10.58; RefMet: CE 20:4.
+ST000842,AN001359::CE 20:5,CE 20:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CE(20:5); [M+NH4]+@10.41; RefMet: CE 20:5.
+ST000842,AN001359::CE 22:4,CE 22:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CE(22:4); [M+NH4]+@10.88; RefMet: CE 22:4.
+ST000842,AN001359::CE 22:5,CE 22:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CE(22:5); [M+NH4]+@10.71; RefMet: CE 22:5.
+ST000842,AN001359::CE 22:6,CE 22:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CE(22:6); [M+NH4]+@10.49; RefMet: CE 22:6.
+ST000842,AN001359::DG 30:0,DG 30:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 30:0; [M+NH4]+@7.39; RefMet: DG 30:0.
+ST000842,AN001359::DG 30:1,DG 30:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 30:1; [M+NH4]+@6.91; RefMet: DG 30:1.
+ST000842,AN001359::DG 30:2,DG 30:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 30:2; [M+NH4]+@6.46; RefMet: DG 30:2.
+ST000842,AN001359::DG 31:0,DG 31:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 31:0; [M+NH4]+@7.58; RefMet: DG 31:0.
+ST000842,AN001359::DG 32:0,DG 32:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 32:0; [M+NH4]+@7.89; RefMet: DG 32:0.
+ST000842,AN001359::DG 32:1,DG 32:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 32:1; [M+NH4]+@7.48; RefMet: DG 32:1.
+ST000842,AN001359::DG 32:2,DG 32:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 32:2; [M+NH4]+@7.06; RefMet: DG 32:2.
+ST000842,AN001359::DG 33:0,DG 33:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 33:0; [M+NH4]+@8.09; RefMet: DG 33:0.
+ST000842,AN001359::DG 33:1,DG 33:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 33:1; [M+NH4]+@7.67; RefMet: DG 33:1.
+ST000842,AN001359::DG 33:2,DG 33:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 33:2; [M+NH4]+@7.19; RefMet: DG 33:2.
+ST000842,AN001359::DG 34:0,DG 34:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 34:0; [M+NH4]+@8.39; RefMet: DG 34:0.
+ST000842,AN001359::DG 34:2,DG 34:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 34:2; [M+NH4]+@7.56; RefMet: DG 34:2.
+ST000842,AN001359::DG 34:3,DG 34:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 34:3; [M+NH4]+@7.17; RefMet: DG 34:3.
+ST000842,AN001359::DG 34:4,DG 34:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 34:4; [M+NH4]+@6.90; RefMet: DG 34:4.
+ST000842,AN001359::DG 35:0,DG 35:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 35:0; [M+NH4]+@8.62; RefMet: DG 35:0.
+ST000842,AN001359::DG 35:1,DG 35:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 35:1; [M+NH4]+@8.21; RefMet: DG 35:1.
+ST000842,AN001359::DG 35:2,DG 35:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 35:2; [M+NH4]+@7.86; RefMet: DG 35:2.
+ST000842,AN001359::DG 35:3,DG 35:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 35:3; [M+NH4]+@7.51; RefMet: DG 35:3.
+ST000842,AN001359::DG 36:0,DG 36:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 36:0; [M+NH4]+@8.87; RefMet: DG 36:0.
+ST000842,AN001359::DG 36:1,DG 36:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 36:1; [M+NH4]+@8.46; RefMet: DG 36:1.
+ST000842,AN001359::DG 36:2,DG 36:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 36:2; [M+NH4]+@8.03; RefMet: DG 36:2.
+ST000842,AN001359::DG 36:3,DG 36:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 36:3; [M+NH4]+@7.66; RefMet: DG 36:3.
+ST000842,AN001359::DG 36:4,DG 36:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 36:4; [M+NH4]+@7.38; RefMet: DG 36:4.
+ST000842,AN001359::DG 36:5,DG 36:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 36:5; [M+NH4]+@6.99; RefMet: DG 36:5.
+ST000842,AN001359::DG 38:1,DG 38:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 38:1; [M+NH4]+@8.69; RefMet: DG 38:1.
+ST000842,AN001359::DG 38:2,DG 38:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 38:2; [M+NH4]+@8.55; RefMet: DG 38:2.
+ST000842,AN001359::DG 38:3,DG 38:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 38:3; [M+NH4]+@8.22; RefMet: DG 38:3.
+ST000842,AN001359::DG 38:4,DG 38:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 38:4; [M+NH4]+@7.90; RefMet: DG 38:4.
+ST000842,AN001359::DG 38:5,DG 38:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 38:5; [M+NH4]+@7.61; RefMet: DG 38:5.
+ST000842,AN001359::DG 38:6,DG 38:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 38:6; [M+NH4]+@7.27; RefMet: DG 38:6.
+ST000842,AN001359::DG 38:7,DG 38:7,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 38:7; [M+NH4]+@6.93; RefMet: DG 38:7.
+ST000842,AN001359::DG 40:4,DG 40:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 40:4; [M+NH4]+@8.49; RefMet: DG 40:4.
+ST000842,AN001359::DG 40:5,DG 40:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 40:5; [M+NH4]+@8.06; RefMet: DG 40:5.
+ST000842,AN001359::DG 40:6,DG 40:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 40:6; [M+NH4]+@7.72; RefMet: DG 40:6.
+ST000842,AN001359::DG 40:7,DG 40:7,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 40:7; [M+NH4]+@7.55; RefMet: DG 40:7.
+ST000842,AN001359::DG 40:8,DG 40:8,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DG 40:8; [M+NH4]+@7.18; RefMet: DG 40:8.
+ST000842,AN001359::LPC 14:0,LPC 14:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPC 14:0; [M+H]+@1.00; RefMet: LPC 14:0.
+ST000842,AN001359::LPC 15:0,LPC 15:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPC 15:0; [M+H]+@1.20; RefMet: LPC 15:0.
+ST000842,AN001359::LPC 16:0,LPC 16:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPC 16:0; [M+H]+@1.55; RefMet: LPC 16:0.
+ST000842,AN001359::LPC 16:1,LPC 16:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPC 16:1; [M+H]+@1.15; RefMet: LPC 16:1.
+ST000842,AN001359::LPC 17:1,LPC 17:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPC 17:1; [M+H]+@1.42; RefMet: LPC 17:1.
+ST000842,AN001359::LPC 18:0,LPC 18:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPC 18:0; [M+H]+@2.31; RefMet: LPC 18:0.
+ST000842,AN001359::LPC 18:1,LPC 18:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPC 18:1; [M+H]+@1.65; RefMet: LPC 18:1.
+ST000842,AN001359::LPC 18:2,LPC 18:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPC 18:2; [M+H]+@1.25; RefMet: LPC 18:2.
+ST000842,AN001359::LPC 18:3,LPC 18:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPC 18:3; [M+H]+@1.05; RefMet: LPC 18:3.
+ST000842,AN001359::LPC 19:0,LPC 19:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPC 19:0; [M+H]+@2.81; RefMet: LPC 19:0.
+ST000842,AN001359::LPC 20:0,LPC 20:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPC 20:0; [M+H]+@3.25; RefMet: LPC 20:0.
+ST000842,AN001359::LPC 20:1,LPC 20:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPC 20:1; [M+H]+@2.51; RefMet: LPC 20:1.
+ST000842,AN001359::LPC 20:2,LPC 20:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPC 20:2; [M+H]+@1.93; RefMet: LPC 20:2.
+ST000842,AN001359::LPC 20:3,LPC 20:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPC 20:3; [M+H]+@1.43; RefMet: LPC 20:3.
+ST000842,AN001359::LPC 20:4,LPC 20:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPC 20:4; [M+H]+@1.30; RefMet: LPC 20:4.
+ST000842,AN001359::LPC 20:5,LPC 20:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPC 20:5; [M+H]+@1.01; RefMet: LPC 20:5.
+ST000842,AN001359::LPC 22:0,LPC 22:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPC 22:0; [M+H]+@4.21; RefMet: LPC 22:0.
+ST000842,AN001359::LPC 22:4,LPC 22:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPC 22:4; [M+H]+@1.82; RefMet: LPC 22:4.
+ST000842,AN001359::LPC 22:5,LPC 22:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPC 22:5; [M+H]+@1.44; RefMet: LPC 22:5.
+ST000842,AN001359::LPC 22:6,LPC 22:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPC 22:6; [M+H]+@1.18; RefMet: LPC 22:6.
+ST000842,AN001359::LPC 24:0,LPC 24:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPC 24:0; [M+H]+@5.19; RefMet: LPC 24:0.
+ST000842,AN001359::LPC 24:1,LPC 24:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPC 24:1; [M+H]+@4.30; RefMet: LPC 24:1.
+ST000842,AN001359::LPE 16:0,LPE 16:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPE 16:0; [M+H]+@1.68; RefMet: LPE 16:0.
+ST000842,AN001359::LPE 18:0,LPE 18:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPE 18:0; [M+H]+@2.48; RefMet: LPE 18:0.
+ST000842,AN001359::LPE 18:1,LPE 18:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPE 18:1; [M+H]+@1.82; RefMet: LPE 18:1.
+ST000842,AN001359::LPE 18:2,LPE 18:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPE 18:2; [M+H]+@1.32; RefMet: LPE 18:2.
+ST000842,AN001359::LPE 18:3,LPE 18:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPE 18:3; [M+H]+@1.12; RefMet: LPE 18:3.
+ST000842,AN001359::LPE 20:4,LPE 20:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPE 20:4; [M+H]+@1.26; RefMet: LPE 20:4.
+ST000842,AN001359::LPE 22:5,LPE 22:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPE 22:5; [M+H]+@1.45; RefMet: LPE 22:5.
+ST000842,AN001359::LPE 22:6,LPE 22:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: lysoPE 22:6; [M+H]+@1.22; RefMet: LPE 22:6.
+ST000842,AN001359::MG 16:0,MG 16:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: MG 16:0; [M+NH4]+@2.71; RefMet: MG 16:0.
+ST000842,AN001359::MG 17:0,MG 17:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: MG 17:0; [M+Li]+@3.14; RefMet: MG 17:0.
+ST000842,AN001359::MG 18:1,MG 18:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: MG 18:1; [M+NH4]+@2.92; RefMet: MG 18:1.
+ST000842,AN001359::MG 18:2,MG 18:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: MG 18:2; [M+NH4]+@2.27; RefMet: MG 18:2.
+ST000842,AN001359::PC 19:1,PC 19:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 19:1; [M+H]+@1.78; RefMet: PC 19:1.
+ST000842,AN001359::PC 20:0,PC 20:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 20:0; [M+H]+@2.37; RefMet: PC 20:0.
+ST000842,AN001359::PC 21:4,PC 21:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 21:4; [M+H]+@1.27; RefMet: PC 21:4.
+ST000842,AN001359::PC 28:1,PC 28:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 28:1; [M+H]+@4.71; RefMet: PC 28:1.
+ST000842,AN001359::PC 30:0,PC 30:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 30:0; [M+H]+@5.76; RefMet: PC 30:0.
+ST000842,AN001359::PC 30:1,PC 30:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 30:1; [M+H]+@5.37; RefMet: PC 30:1.
+ST000842,AN001359::PC 31:0,PC 31:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 31:0; [M+H]+@6.13; RefMet: PC 31:0.
+ST000842,AN001359::PC 32:0,PC 32:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 32:0; [M+H]+@6.48; RefMet: PC 32:0.
+ST000842,AN001359::PC 32:2,PC 32:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 32:2; [M+H]+@5.50; RefMet: PC 32:2.
+ST000842,AN001359::PC 32:3,PC 32:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 32:3; [M+H]+@5.09; RefMet: PC 32:3.
+ST000842,AN001359::PC 33:1,PC 33:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 33:1; [M+H]+@6.36; RefMet: PC 33:1.
+ST000842,AN001359::PC 33:2,PC 33:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 33:2; [M+H]+@5.85; RefMet: PC 33:2.
+ST000842,AN001359::PC 33:3,PC 33:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 33:3; [M+H]+@5.62; RefMet: PC 33:3.
+ST000842,AN001359::PC 34:1,PC 34:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 34:1; [M+H]+@6.61; RefMet: PC 34:1.
+ST000842,AN001359::PC 34:2,PC 34:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 34:2; [M+H]+@5.12; RefMet: PC 34:2.
+ST000842,AN001359::PC 34:3,PC 34:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 34:3; [M+H]+@5.73; RefMet: PC 34:3.
+ST000842,AN001359::PC 34:4,PC 34:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 34:4; [M+H]+@5.40; RefMet: PC 34:4.
+ST000842,AN001359::PC 34:5,PC 34:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 34:5; [M+H]+@5.21; RefMet: PC 34:5.
+ST000842,AN001359::PC 35:0,PC 35:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 35:0; [M+H]+@7.50; RefMet: PC 35:0.
+ST000842,AN001359::PC 35:2,PC 35:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 35:2; [M+H]+@6.45; RefMet: PC 35:2.
+ST000842,AN001359::PC 35:3,PC 35:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 35:3; [M+H]+@6.01; RefMet: PC 35:3.
+ST000842,AN001359::PC 35:4,PC 35:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 35:4; [M+H]+@5.78; RefMet: PC 35:4.
+ST000842,AN001359::PC 35:5,PC 35:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 35:5; [M+H]+@5.47; RefMet: PC 35:5.
+ST000842,AN001359::PC 36:0,PC 36:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 36:0; [M+H]+@7.90; RefMet: PC 36:0.
+ST000842,AN001359::PC 36:1,PC 36:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 36:1; [M+H]+@7.22; RefMet: PC 36:1.
+ST000842,AN001359::PC 36:2,PC 36:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 36:2; [M+H]+@6.81; RefMet: PC 36:2.
+ST000842,AN001359::PC 36:3,PC 36:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 36:3; [M+H]+@6.31; RefMet: PC 36:3.
+ST000842,AN001359::PC 36:4,PC 36:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 36:4; [M+H]+@5.97; RefMet: PC 36:4.
+ST000842,AN001359::PC 36:5,PC 36:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 36:5; [M+H]+@5.70; RefMet: PC 36:5.
+ST000842,AN001359::PC 36:6,PC 36:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 36:6; [M+H]+@5.35; RefMet: PC 36:6.
+ST000842,AN001359::PC 36:7,PC 36:7,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 36:7; [M+H]+@5.47; RefMet: PC 36:7.
+ST000842,AN001359::PC 37:6,PC 37:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 37:6; [M+H]+@5.80; RefMet: PC 37:6.
+ST000842,AN001359::PC 37:7,PC 37:7,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 37:7; [M+H]+@5.97; RefMet: PC 37:7.
+ST000842,AN001359::PC 38:1,PC 38:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 38:1; [M+H]+@7.95; RefMet: PC 38:1.
+ST000842,AN001359::PC 38:2,PC 38:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 38:2; [M+H]+@7.31; RefMet: PC 38:2.
+ST000842,AN001359::PC 38:3,PC 38:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 38:3; [M+H]+@7.00; RefMet: PC 38:3.
+ST000842,AN001359::PC 38:4,PC 38:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 38:4; [M+H]+@6.75; RefMet: PC 38:4.
+ST000842,AN001359::PC 38:5,PC 38:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 38:5; [M+H]+@6.30; RefMet: PC 38:5.
+ST000842,AN001359::PC 38:6,PC 38:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 38:6; [M+H]+@6.06; RefMet: PC 38:6.
+ST000842,AN001359::PC 38:8,PC 38:8,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 38:8; [M+H]+@5.77; RefMet: PC 38:8.
+ST000842,AN001359::PC 38:9,PC 38:9,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 38:9; [M+H]+@5.46; RefMet: PC 38:9.
+ST000842,AN001359::PC 39:3,PC 39:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 39:3; [M+H]+@7.45; RefMet: PC 39:3.
+ST000842,AN001359::PC 39:4,PC 39:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 39:4; [M+H]+@7.10; RefMet: PC 39:4.
+ST000842,AN001359::PC 39:5,PC 39:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 39:5; [M+H]+@6.35; RefMet: PC 39:5.
+ST000842,AN001359::PC 39:6,PC 39:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 39:6; [M+H]+@6.23; RefMet: PC 39:6.
+ST000842,AN001359::PC 39:7,PC 39:7,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 39:7; [M+H]+@6.03; RefMet: PC 39:7.
+ST000842,AN001359::PC 40:10,PC 40:10,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 40:10; [M+H]+@5.62; RefMet: PC 40:10.
+ST000842,AN001359::PC 40:1,PC 40:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 40:1; [M+H]+@8.54; RefMet: PC 40:1.
+ST000842,AN001359::PC 40:2,PC 40:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 40:2; [M+H]+@8.12; RefMet: PC 40:2.
+ST000842,AN001359::PC 40:4,PC 40:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 40:4; [M+H]+@7.27; RefMet: PC 40:4.
+ST000842,AN001359::PC 40:5,PC 40:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 40:5; [M+H]+@6.82; RefMet: PC 40:5.
+ST000842,AN001359::PC 40:6,PC 40:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 40:6; [M+H]+@6.65; RefMet: PC 40:6.
+ST000842,AN001359::PC 40:8,PC 40:8,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 40:8; [M+H]+@5.75; RefMet: PC 40:8.
+ST000842,AN001359::PC 40:9,PC 40:9,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 40:9; [M+H]+@5.43; RefMet: PC 40:9.
+ST000842,AN001359::PC 41:4,PC 41:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 41:4; [M+H]+@7.72; RefMet: PC 41:4.
+ST000842,AN001359::PC 42:10,PC 42:10,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 42:10; [M+H]+@5.72; RefMet: PC 42:10.
+ST000842,AN001359::PC 42:11,PC 42:11,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 42:11; [M+H]+@5.75; RefMet: PC 42:11.
+ST000842,AN001359::PC 42:2,PC 42:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 42:2; [M+H]+@8.76; RefMet: PC 42:2.
+ST000842,AN001359::PC 42:4,PC 42:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 42:4; [M+H]+@8.05; RefMet: PC 42:4.
+ST000842,AN001359::PC 42:5,PC 42:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 42:5; [M+H]+@7.46; RefMet: PC 42:5.
+ST000842,AN001359::PC 42:6,PC 42:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 42:6; [M+H]+@7.24; RefMet: PC 42:6.
+ST000842,AN001359::PC 42:7,PC 42:7,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 42:7; [M+H]+@6.90; RefMet: PC 42:7.
+ST000842,AN001359::PC 42:8,PC 42:8,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 42:8; [M+H]+@7.23; RefMet: PC 42:8.
+ST000842,AN001359::PC 42:9,PC 42:9,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 42:9; [M+H]+@6.02; RefMet: PC 42:9.
+ST000842,AN001359::PC 44:4,PC 44:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PC 44:4; [M+H]+@8.68; RefMet: PC 44:4.
+ST000842,AN001359::PE 19:2,PE 19:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 19:2; [M+H]+@1.39; RefMet: PE 19:2.
+ST000842,AN001359::PE 21:4,PE 21:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 21:4; [M+H]+@1.33; RefMet: PE 21:4.
+ST000842,AN001359::PE 23:4,PE 23:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 23:4; [M+H]+@1.89; RefMet: PE 23:4.
+ST000842,AN001359::PE 32:2,PE 32:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 32:2; [M+H]+@5.73; RefMet: PE 32:2.
+ST000842,AN001359::PE 34:1,PE 34:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 34:1; [M+H]+@6.81; RefMet: PE 34:1.
+ST000842,AN001359::PE 34:2,PE 34:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 34:2; [M+H]+@6.38; RefMet: PE 34:2.
+ST000842,AN001359::PE 35:2,PE 35:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 35:2; [M+H]+@6.68; RefMet: PE 35:2.
+ST000842,AN001359::PE 36:0,PE 36:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 36:0; [M+H]+@7.82; RefMet: PE 36:0.
+ST000842,AN001359::PE 36:1,PE 36:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 36:1; [M+H]+@7.39; RefMet: PE 36:1.
+ST000842,AN001359::PE 36:2,PE 36:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 36:2; [M+H]+@6.96; RefMet: PE 36:2.
+ST000842,AN001359::PE 36:4,PE 36:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 36:4; [M+H]+@6.35; RefMet: PE 36:4.
+ST000842,AN001359::PE 36:6,PE 36:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 36:6; [M+H]+@5.61; RefMet: PE 36:6.
+ST000842,AN001359::PE 37:4,PE 37:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 37:4; [M+H]+@6.64; RefMet: PE 37:4.
+ST000842,AN001359::PE 38:4,PE 38:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 38:4; [M+H]+@6.98; RefMet: PE 38:4.
+ST000842,AN001359::PE 40:1,PE 40:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 40:1; [M+H]+@8.37; RefMet: PE 40:1.
+ST000842,AN001359::PE 40:4,PE 40:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 40:4; [M+H]+@7.38; RefMet: PE 40:4.
+ST000842,AN001359::PE 40:5,PE 40:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 40:5; [M+H]+@7.24; RefMet: PE 40:5.
+ST000842,AN001359::PE 40:6,PE 40:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PE 40:6; [M+H]+@6.88; RefMet: PE 40:6.
+ST000842,AN001359::PC P-18:0,PC P-18:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PC 18:0; [M+Na]+@1.79; RefMet: PC P-18:0.
+ST000842,AN001359::PC P-34:1,PC P-34:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PC 34:1; [M+Na]+@7.12; RefMet: PC P-34:1.
+ST000842,AN001359::PC P-36:3,PC P-36:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PC 36:3; [M+Na]+@6.70; RefMet: PC P-36:3.
+ST000842,AN001359::PC P-38:0,PC P-38:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PC 38:0; [M+Na]+@7.96; RefMet: PC P-38:0.
+ST000842,AN001359::PC P-38:3,PC P-38:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PC 38:3; [M+Na]+@7.13; RefMet: PC P-38:3.
+ST000842,AN001359::PC P-40:3,PC P-40:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PC 40:3; [M+Na]+@7.80; RefMet: PC P-40:3.
+ST000842,AN001359::PC P-42:4,PC P-42:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PC 42:4; [M+Na]+@8.03; RefMet: PC P-42:4.
+ST000842,AN001359::PC P-44:4,PC P-44:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PC 44:4; [M+Na]+@8.50; RefMet: PC P-44:4.
+ST000842,AN001359::PE P-32:1,PE P-32:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 32:1; [M+H]+@6.57; RefMet: PE P-32:1.
+ST000842,AN001359::PE P-34:1,PE P-34:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 34:1; [M+H]+@7.11; RefMet: PE P-34:1.
+ST000842,AN001359::PE P-34:2,PE P-34:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 34:2; [M+H]+@6.67; RefMet: PE P-34:2.
+ST000842,AN001359::PE P-36:1,PE P-36:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 36:1; [M+H]+@7.68; RefMet: PE P-36:1.
+ST000842,AN001359::PE P-36:2,PE P-36:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 36:2; [M+H]+@7.26; RefMet: PE P-36:2.
+ST000842,AN001359::PE P-36:4,PE P-36:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 36:4; [M+H]+@6.63; RefMet: PE P-36:4.
+ST000842,AN001359::PE P-36:5,PE P-36:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 36:5; [M+H]+@6.30; RefMet: PE P-36:5.
+ST000842,AN001359::PE P-38:1,PE P-38:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 38:1; [M+H]+@8.18; RefMet: PE P-38:1.
+ST000842,AN001359::PE P-38:2,PE P-38:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 38:2; [M+H]+@7.82; RefMet: PE P-38:2.
+ST000842,AN001359::PE P-38:3,PE P-38:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 38:3; [M+H]+@7.49; RefMet: PE P-38:3.
+ST000842,AN001359::PE P-38:4,PE P-38:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 38:4; [M+H]+@7.25; RefMet: PE P-38:4.
+ST000842,AN001359::PE P-40:4,PE P-40:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: plasmenyl-PE 40:4; [M+H]+@7.67; RefMet: PE P-40:4.
+ST000842,AN001359::SM 18:1;O2/28:1,SM 18:1;O2/28:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 28:1; [M]+@3.57; RefMet: SM 18:1;O2/28:1.
+ST000842,AN001359::SM 30:0;O2,SM 30:0;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 30:0; [M]+@4.63; RefMet: SM 30:0;O2.
+ST000842,AN001359::SM 30:1;O2,SM 30:1;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 30:1; [M]+@4.29; RefMet: SM 30:1;O2.
+ST000842,AN001359::SM 31:1;O2,SM 31:1;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 31:1; [M]+@4.72; RefMet: SM 31:1;O2.
+ST000842,AN001359::SM 32:0;O2,SM 32:0;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 32:0; [M]+@5.42; RefMet: SM 32:0;O2.
+ST000842,AN001359::SM 32:1;O2,SM 32:1;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 32:1; [M]+@5.04; RefMet: SM 32:1;O2.
+ST000842,AN001359::SM 32:2;O2,SM 32:2;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 32:2; [M]+@4.48; RefMet: SM 32:2;O2.
+ST000842,AN001359::SM 33:0;O2,SM 33:0;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 33:0; [M]+@5.73; RefMet: SM 33:0;O2.
+ST000842,AN001359::SM 33:1;O2,SM 33:1;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 33:1; [M]+@5.34; RefMet: SM 33:1;O2.
+ST000842,AN001359::SM 33:2;O2,SM 33:2;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 33:2; [M]+@4.94; RefMet: SM 33:2;O2.
+ST000842,AN001359::SM 34:0;O2,SM 34:0;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 34:0; [M]+@6.04; RefMet: SM 34:0;O2.
+ST000842,AN001359::SM 34:1;O2,SM 34:1;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 34:1; [M]+@5.75; RefMet: SM 34:1;O2.
+ST000842,AN001359::SM 34:2;O2,SM 34:2;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 34:2; [M]+@5.23; RefMet: SM 34:2;O2.
+ST000842,AN001359::SM 35:0;O2,SM 35:0;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 35:0; [M]+@5.58; RefMet: SM 35:0;O2.
+ST000842,AN001359::SM 35:2;O2,SM 35:2;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 35:2; [M]+@5.65; RefMet: SM 35:2;O2.
+ST000842,AN001359::SM 36:0;O2,SM 36:0;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 36:0; [M]+@6.74; RefMet: SM 36:0;O2.
+ST000842,AN001359::SM 36:1;O2,SM 36:1;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 36:1; [M]+@6.43; RefMet: SM 36:1;O2.
+ST000842,AN001359::SM 36:2;O2,SM 36:2;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 36:2; [M]+@5.94; RefMet: SM 36:2;O2.
+ST000842,AN001359::SM 37:0;O2,SM 37:0;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 37:0; [M]+@7.19; RefMet: SM 37:0;O2.
+ST000842,AN001359::SM 37:1;O2,SM 37:1;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 37:1; [M]+@6.70; RefMet: SM 37:1;O2.
+ST000842,AN001359::SM 37:2;O2,SM 37:2;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 37:2; [M]+@6.33; RefMet: SM 37:2;O2.
+ST000842,AN001359::SM 38:0;O2,SM 38:0;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 38:0; [M]+@6.20; RefMet: SM 38:0;O2.
+ST000842,AN001359::SM 38:1;O2,SM 38:1;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 38:1; [M]+@7.12; RefMet: SM 38:1;O2.
+ST000842,AN001359::SM 38:2;O2,SM 38:2;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 38:2; [M]+@6.53; RefMet: SM 38:2;O2.
+ST000842,AN001359::SM 38:4;O2,SM 38:4;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 38:4; [M]+@5.69; RefMet: SM 38:4;O2.
+ST000842,AN001359::SM 38:5;O2,SM 38:5;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 38:5; [M]+@5.24; RefMet: SM 38:5;O2.
+ST000842,AN001359::SM 39:1;O2,SM 39:1;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 39:1; [M]+@7.40; RefMet: SM 39:1;O2.
+ST000842,AN001359::SM 39:2;O2,SM 39:2;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 39:2; [M]+@7.01; RefMet: SM 39:2;O2.
+ST000842,AN001359::SM 40:0;O2,SM 40:0;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 40:0; [M]+@7.89; RefMet: SM 40:0;O2.
+ST000842,AN001359::SM 40:1;O2,SM 40:1;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 40:1; [M]+@7.65; RefMet: SM 40:1;O2.
+ST000842,AN001359::SM 40:2;O2,SM 40:2;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 40:2; [M]+@7.20; RefMet: SM 40:2;O2.
+ST000842,AN001359::SM 40:4;O2,SM 40:4;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 40:4; [M]+@6.30; RefMet: SM 40:4;O2.
+ST000842,AN001359::SM 40:5;O2,SM 40:5;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 40:5; [M]+@5.93; RefMet: SM 40:5;O2.
+ST000842,AN001359::SM 41:1;O2,SM 41:1;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 41:1; [M]+@7.90; RefMet: SM 41:1;O2.
+ST000842,AN001359::SM 41:2;O2,SM 41:2;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 41:2; [M]+@7.43; RefMet: SM 41:2;O2.
+ST000842,AN001359::SM 41:4;O2,SM 41:4;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 41:4; [M]+@6.65; RefMet: SM 41:4;O2.
+ST000842,AN001359::SM 41:5;O2,SM 41:5;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 41:5; [M]+@6.27; RefMet: SM 41:5;O2.
+ST000842,AN001359::SM 42:1;O2,SM 42:1;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 42:1; [M]+@8.16; RefMet: SM 42:1;O2.
+ST000842,AN001359::SM 42:2;O2,SM 42:2;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 42:2; [M]+@7.70; RefMet: SM 42:2;O2.
+ST000842,AN001359::SM 42:4;O2,SM 42:4;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 42:4; [M]+@6.85; RefMet: SM 42:4;O2.
+ST000842,AN001359::SM 42:5;O2,SM 42:5;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 42:5; [M]+@6.49; RefMet: SM 42:5;O2.
+ST000842,AN001359::SM 43:1;O2,SM 43:1;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 43:1; [M]+@8.34; RefMet: SM 43:1;O2.
+ST000842,AN001359::SM 43:2;O2,SM 43:2;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 43:2; [M]+@7.86; RefMet: SM 43:2;O2.
+ST000842,AN001359::SM 43:4;O2,SM 43:4;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 43:4; [M]+@7.47; RefMet: SM 43:4;O2.
+ST000842,AN001359::SM 43:5;O2,SM 43:5;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 43:5; [M]+@7.42; RefMet: SM 43:5;O2.
+ST000842,AN001359::SM 44:1;O2,SM 44:1;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 44:1; [M]+@8.66; RefMet: SM 44:1;O2.
+ST000842,AN001359::SM 44:2;O2,SM 44:2;O2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SM 44:2; [M]+@8.23; RefMet: SM 44:2;O2.
+ST000842,AN001359::TG 40:0,TG 40:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 40:0; [M+NH4]+@9.45; RefMet: TG 40:0.
+ST000842,AN001359::TG 40:1,TG 40:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 40:1; [M+NH4]+@9.15; RefMet: TG 40:1.
+ST000842,AN001359::TG 42:0,TG 42:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 42:0; [M+NH4]+@9.74; RefMet: TG 42:0.
+ST000842,AN001359::TG 42:1,TG 42:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 42:1; [M+NH4]+@9.51; RefMet: TG 42:1.
+ST000842,AN001359::TG 42:2,TG 42:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 42:2; [M+NH4]+@9.22; RefMet: TG 42:2.
+ST000842,AN001359::TG 44:1,TG 44:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 44:1; [M+NH4]+@9.82; RefMet: TG 44:1.
+ST000842,AN001359::TG 44:2,TG 44:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 44:2; [M+NH4]+@9.54; RefMet: TG 44:2.
+ST000842,AN001359::TG 46:0,TG 46:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 46:0; [M+NH4]+@10.34; RefMet: TG 46:0.
+ST000842,AN001359::TG 46:1,TG 46:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 46:1; [M+NH4]+@10.05; RefMet: TG 46:1.
+ST000842,AN001359::TG 46:2,TG 46:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 46:2; [M+NH4]+@9.81; RefMet: TG 46:2.
+ST000842,AN001359::TG 46:3,TG 46:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 46:3; [M+NH4]+@9.60; RefMet: TG 46:3.
+ST000842,AN001359::TG 48:0,TG 48:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 48:0; [M+NH4]+@10.58; RefMet: TG 48:0.
+ST000842,AN001359::TG 48:1,TG 48:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 48:1; [M+NH4]+@10.32; RefMet: TG 48:1.
+ST000842,AN001359::TG 48:2,TG 48:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 48:2; [M+NH4]+@10.08; RefMet: TG 48:2.
+ST000842,AN001359::TG 48:3,TG 48:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 48:3; [M+NH4]+@9.87; RefMet: TG 48:3.
+ST000842,AN001359::TG 49:0,TG 49:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 49:0; [M+NH4]+@10.69; RefMet: TG 49:0.
+ST000842,AN001359::TG 49:1,TG 49:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 49:1; [M+NH4]+@10.49; RefMet: TG 49:1.
+ST000842,AN001359::TG 49:2,TG 49:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 49:2; [M+NH4]+@10.28; RefMet: TG 49:2.
+ST000842,AN001359::TG 49:3,TG 49:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 49:3; [M+NH4]+@10.05; RefMet: TG 49:3.
+ST000842,AN001359::TG 50:0,TG 50:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 50:0; [M+NH4]+@10.82; RefMet: TG 50:0.
+ST000842,AN001359::TG 50:1,TG 50:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 50:1; [M+NH4]+@10.57; RefMet: TG 50:1.
+ST000842,AN001359::TG 50:2,TG 50:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 50:2; [M+NH4]+@10.35; RefMet: TG 50:2.
+ST000842,AN001359::TG 50:3,TG 50:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 50:3; [M+NH4]+@10.12; RefMet: TG 50:3.
+ST000842,AN001359::TG 50:4,TG 50:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 50:4; [M+NH4]+@9.94; RefMet: TG 50:4.
+ST000842,AN001359::TG 50:5,TG 50:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 50:5; [M+NH4]+@9.75; RefMet: TG 50:5.
+ST000842,AN001359::TG 51:1,TG 51:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 51:1; [M+NH4]+@10.14; RefMet: TG 51:1.
+ST000842,AN001359::TG 51:2,TG 51:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 51:2; [M+NH4]+@10.53; RefMet: TG 51:2.
+ST000842,AN001359::TG 51:3,TG 51:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 51:3; [M+NH4]+@10.33; RefMet: TG 51:3.
+ST000842,AN001359::TG 51:4,TG 51:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 51:4; [M+NH4]+@10.14; RefMet: TG 51:4.
+ST000842,AN001359::TG 52:0,TG 52:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 52:0; [M+NH4]+@11.05; RefMet: TG 52:0.
+ST000842,AN001359::TG 52:1,TG 52:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 52:1; [M+NH4]+@10.84; RefMet: TG 52:1.
+ST000842,AN001359::TG 52:2,TG 52:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 52:2; [M+NH4]+@10.59; RefMet: TG 52:2.
+ST000842,AN001359::TG 52:3,TG 52:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 52:3; [M+NH4]+@10.40; RefMet: TG 52:3.
+ST000842,AN001359::TG 52:4,TG 52:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 52:4; [M+NH4]+@10.20; RefMet: TG 52:4.
+ST000842,AN001359::TG 52:5,TG 52:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 52:5; [M+NH4]+@10.02; RefMet: TG 52:5.
+ST000842,AN001359::TG 52:6,TG 52:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 52:6; [M+NH4]+@9.85; RefMet: TG 52:6.
+ST000842,AN001359::TG 52:7,TG 52:7,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 52:7; [M+NH4]+@9.65; RefMet: TG 52:7.
+ST000842,AN001359::TG 53:0,TG 53:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 53:0; [M+NH4]+@11.18; RefMet: TG 53:0.
+ST000842,AN001359::TG 53:1,TG 53:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 53:1; [M+NH4]+@10.40; RefMet: TG 53:1.
+ST000842,AN001359::TG 53:2,TG 53:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 53:2; [M+NH4]+@10.05; RefMet: TG 53:2.
+ST000842,AN001359::TG 53:3,TG 53:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 53:3; [M+NH4]+@10.56; RefMet: TG 53:3.
+ST000842,AN001359::TG 53:4,TG 53:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 53:4; [M+NH4]+@10.37; RefMet: TG 53:4.
+ST000842,AN001359::TG 53:5,TG 53:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 53:5; [M+NH4]+@10.18; RefMet: TG 53:5.
+ST000842,AN001359::TG 53:6,TG 53:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 53:6; [M+NH4]+@9.98; RefMet: TG 53:6.
+ST000842,AN001359::TG 54:0,TG 54:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 54:0; [M+NH4]+@11.30; RefMet: TG 54:0.
+ST000842,AN001359::TG 54:1,TG 54:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 54:1; [M+NH4]+@11.07; RefMet: TG 54:1.
+ST000842,AN001359::TG 54:2,TG 54:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 54:2; [M+NH4]+@10.87; RefMet: TG 54:2.
+ST000842,AN001359::TG 54:3,TG 54:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 54:3; [M+NH4]+@10.67; RefMet: TG 54:3.
+ST000842,AN001359::TG 54:4,TG 54:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 54:4; [M+NH4]+@10.46; RefMet: TG 54:4.
+ST000842,AN001359::TG 54:5,TG 54:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 54:5; [M+NH4]+@10.26; RefMet: TG 54:5.
+ST000842,AN001359::TG 54:6,TG 54:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 54:6; [M+NH4]+@10.09; RefMet: TG 54:6.
+ST000842,AN001359::TG 54:7,TG 54:7,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 54:7; [M+NH4]+@9.92; RefMet: TG 54:7.
+ST000842,AN001359::TG 54:8,TG 54:8,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 54:8; [M+NH4]+@9.73; RefMet: TG 54:8.
+ST000842,AN001359::TG 55:0,TG 55:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 55:0; [M+NH4]+@11.41; RefMet: TG 55:0.
+ST000842,AN001359::TG 55:1,TG 55:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 55:1; [M+NH4]+@11.18; RefMet: TG 55:1.
+ST000842,AN001359::TG 55:2,TG 55:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 55:2; [M+NH4]+@10.96; RefMet: TG 55:2.
+ST000842,AN001359::TG 55:3,TG 55:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 55:3; [M+NH4]+@10.78; RefMet: TG 55:3.
+ST000842,AN001359::TG 55:4,TG 55:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 55:4; [M+NH4]+@10.61; RefMet: TG 55:4.
+ST000842,AN001359::TG 55:5,TG 55:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 55:5; [M+NH4]+@10.46; RefMet: TG 55:5.
+ST000842,AN001359::TG 55:6,TG 55:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 55:6; [M+NH4]+@10.29; RefMet: TG 55:6.
+ST000842,AN001359::TG 55:7,TG 55:7,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 55:7; [M+NH4]+@10.11; RefMet: TG 55:7.
+ST000842,AN001359::TG 56:0,TG 56:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 56:0; [M+NH4]+@11.59; RefMet: TG 56:0.
+ST000842,AN001359::TG 56:1,TG 56:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 56:1; [M+NH4]+@11.32; RefMet: TG 56:1.
+ST000842,AN001359::TG 56:2,TG 56:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 56:2; [M+NH4]+@11.06; RefMet: TG 56:2.
+ST000842,AN001359::TG 56:3,TG 56:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 56:3; [M+NH4]+@10.90; RefMet: TG 56:3.
+ST000842,AN001359::TG 56:4,TG 56:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 56:4; [M+NH4]+@10.73; RefMet: TG 56:4.
+ST000842,AN001359::TG 56:5,TG 56:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 56:5; [M+NH4]+@10.58; RefMet: TG 56:5.
+ST000842,AN001359::TG 56:6,TG 56:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 56:6; [M+NH4]+@10.40; RefMet: TG 56:6.
+ST000842,AN001359::TG 56:7,TG 56:7,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 56:7; [M+NH4]+@10.22; RefMet: TG 56:7.
+ST000842,AN001359::TG 56:8,TG 56:8,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 56:8; [M+NH4]+@10.04; RefMet: TG 56:8.
+ST000842,AN001359::TG 56:9,TG 56:9,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 56:9; [M+NH4]+@9.85; RefMet: TG 56:9.
+ST000842,AN001359::TG 57:6,TG 57:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 57:6; [M+NH4]+@10.53; RefMet: TG 57:6.
+ST000842,AN001359::TG 57:7,TG 57:7,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 57:7; [M+NH4]+@10.39; RefMet: TG 57:7.
+ST000842,AN001359::TG 58:0,TG 58:0,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 58:0; [M+NH4]+@11.86; RefMet: TG 58:0.
+ST000842,AN001359::TG 58:10,TG 58:10,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 58:10; [M+NH4]+@9.97; RefMet: TG 58:10.
+ST000842,AN001359::TG 58:11,TG 58:11,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 58:11; [M+NH4]+@9.80; RefMet: TG 58:11.
+ST000842,AN001359::TG 58:1,TG 58:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 58:1; [M+NH4]+@11.59; RefMet: TG 58:1.
+ST000842,AN001359::TG 58:2,TG 58:2,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 58:2; [M+NH4]+@11.35; RefMet: TG 58:2.
+ST000842,AN001359::TG 58:3,TG 58:3,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 58:3; [M+NH4]+@11.14; RefMet: TG 58:3.
+ST000842,AN001359::TG 58:4,TG 58:4,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 58:4; [M+NH4]+@10.99; RefMet: TG 58:4.
+ST000842,AN001359::TG 58:5,TG 58:5,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 58:5; [M+NH4]+@10.81; RefMet: TG 58:5.
+ST000842,AN001359::TG 58:6,TG 58:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 58:6; [M+NH4]+@10.62; RefMet: TG 58:6.
+ST000842,AN001359::TG 58:7,TG 58:7,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 58:7; [M+NH4]+@10.45; RefMet: TG 58:7.
+ST000842,AN001359::TG 58:8,TG 58:8,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 58:8; [M+NH4]+@10.29; RefMet: TG 58:8.
+ST000842,AN001359::TG 58:9,TG 58:9,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 58:9; [M+NH4]+@10.15; RefMet: TG 58:9.
+ST000842,AN001359::TG 60:10,TG 60:10,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 60:10; [M+NH4]+@10.24; RefMet: TG 60:10.
+ST000842,AN001359::TG 60:11,TG 60:11,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 60:11; [M+NH4]+@10.05; RefMet: TG 60:11.
+ST000842,AN001359::TG 60:12,TG 60:12,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 60:12; [M+NH4]+@9.90; RefMet: TG 60:12.
+ST000842,AN001359::TG 60:6,TG 60:6,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 60:6; [M+NH4]+@10.83; RefMet: TG 60:6.
+ST000842,AN001359::TG 60:8,TG 60:8,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 60:8; [M+NH4]+@10.52; RefMet: TG 60:8.
+ST000842,AN001359::TG 60:9,TG 60:9,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 60:9; [M+NH4]+@10.37; RefMet: TG 60:9.
+ST000842,AN001359::TG 62:13,TG 62:13,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 62:13; [M+NH4]+@9.96; RefMet: TG 62:13.
+ST000842,AN001359::TG 62:14,TG 62:14,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 62:14; [M+NH4]+@9.85; RefMet: TG 62:14.
+ST000842,AN001359::TG 62:1,TG 62:1,counts norm,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: TG 62:1; [M+NH4]+@12.22; RefMet: TG 62:1.
+ST000842,AN001360::CAR 12:1,CAR 12:1,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 12:1 CARNITINE; RefMet: CAR 12:1.
+ST000842,AN001360::CAR 14:1,CAR 14:1,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 14:1 CARNITINE; RefMet: CAR 14:1.
+ST000842,AN001360::CAR 14:2,CAR 14:2,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 14:2 CARNITINE; RefMet: CAR 14:2.
+ST000842,AN001360::CAR 16:1,CAR 16:1,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 16:1 CARNITINE; RefMet: CAR 16:1.
+ST000842,AN001360::CAR 18:3,CAR 18:3,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 18:3 CARNITINE; RefMet: CAR 18:3.
+ST000842,AN001360::CAR 12:0;OH,CAR 12:0;OH,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 3-HYDROXYLAUROYLCARNITINE; RefMet: CAR 12:0;OH.
+ST000842,AN001360::CAR 18:2;OH,CAR 18:2;OH,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 3-HYDROXYLINOLEYLCARNITINE; RefMet: CAR 18:2;OH.
+ST000842,AN001360::CAR 14:0;OH,CAR 14:0;OH,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 3-HYDROXYMYRISTOYLCARNITINE; RefMet: CAR 14:0;OH.
+ST000842,AN001360::CAR 16:0;3OH,CAR 16:0;3OH,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 3-HYDROXYPALMITOYLCARNITINE; RefMet: CAR 16:0;3OH.
+ST000842,AN001360::CAR 8:1,CAR 8:1,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 8:1 CARNITINE; RefMet: CAR 8:1.
+ST000842,AN001360::AC1MIY4G,AC1MIY4G,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: AC1MIY4G; RefMet: not_reported.
+ST000842,AN001360::CAR 2:0,CAR 2:0,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ACETYL-DL-CARNITINE; RefMet: CAR 2:0.
+ST000842,AN001360::CAR 20:4,CAR 20:4,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ARACHIDONYL CARNITINE; RefMet: CAR 20:4.
+ST000842,AN001360::CAR 20:0,CAR 20:0,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ARACHIDYL CARNITINE; RefMet: CAR 20:0.
+ST000842,AN001360::CAR 4:0,CAR 4:0,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: BUTYRYLCARNITINE; RefMet: CAR 4:0.
+ST000842,AN001360::CAR 10:1,CAR 10:1,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CIS-4-DECENOYL CARNITINE; RefMet: CAR 10:1.
+ST000842,AN001360::CAR 10:0,CAR 10:0,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DECANOYLCARNITINE; RefMet: CAR 10:0.
+ST000842,AN001360::Carnitine,Carnitine,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DL-CARNITINE; RefMet: Carnitine.
+ST000842,AN001360::CAR DC5:0,CAR DC5:0,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: GLUTARYLCARNITINE; RefMet: CAR DC5:0.
+ST000842,AN001360::CAR 4:0;3Me,CAR 4:0;3Me,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ISOVALERYLCARNITINE; RefMet: CAR 4:0;3Me.
+ST000842,AN001360::CAR 12:0,CAR 12:0,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: LAUROYLCARNITINE; RefMet: CAR 12:0.
+ST000842,"AN001360::CAR 18:2(9E,12E)","CAR 18:2(9E,12E)",pmol/mg,not_reported,metabolomics,"Metabolomics Workbench named metabolite. Reported name: LINOELAIDYL CARNITINE; RefMet: CAR 18:2(9E,12E)."
+ST000842,AN001360::CAR 16:0,CAR 16:0,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: L-PALMITOYLCARNITINE; RefMet: CAR 16:0.
+ST000842,AN001360::CAR 14:0,CAR 14:0,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: MYRISTOYLCARNITINE; RefMet: CAR 14:0.
+ST000842,AN001360::CAR 18:1,CAR 18:1,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: OLEOYLCARNITINE; RefMet: CAR 18:1.
+ST000842,AN001360::CAR 8:0,CAR 8:0,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: O-OCTANOYLCARNITINE; RefMet: CAR 8:0.
+ST000842,AN001360::CAR 3:0,CAR 3:0,pmol/mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PROPIONYLCARNITINE; RefMet: CAR 3:0.
+ST000842,AN001361::CAR 20:2,CAR 20:2,uM,not_reported,metabolomics,"Metabolomics Workbench named metabolite. Reported name: (11Z,14Z)-ICOSADIENOYLCARNITINE; RefMet: CAR 20:2."
+ST000842,AN001361::CAR 12:1,CAR 12:1,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 12:1 CARNITINE; RefMet: CAR 12:1.
+ST000842,AN001361::CAR 14:1,CAR 14:1,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 14:1 CARNITINE; RefMet: CAR 14:1.
+ST000842,AN001361::CAR 14:2,CAR 14:2,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 14:2 CARNITINE; RefMet: CAR 14:2.
+ST000842,AN001361::CAR 16:1,CAR 16:1,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 16:1 CARNITINE; RefMet: CAR 16:1.
+ST000842,AN001361::CAR 18:3,CAR 18:3,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 18:3 CARNITINE; RefMet: CAR 18:3.
+ST000842,AN001361::CAR 12:0;OH,CAR 12:0;OH,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 3-HYDROXYLAUROYLCARNITINE; RefMet: CAR 12:0;OH.
+ST000842,AN001361::CAR 18:2;OH,CAR 18:2;OH,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 3-HYDROXYLINOLEYLCARNITINE; RefMet: CAR 18:2;OH.
+ST000842,AN001361::CAR 14:0;OH,CAR 14:0;OH,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 3-HYDROXYMYRISTOYLCARNITINE; RefMet: CAR 14:0;OH.
+ST000842,AN001361::CAR 16:0;3OH,CAR 16:0;3OH,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 3-HYDROXYPALMITOYLCARNITINE; RefMet: CAR 16:0;3OH.
+ST000842,AN001361::CAR 8:1,CAR 8:1,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 8:1 CARNITINE; RefMet: CAR 8:1.
+ST000842,AN001361::AC1MIY4G,AC1MIY4G,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: AC1MIY4G; RefMet: not_reported.
+ST000842,AN001361::CAR 2:0,CAR 2:0,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ACETYL-DL-CARNITINE; RefMet: CAR 2:0.
+ST000842,AN001361::CAR 20:4,CAR 20:4,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ARACHIDONYL CARNITINE; RefMet: CAR 20:4.
+ST000842,AN001361::CAR 4:0,CAR 4:0,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: BUTYRYLCARNITINE; RefMet: CAR 4:0.
+ST000842,AN001361::CAR 10:1,CAR 10:1,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CIS-4-DECENOYL CARNITINE; RefMet: CAR 10:1.
+ST000842,AN001361::CAR 10:0,CAR 10:0,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DECANOYLCARNITINE; RefMet: CAR 10:0.
+ST000842,AN001361::Carnitine,Carnitine,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DL-CARNITINE; RefMet: Carnitine.
+ST000842,AN001361::CAR DC5:0,CAR DC5:0,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: GLUTARYLCARNITINE; RefMet: CAR DC5:0.
+ST000842,AN001361::CAR 4:0;3Me,CAR 4:0;3Me,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ISOVALERYLCARNITINE; RefMet: CAR 4:0;3Me.
+ST000842,AN001361::CAR 12:0,CAR 12:0,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: LAUROYLCARNITINE; RefMet: CAR 12:0.
+ST000842,"AN001361::CAR 18:2(9E,12E)","CAR 18:2(9E,12E)",uM,not_reported,metabolomics,"Metabolomics Workbench named metabolite. Reported name: LINOELAIDYL CARNITINE; RefMet: CAR 18:2(9E,12E)."
+ST000842,AN001361::CAR 16:0,CAR 16:0,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: L-PALMITOYLCARNITINE; RefMet: CAR 16:0.
+ST000842,AN001361::CAR 14:0,CAR 14:0,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: MYRISTOYLCARNITINE; RefMet: CAR 14:0.
+ST000842,AN001361::CAR 18:1,CAR 18:1,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: OLEOYLCARNITINE; RefMet: CAR 18:1.
+ST000842,AN001361::CAR 8:0,CAR 8:0,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: O-OCTANOYLCARNITINE; RefMet: CAR 8:0.
+ST000842,AN001361::CAR 3:0,CAR 3:0,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PROPIONYLCARNITINE; RefMet: CAR 3:0.
+ST000842,AN001361::CAR 18:0,CAR 18:0,uM,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: STEAROYLCARNITINE; RefMet: CAR 18:0.
+ST000842,AN001362::Adenosine,Adenosine,counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ADENOSINE; RefMet: Adenosine.
+ST000842,AN001362::Aspartic acid,Aspartic acid,counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DL-ASPARTIC ACID; RefMet: Aspartic acid.
+ST000842,AN001362::Glutamic acid,Glutamic acid,counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DL-GLUTAMIC ACID; RefMet: Glutamic acid.
+ST000842,AN001362::Hexose,Hexose,counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: HEXOPYRANOSE; RefMet: Hexose.
+ST000842,AN001362::Glutamine,Glutamine,counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: L-GLUTAMINE; RefMet: Glutamine.
+ST000842,AN001362::Oleic acid,Oleic acid,counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: OLEIC ACID; RefMet: Oleic acid.
+ST000842,AN001362::Stearic acid,Stearic acid,counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: STEARIC ACID; RefMet: Stearic acid.
+ST000842,AN001362::Xanthine,Xanthine,counts,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: XANTHINE; RefMet: Xanthine.
+ST000842,AN001363::2-Oxoglutaric acid,2-Oxoglutaric acid,ug/100 mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 2-KETOGLUTARIC ACID; RefMet: 2-Oxoglutaric acid.
+ST000842,AN001363::6-Phosphogluconic acid,6-Phosphogluconic acid,ug/100 mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: 6-PHOSPHOGLUCONIC ACID; RefMet: 6-Phosphogluconic acid.
+ST000842,AN001363::ADP,ADP,ug/100 mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ADENOSINE 5'-DIPHOSPHATE; RefMet: ADP.
+ST000842,AN001363::AMP,AMP,ug/100 mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ADENOSINE 5'-MONOPHOSPHATE; RefMet: AMP.
+ST000842,AN001363::ATP,ATP,ug/100 mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ADENOSINE TRIPHOSPHATE; RefMet: ATP.
+ST000842,AN001363::NAD,NAD,ug/100 mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: BETA-NAD+; RefMet: NAD.
+ST000842,AN001363::Citric acid,Citric acid,ug/100 mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: CITRIC ACID; RefMet: Citric acid.
+ST000842,AN001363::NADP,NADP,ug/100 mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: COENZYME II; RefMet: NADP.
+ST000842,AN001363::Erythrose 4-phosphate,Erythrose 4-phosphate,ug/100 mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: D-ERYTHROSE 4-PHOSPHATE; RefMet: Erythrose 4-phosphate.
+ST000842,"AN001363::Fructose 1,6-bisphosphate","Fructose 1,6-bisphosphate",ug/100 mg,not_reported,metabolomics,"Metabolomics Workbench named metabolite. Reported name: D-FRUCTOSE, 1,6-BIS(DIHYDROGEN PHOSPHATE); RefMet: Fructose 1,6-bisphosphate."
+ST000842,AN001363::Dihydroxyacetone phosphate,Dihydroxyacetone phosphate,ug/100 mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: DIHYDROXYACETONE PHOSPHATE; RefMet: Dihydroxyacetone phosphate.
+ST000842,AN001363::FAD,FAD,ug/100 mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: FAD; RefMet: FAD.
+ST000842,AN001363::Glyceraldehyde 3-phosphate,Glyceraldehyde 3-phosphate,ug/100 mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: GLYCERALDEHYDE 3-PHOSPHATE; RefMet: Glyceraldehyde 3-phosphate.
+ST000842,AN001363::3-Phosphoglyceric acid,3-Phosphoglyceric acid,ug/100 mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: GLYCERATE 3-PHOSPHATE; RefMet: 3-Phosphoglyceric acid.
+ST000842,AN001363::Hypoxanthine,Hypoxanthine,ug/100 mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: HYPOXANTHINE; RefMet: Hypoxanthine.
+ST000842,AN001363::Lactic acid,Lactic acid,ug/100 mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: LACTIC ACID; RefMet: Lactic acid.
+ST000842,AN001363::Malic acid,Malic acid,ug/100 mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: MALIC ACID; RefMet: Malic acid.
+ST000842,AN001363::NADH,NADH,ug/100 mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: NADH; RefMet: NADH.
+ST000842,AN001363::Phosphoenolpyruvic acid,Phosphoenolpyruvic acid,ug/100 mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: PHOSPHOENOLPYRUVATE; RefMet: Phosphoenolpyruvic acid.
+ST000842,AN001363::Ribose 5-phosphate,Ribose 5-phosphate,ug/100 mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: RIBOSE PHOSPHATE; RefMet: Ribose 5-phosphate.
+ST000842,AN001363::Glucose 6-phosphate,Glucose 6-phosphate,ug/100 mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: ROBISON ESTER; RefMet: Glucose 6-phosphate.
+ST000842,AN001363::Sedoheptulose 7-phosphate,Sedoheptulose 7-phosphate,ug/100 mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SEDOHEPTULOSE 7-PHOSPHATE; RefMet: Sedoheptulose 7-phosphate.
+ST000842,AN001363::Sucrose,Sucrose,ug/100 mg,not_reported,metabolomics,Metabolomics Workbench named metabolite. Reported name: SUCROSE; RefMet: Sucrose.

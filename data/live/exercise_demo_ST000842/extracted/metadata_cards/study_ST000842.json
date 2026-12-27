@@ -1,0 +1,28 @@
+{
+  "human": true,
+  "match_class": "direct",
+  "mirage_flags": [],
+  "modalities": [
+    "metabolomics",
+    "exercise"
+  ],
+  "notes": "Live metadata imported from the Metabolomics Workbench REST API. Sample-level factors and quantitative data matrices were not persisted by this adapter. License: CC BY 4.0. Unique factor labels summarized: 8.",
+  "provenance": {
+    "publication_evidence": "source_provided",
+    "repository_row_keys": [
+      "ST000842::Metabolomics Workbench::ST000842::row-2"
+    ],
+    "representative_repository": {
+      "accession": "ST000842",
+      "repository": "Metabolomics Workbench"
+    },
+    "row_key": "ST000842",
+    "source": "data/live/exercise_demo_ST000842/normalized/publications.csv"
+  },
+  "repository_accession": "ST000842",
+  "repository_accessions": [
+    "ST000842"
+  ],
+  "study_id": "ST000842",
+  "title": "Muscle and plasma before and after exercise"
+}

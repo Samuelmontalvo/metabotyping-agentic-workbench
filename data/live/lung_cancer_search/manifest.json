@@ -1,0 +1,677 @@
+{
+  "counts": {
+    "current_title_search_candidates": 58,
+    "human_clinical_or_patient_derived_candidate_accessions": 29,
+    "human_in_vitro_core_accessions": 21,
+    "human_in_vitro_total_accessions": 23,
+    "human_risk_context_accessions": 1,
+    "provisional_clinical_review_groups_excluding_risk_context": 20,
+    "provisional_human_review_groups_including_risk_context": 21,
+    "rat_lung_cancer_structured_candidates": 0,
+    "rat_lung_without_oncology_evidence_near_misses": 14,
+    "rat_oncology_without_lung_evidence_near_misses": 4,
+    "rat_records_audited": 259,
+    "review_classes": {
+      "human_adjacent_false_positive": 1,
+      "human_in_vitro_cell": 21,
+      "human_in_vitro_cell_post_snapshot_factor_verified": 1,
+      "human_in_vitro_cell_project_metadata_only": 1,
+      "human_participant_or_patient_derived": 30,
+      "mouse_adjacent_false_positive": 3,
+      "mouse_lung_cancer_candidate_not_rat": 19,
+      "species_identity_unresolved_blocked": 1
+    },
+    "reviewed_records_total": 77,
+    "source_inclusive_core_candidates": 75,
+    "supplemental_post_snapshot_accessions": 1,
+    "supplemental_project_metadata_only_accessions": 1,
+    "supplemental_source_inclusive_candidates": 17
+  },
+  "generation_mode": "deterministic_offline_from_preserved_metadata",
+  "inputs": [
+    {
+      "path": "data/live/lung_cancer_search/mw_lung_cancer_studies.csv",
+      "role": "current_title_search_candidates",
+      "sha256": "8a4f0276c4ce82f9e9207adaaa461f76a74bbf551ed4e5940440fd45b9a6622e"
+    },
+    {
+      "path": "data/live/lung_cancer_search/provenance.json",
+      "role": "current_title_search_provenance",
+      "sha256": "df994cc4555e0b9d104161b6e084dcf6454521378ba4434a7a971db5ad751724"
+    },
+    {
+      "path": "data/live/lung_cancer_search/manual_metadata_evidence.json",
+      "role": "current_manual_metadata_evidence",
+      "sha256": "7f919fcc4043931df8e70157162ed1d52f1825cd5bc0f2bad74bcb96aa6850a9"
+    },
+    {
+      "path": "data/live/lung_cancer_search/current_supplemental_evidence.json",
+      "role": "current_supplemental_evidence",
+      "sha256": "223b2275013eba313c6da9b562375bf14879e3ae2a1b43e2bf6c2cf17751864e"
+    },
+    {
+      "path": "data/live/lung_cancer_search/rat_structured_audit.json",
+      "role": "current_structured_rat_audit",
+      "sha256": "d31913411a26c0ce486efed6f84fdd0526b5f7d60e1564a660cc25e61c28eed8"
+    },
+    {
+      "path": "data/live/mw_corpus_snapshot/study_summaries.json",
+      "role": "frozen_all_study_summaries",
+      "sha256": "7d608f4bd750f4b3eddbab9dd69ac85c968afad89bd1b84ad1727f463cce2311"
+    },
+    {
+      "path": "data/live/mw_corpus_snapshot/manifest.json",
+      "role": "frozen_snapshot_provenance",
+      "sha256": "2a16f18bd5a75d88ce79a4ae595a8f0008639c79dfd55ee054d87eae84e64952"
+    },
+    {
+      "path": "reports_live/cancer_activity/mw_cancer_exercise_screen.md",
+      "role": "prior_source_inclusive_appendix",
+      "sha256": "91484262d0ea0fe765a30e2e8f98d2b058303f5de5d7780fb0d86560ba55979f"
+    }
+  ],
+  "latest_source_retrieval_utc": "2026-09-06T17:24:55+00:00",
+  "limitations": [
+    "MW species, disease, and source values are submitter/repository metadata and may conflict.",
+    "The frozen all-study summaries predate this audit; missing current rat summaries are fetched individually and current title-keyword results provide a second title-search layer.",
+    "Records lacking both disease annotation and informative title/source text remain a recall gap.",
+    "Blank structured-index annotation values are retained and counted as coverage gaps, not converted to negative evidence.",
+    "Sample counts are MW sample rows, not participant or animal counts.",
+    "No sample-level factor rows or quantitative matrices were persisted by this audit.",
+    "A title hit is a candidate, not a reviewed lung-cancer study.",
+    "Homo sapiens includes human-derived cell lines and does not establish participants.",
+    "Project-only lung-cancer labels, uninformative titles, and missing annotations remain recall gaps.",
+    "MW sample-row counts are not participant or animal counts.",
+    "The 75-accession source-inclusive denominator is intentionally sensitive and includes adjudicated false positives.",
+    "ST000076 demonstrates that title/disease/source discovery can miss a lung-cancer project named only in project-level metadata.",
+    "ST005114 demonstrates that a pan-cancer title and post-snapshot release can evade lung-specific title discovery.",
+    "This report does not establish global absence of rat lung-cancer metabolomics studies."
+  ],
+  "outputs": [
+    {
+      "bytes": 50501,
+      "path": "data/live/lung_cancer_search/mw_lung_cancer_reviewed.csv",
+      "role": "reviewed_candidate_catalog",
+      "sha256": "be4600b07be55f7747c9c8b5ddde9844772500c506b04eaf3de9e0c7e5d30143"
+    },
+    {
+      "bytes": 8053,
+      "path": "data/live/lung_cancer_search/rat_near_misses.csv",
+      "role": "reviewed_rat_near_misses",
+      "sha256": "210f6bd2291d181985e95780b6882176f048c26f6e4a1df2d6715f77fbcfd2a1"
+    },
+    {
+      "bytes": 46687,
+      "path": "reports_live/lung_cancer/mw_lung_cancer_human_rat_report.md",
+      "role": "human_readable_report",
+      "sha256": "2c1b0abc19ad84c1e6fbed9f91eda9ab64b6398e88b118e0796e3d4d4fbdda5d"
+    }
+  ],
+  "retrievals": {
+    "current_supplemental_evidence_retrieved_utc": "2026-09-06T17:24:35+00:00",
+    "current_supplemental_records": [
+      {
+        "aggregate_factor_evidence": {
+          "factor_row_count": 123,
+          "factor_rows_with_blank_raw_data_value": 123,
+          "factor_rows_with_raw_data_filename": 0,
+          "factor_rows_without_raw_data_key": 0,
+          "lung_cancer_type_factor_row_count": 6,
+          "lung_cell_line_evidence": {
+            "A549": {
+              "derivation_counts": {
+                "local_sample_id_exact_or_numeric_suffix": 2
+              },
+              "row_count": 2
+            },
+            "NCI-H1299": {
+              "derivation_counts": {
+                "local_sample_id_exact_or_numeric_suffix": 2
+              },
+              "row_count": 2
+            },
+            "NCI-H441": {
+              "derivation_counts": {
+                "local_sample_id_exact_or_numeric_suffix": 2
+              },
+              "row_count": 2
+            }
+          },
+          "lung_cell_line_unresolved_row_count": 0,
+          "lung_cell_lines": [
+            "A549",
+            "NCI-H1299",
+            "NCI-H441"
+          ],
+          "sample_source_counts": {
+            "Cultured cells": 123
+          },
+          "species_counts": {
+            "not_reported": 123
+          }
+        },
+        "analyses": [
+          {
+            "analysis_id": "AN008703",
+            "analysis_summary": "None (Direct infusion) UNSPECIFIED ION MODE",
+            "analysis_type": "MS",
+            "chromatography_type": "None (Direct infusion)",
+            "ms_instrument_name": "Thermo Q Exactive Orbitrap",
+            "ms_instrument_type": "Orbitrap",
+            "study_id": "ST005114",
+            "units": "pmol"
+          }
+        ],
+        "availability": {
+          "interpretation_boundary": "Each probe records a nonempty 2xx response, empty 2xx response, exact HTTP error, timeout, or transport error. Probe failure is not converted to asset absence, and blank or absent factor raw_data fields (as recorded by the field-state counts) do not establish that raw files are globally absent.",
+          "named_metabolite_download": {
+            "content_length": "",
+            "content_type": "text/html; charset=UTF-8",
+            "final_url": "https://www.metabolomicsworkbench.org/data/data_table_output.php?STUDY_ID=ST005114&STUDY_TYPE=MS&RESULT_TYPE=1",
+            "first_byte_hex": "20",
+            "has_content": true,
+            "http_status": 200,
+            "last_modified": "",
+            "status": "available"
+          },
+          "structured_data_endpoint": {
+            "has_content": false,
+            "http_status": null,
+            "status": "timeout"
+          },
+          "supplementary_archive": {
+            "content_length": "2306149",
+            "content_type": "application/zip",
+            "final_url": "https://www.metabolomicsworkbench.org/studydownload/ST005114_SUPPLEMENTARY.zip",
+            "first_byte_hex": "50",
+            "has_content": true,
+            "http_status": 200,
+            "last_modified": "Tue, 25 Aug 2026 17:20:15 GMT",
+            "status": "available"
+          }
+        },
+        "discovery_basis": "reviewer-nominated post-snapshot accession plus current structured metadata and aggregate factor verification",
+        "inclusion_status": "supplemental_candidate_requires_human_review",
+        "missing_or_unknown_evidence": {
+          "analysis_fields_not_reported": [
+            "ion_source"
+          ],
+          "factor_species": "not reported in 123 of 123 factor rows; Homo sapiens comes from the summary",
+          "post_snapshot_discovery_universe": "not preserved by this targeted supplement refresher",
+          "raw_file_availability": "unknown/incomplete; observed 0 nonblank, 123 blank, and 0 absent raw_data field(s) across 123 factor rows; this metadata-only probe does not establish repository-wide absence"
+        },
+        "response_checksums_sha256": {
+          "analysis": "90db78ded83f866114fb8dbf108481efdef99d113bf4027bbe5fad5fcbe5e06f",
+          "disease": "18a7618e319464c60b7597d94f90d7be5435fa7a425db4f83fcf91fced3f6b4a",
+          "factors": "39c588b2776f3dff29bdc40ea5b2b4494df96948a93bfa0a20530c2210b417b3",
+          "source": "f4b3a36388d6f88019877f70500b244cb72869fc3a1a7300d57bcb73ab6c7698",
+          "summary": "61420d8280cc6efc9d9cc339983a89fcba35a9fff4764f344e71d8bd6763f892"
+        },
+        "review_class": "human_in_vitro_cell_post_snapshot_factor_verified",
+        "review_questions": [
+          "Confirm the lung-line assignments and whether all six rows are biological or technical replicates.",
+          "Determine whether raw instrument files exist despite blank or absent factor raw_data fields.",
+          "Keep this cultured-cell evidence separate from human-participant cohorts."
+        ],
+        "source_urls": {
+          "analysis": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST005114/analysis",
+          "disease": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST005114/disease",
+          "factors": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST005114/factors",
+          "named_metabolite_download": "https://www.metabolomicsworkbench.org/data/data_table_output.php?STUDY_ID=ST005114&STUDY_TYPE=MS&RESULT_TYPE=1",
+          "project_doi": "https://doi.org/10.21228/M8X29C",
+          "source": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST005114/source",
+          "structured_data": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST005114/data",
+          "study_page": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST005114",
+          "summary": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST005114/summary",
+          "supplementary_archive": "https://www.metabolomicsworkbench.org/studydownload/ST005114_SUPPLEMENTARY.zip"
+        },
+        "structured_context": {
+          "disease_values": [
+            "Cancer"
+          ],
+          "sample_sources": [
+            "Cancer cells"
+          ]
+        },
+        "study_id": "ST005114",
+        "summary": {
+          "analysis_type": "MS(Dir. Inf.)",
+          "license": "CC BY 4.0",
+          "number_of_samples": "123",
+          "release_date": "2026-08-27",
+          "species": "Homo sapiens",
+          "study_id": "ST005114",
+          "study_title": "Lipidomes of 59 human cancer cell lines across 11 cancer types plus 3 immortalised reference lines"
+        }
+      }
+    ],
+    "external_followup_urls_not_checksum_bound": {
+      "ST001527": [
+        "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST001527",
+        "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002548/mwtab/json",
+        "https://pubmed.ncbi.nlm.nih.gov/33882406/"
+      ],
+      "ST004375": [
+        "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST004375",
+        "https://aacrjournals.org/cancerdiscovery/article/7/7/694/6001/A-Combined-PD-1-C5a-Blockade-Synergistically",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6521201/"
+      ]
+    },
+    "frozen_snapshot_retrieved_utc": "2026-08-24T04:29:22+00:00",
+    "manual_metadata_evidence_records": [
+      {
+        "analysis_ids": [
+          "AN000121",
+          "AN000122"
+        ],
+        "analysis_index_url": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST000076/analysis",
+        "claims": {
+          "cell_line": {
+            "field_value_sha256": "5fcc318b6fd6824261ac1c2964fd49e05b6f30b182a34965234986deb8108020",
+            "source_locators": [
+              {
+                "analysis_id": "AN000121",
+                "field": "GENOTYPE_STRAIN",
+                "section": "SUBJECT",
+                "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN000121/mwtab/json"
+              },
+              {
+                "analysis_id": "AN000122",
+                "field": "GENOTYPE_STRAIN",
+                "section": "SUBJECT",
+                "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN000122/mwtab/json"
+              }
+            ],
+            "value": "A549"
+          },
+          "project_title": {
+            "field_value_sha256": "24d808c693cde1c036abd24d1d3169224260770ab40f19a44c345749de1ad5e6",
+            "source_locators": [
+              {
+                "analysis_id": "AN000121",
+                "field": "PROJECT_TITLE",
+                "section": "PROJECT",
+                "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN000121/mwtab/json"
+              },
+              {
+                "analysis_id": "AN000122",
+                "field": "PROJECT_TITLE",
+                "section": "PROJECT",
+                "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN000122/mwtab/json"
+              }
+            ],
+            "value": "CESB Lung Cancer Project"
+          },
+          "subject_species": {
+            "field_value_sha256": "186455ade807ca3fbf75535f1931939b270092a77de6ca85349a4d36095a4a1b",
+            "source_locators": [
+              {
+                "analysis_id": "AN000121",
+                "field": "SUBJECT_SPECIES",
+                "section": "SUBJECT",
+                "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN000121/mwtab/json"
+              },
+              {
+                "analysis_id": "AN000122",
+                "field": "SUBJECT_SPECIES",
+                "section": "SUBJECT",
+                "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN000122/mwtab/json"
+              }
+            ],
+            "value": "Homo sapiens"
+          },
+          "subject_type": {
+            "field_value_sha256": "9b28d8e88a9d228e500048e3af955a6038a15b53ee434c3b1c62ab5ea3e3651d",
+            "source_locators": [
+              {
+                "analysis_id": "AN000121",
+                "field": "SUBJECT_TYPE",
+                "section": "SUBJECT",
+                "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN000121/mwtab/json"
+              },
+              {
+                "analysis_id": "AN000122",
+                "field": "SUBJECT_TYPE",
+                "section": "SUBJECT",
+                "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN000122/mwtab/json"
+              }
+            ],
+            "value": "cell culture"
+          }
+        },
+        "evidence_role": "project_and_human_cell_line_classification",
+        "safe_metadata_sha256": "dd8dd804475ed37e0e48cdf22ea8d2821273fb45c0280b3b55e38f5423674b12",
+        "study_id": "ST000076"
+      },
+      {
+        "analysis_ids": [
+          "AN002548",
+          "AN002549"
+        ],
+        "analysis_index_url": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST001527/analysis",
+        "claims": {
+          "ex_vivo_collection_context": {
+            "evidence_excerpt": "placed into 1mL 13C labeled glucose medium; incubated ... for 24h",
+            "full_field_value_sha256": "e81324dfd0594b97a0c3626b204848fd2561a39d02285df04ca09062676e5f46",
+            "source_locators": [
+              {
+                "analysis_id": "AN002548",
+                "field": "COLLECTION_SUMMARY",
+                "section": "COLLECTION",
+                "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002548/mwtab/json"
+              },
+              {
+                "analysis_id": "AN002549",
+                "field": "COLLECTION_SUMMARY",
+                "section": "COLLECTION",
+                "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002549/mwtab/json"
+              }
+            ],
+            "value": "tissue placed in labeled-glucose medium and incubated for 24 hours"
+          },
+          "isotope_context": {
+            "evidence_excerpt": "13C-glucose enrichment",
+            "full_field_value_sha256": "ce37c3c9dd55885c660453a3d57b056cc245aa7b1c4a172018662e5c036f15f2",
+            "source_locators": [
+              {
+                "analysis_id": "AN002548",
+                "field": "STUDY_SUMMARY",
+                "section": "STUDY",
+                "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002548/mwtab/json"
+              },
+              {
+                "analysis_id": "AN002549",
+                "field": "STUDY_SUMMARY",
+                "section": "STUDY",
+                "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002549/mwtab/json"
+              }
+            ],
+            "value": "13C-glucose enrichment"
+          },
+          "repository_sample_type": {
+            "field_value_sha256": "3a77e573271e4d73bb2bf78a125666ce8efc2e6b600b82a711ed1f208d116909",
+            "source_locators": [
+              {
+                "analysis_id": "AN002548",
+                "field": "SAMPLE_TYPE",
+                "section": "COLLECTION",
+                "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002548/mwtab/json"
+              },
+              {
+                "analysis_id": "AN002549",
+                "field": "SAMPLE_TYPE",
+                "section": "COLLECTION",
+                "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002549/mwtab/json"
+              }
+            ],
+            "value": "Tumor cells"
+          },
+          "study_context": {
+            "evidence_excerpt": "fresh, patient-derived non-small cell lung cancer (NSCLC) core biopsies; before initial treatment",
+            "full_field_value_sha256": "ce37c3c9dd55885c660453a3d57b056cc245aa7b1c4a172018662e5c036f15f2",
+            "source_locators": [
+              {
+                "analysis_id": "AN002548",
+                "field": "STUDY_SUMMARY",
+                "section": "STUDY",
+                "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002548/mwtab/json"
+              },
+              {
+                "analysis_id": "AN002549",
+                "field": "STUDY_SUMMARY",
+                "section": "STUDY",
+                "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002549/mwtab/json"
+              }
+            ],
+            "value": "patient-derived NSCLC core biopsies collected before initial treatment"
+          }
+        },
+        "evidence_role": "patient_derived_pre_treatment_ex_vivo_context",
+        "safe_metadata_sha256": "4ec3fb390d7311154aed70b723f8b15e21260e25a538385b9f1bff0753e5cc81",
+        "study_id": "ST001527"
+      },
+      {
+        "analysis_ids": [
+          "AN003471"
+        ],
+        "analysis_index_url": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST002120/analysis",
+        "claims": {
+          "project_reported_patient_count": {
+            "evidence_excerpt": "metabolic profiling of 227 tissue samples from 79 lung cancer patients",
+            "full_field_value_sha256": "d921a8ffbdb1454e888c8f92ecfbf7f7a9cad35394f7094f329b04fc2bd3a27e",
+            "source_locators": [
+              {
+                "analysis_id": "AN003471",
+                "field": "PROJECT_SUMMARY",
+                "section": "PROJECT",
+                "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN003471/mwtab/json"
+              }
+            ],
+            "value": 79
+          },
+          "project_reported_tissue_sample_count": {
+            "evidence_excerpt": "metabolic profiling of 227 tissue samples from 79 lung cancer patients",
+            "full_field_value_sha256": "d921a8ffbdb1454e888c8f92ecfbf7f7a9cad35394f7094f329b04fc2bd3a27e",
+            "source_locators": [
+              {
+                "analysis_id": "AN003471",
+                "field": "PROJECT_SUMMARY",
+                "section": "PROJECT",
+                "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN003471/mwtab/json"
+              }
+            ],
+            "value": 227
+          }
+        },
+        "evidence_role": "project_reported_sample_and_patient_counts",
+        "safe_metadata_sha256": "c776b594d65032c8b80e641f836351cc2329fe5b640bfa3f9906b0106f3d49f6",
+        "study_id": "ST002120"
+      },
+      {
+        "analysis_ids": [
+          "AN007310",
+          "AN007311"
+        ],
+        "analysis_index_url": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST004375/analysis",
+        "claims": {
+          "repository_collection_context": {
+            "evidence_excerpt": "393P epithelial cells were cultured",
+            "full_field_value_sha256": "046c9cf35b47c60bd4ba4342e61a231d10125ecdecec775cac31bd71a41b3679",
+            "source_locators": [
+              {
+                "analysis_id": "AN007310",
+                "field": "COLLECTION_SUMMARY",
+                "section": "COLLECTION",
+                "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN007310/mwtab/json"
+              },
+              {
+                "analysis_id": "AN007311",
+                "field": "COLLECTION_SUMMARY",
+                "section": "COLLECTION",
+                "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN007311/mwtab/json"
+              }
+            ],
+            "value": "393P epithelial cells"
+          },
+          "repository_model_context": {
+            "evidence_excerpt": "393P syngeneic model of radioresistant lung cancer",
+            "full_field_value_sha256": "121605868dd69b99ae245d6e1d3acedcf9252d7831865c9b9308b34c9ca31b02",
+            "source_locators": [
+              {
+                "analysis_id": "AN007310",
+                "field": "STUDY_SUMMARY",
+                "section": "STUDY",
+                "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN007310/mwtab/json"
+              },
+              {
+                "analysis_id": "AN007311",
+                "field": "STUDY_SUMMARY",
+                "section": "STUDY",
+                "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN007311/mwtab/json"
+              }
+            ],
+            "value": "393P syngeneic model"
+          },
+          "repository_subject_species": {
+            "field_value_sha256": "186455ade807ca3fbf75535f1931939b270092a77de6ca85349a4d36095a4a1b",
+            "source_locators": [
+              {
+                "analysis_id": "AN007310",
+                "field": "SUBJECT_SPECIES",
+                "section": "SUBJECT",
+                "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN007310/mwtab/json"
+              },
+              {
+                "analysis_id": "AN007311",
+                "field": "SUBJECT_SPECIES",
+                "section": "SUBJECT",
+                "source_url": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN007311/mwtab/json"
+              }
+            ],
+            "value": "Homo sapiens"
+          }
+        },
+        "evidence_role": "repository_species_identity_concern",
+        "safe_metadata_sha256": "090d995c3f98a7e8fce6a42de0dd238db976d197d1f004638fe70523289f8648",
+        "study_id": "ST004375"
+      }
+    ],
+    "manual_metadata_evidence_retrieved_utc": "2026-09-06T17:22:18+00:00",
+    "rat_current_summary_supplements": [
+      {
+        "analysis_type": "LC-MS",
+        "number_of_samples": "4",
+        "release_date": "2026-09-02",
+        "response_sha256": "8ab3e6749410b477bd7e6540aba35065b959711940cdb43042d664c133b7189d",
+        "source_url": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST005014/summary",
+        "species": "Rattus norvegicus",
+        "status": "ok",
+        "study_id": "ST005014",
+        "study_title": "Platelet-Engineered AAV Gene Therapy Targets Myocardial CD36 and Reprograms Fatty Acid Metabolism for Heart Regeneration and Repair"
+      },
+      {
+        "analysis_type": "LC-MS",
+        "number_of_samples": "30",
+        "release_date": "2026-09-04",
+        "response_sha256": "2dd2afe942fee4a00e46cccb4739fd47758acea158856fe7a843cbb73defead0",
+        "source_url": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST005086/summary",
+        "species": "Rattus norvegicus",
+        "status": "ok",
+        "study_id": "ST005086",
+        "study_title": "Accelerated intra-plasma metabolism drives species-selective lysophosphatidylcholine depletion after cardiac arrest: targeted quantification of PC, LPC, LPA, FFA, and choline metabolites in rat plasma"
+      }
+    ],
+    "rat_live_response_checksums_sha256": {
+      "disease": "c3180a883744730541967a9fda2388ddc80d1f891530b9da84cae88fbb347360",
+      "source": "bfa12eb89ef21bbe26bf9686e9934b053a22bf0427c49b1548e2e6a9638602c7",
+      "species": "d5a4bd5ef3a94fec1d7535d5b4c00ed9ef3672ef88c39cc932bfddaaa4f7f09d"
+    },
+    "rat_structured_audit_retrieved_utc": "2026-09-06T17:24:55+00:00",
+    "rat_structured_source_urls": {
+      "disease": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST/disease",
+      "source": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST/source",
+      "species": "https://www.metabolomicsworkbench.org/rest/study/study_id/ST/species"
+    },
+    "supplemental_project_metadata_evidence": {
+      "manual_evidence_artifact": "data/live/lung_cancer_search/manual_metadata_evidence.json",
+      "project_title": "CESB Lung Cancer Project",
+      "retrieved_at_utc": "2026-09-06T17:22:18+00:00",
+      "study_id": "ST000076"
+    },
+    "title_query_expressions": [
+      {
+        "endpoint": "https://www.metabolomicsworkbench.org/rest/study/study_title/lung%20cancer/summary",
+        "keyword": "lung cancer",
+        "reported_hits": 49,
+        "response_sha256": "9b350244a46ee07bf6c5aef41dfd50b96254f94201bced9281edfd188d8e7398",
+        "status": "ok"
+      },
+      {
+        "endpoint": "https://www.metabolomicsworkbench.org/rest/study/study_title/lung%20adenocarcinoma/summary",
+        "keyword": "lung adenocarcinoma",
+        "reported_hits": 3,
+        "response_sha256": "0917bac4837bdf4ff840489188b28781f7979844ae33263a154724b122660c63",
+        "status": "ok"
+      },
+      {
+        "endpoint": "https://www.metabolomicsworkbench.org/rest/study/study_title/lung%20carcinoma/summary",
+        "keyword": "lung carcinoma",
+        "reported_hits": 0,
+        "response_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "status": "no_hits"
+      },
+      {
+        "endpoint": "https://www.metabolomicsworkbench.org/rest/study/study_title/non-small%20cell%20lung/summary",
+        "keyword": "non-small cell lung",
+        "reported_hits": 16,
+        "response_sha256": "49a2206e3549419dcb176af97b064663b1b5ca22e758c6ea2372a648c944884d",
+        "status": "ok"
+      },
+      {
+        "endpoint": "https://www.metabolomicsworkbench.org/rest/study/study_title/NSCLC/summary",
+        "keyword": "NSCLC",
+        "reported_hits": 13,
+        "response_sha256": "ff1bf6a2f55a2cffab97420eb010ae2df01de6e2c1dd89a09568fd39ae24eb28",
+        "status": "ok"
+      },
+      {
+        "endpoint": "https://www.metabolomicsworkbench.org/rest/study/study_title/lung%20tumor/summary",
+        "keyword": "lung tumor",
+        "reported_hits": 3,
+        "response_sha256": "f20ab3b67c533a1ec0a98529a2d688a67868016704f635ddda0373d8e95c0df7",
+        "status": "ok"
+      },
+      {
+        "endpoint": "https://www.metabolomicsworkbench.org/rest/study/study_title/lung%20neoplasm/summary",
+        "keyword": "lung neoplasm",
+        "reported_hits": 0,
+        "response_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "status": "no_hits"
+      }
+    ],
+    "title_search_retrieved_utc": "2026-09-06T17:21:46+00:00"
+  },
+  "review_gates": [
+    "Do not interpret MW sample rows as participant or animal counts.",
+    "Do not sum accession families without proving cohort and specimen independence.",
+    "Keep human participants, patient-derived ex-vivo material, cell lines, mouse, and rat separate.",
+    "Resolve ST004375 species identity and ST002120 row-count discrepancy before analysis.",
+    "Human approval is required before variable mapping, effect pooling, or harmonization."
+  ],
+  "schema_version": "mw-lung-cancer-human-rat-report-1.2",
+  "scope": "Metabolomics Workbench lung-cancer evidence in human clinical/patient-derived, human in-vitro, and rat lanes; mouse is reported separately to prevent conflation.",
+  "software": {
+    "manual_metadata_refresh": {
+      "path": "scripts/fetch_mw_lung_cancer_manual_evidence.py",
+      "sha256": "422c4eedd7d254a6c1306c7b8d8282c666077a4eb007c7df1cd2732b0fcf4894"
+    },
+    "rat_audit": {
+      "path": "scripts/audit_mw_lung_cancer.py",
+      "sha256": "2637b38189cebd3cfd1634ee8783f12fe755e5da233639e5a2afd84ce69db3b5"
+    },
+    "report_builder": {
+      "path": "scripts/build_mw_lung_cancer_report.py",
+      "sha256": "bf7da411c491c26eb933b179867d4acf0695b481ef763e9da54d40da6f0977e1"
+    },
+    "supplement_refresh": {
+      "path": "scripts/fetch_mw_lung_cancer_supplements.py",
+      "sha256": "762085ff5056e6d1575d51c98d729d7363d6e74bf4943f50b8ea72801937499d"
+    },
+    "title_refresh": {
+      "path": "scripts/fetch_mw_lung_cancer_candidates.py",
+      "sha256": "ed0f95b59dd4bb98fc6394f3348edbc79f2b68e19ce5af94ea98f513c4887745"
+    }
+  },
+  "validation": {
+    "all_mw_row_counts_labeled_as_sample_rows": true,
+    "core_candidate_partition_disjoint_and_complete": true,
+    "current_title_set_is_subset_of_source_inclusive_core": true,
+    "manual_claims_have_field_locators_and_digests": true,
+    "mouse_kept_separate_from_rat": true,
+    "post_snapshot_record_kept_outside_core_denominator": true,
+    "rat_audit_input_checksums_match_current_inputs": true,
+    "rat_candidate_and_near_miss_lanes_are_disjoint": true,
+    "supplemental_factor_identity_rows_resolve_without_unknowns": true,
+    "supplemental_project_record_kept_outside_core_denominator": true
+  }
+}

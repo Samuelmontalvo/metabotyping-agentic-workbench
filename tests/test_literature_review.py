@@ -12,6 +12,7 @@ from pathlib import Path
 
 from metabotyping_agentic.discovery.criteria import define_inclusion_criteria
 from metabotyping_agentic.discovery.literature_review import (
+    build_escalations,
     dedupe_records,
     records_from_publications,
     review_literature,
@@ -359,6 +360,24 @@ class ScreeningTests(unittest.TestCase):
         self.assertEqual(row["species_basis"], "structured_field")
         self.assertEqual(row["screen_class"], "direct_human_exercise")
         self.assertEqual(row["accessions_in_record_text"], "metabolights:MTBLS1234")
+
+    def test_structured_record_without_human_status_is_uncertain_not_irrelevant(self):
+        def screen(human):
+            publication = PublicationRecord(
+                study_id="SYN-2", title="Synthetic study", human=human, exercise=True, metabolomics=True
+            )
+            return screen_record(records_from_publications([publication])[0], self.criteria)
+
+        undocumented = screen(None)
+        self.assertEqual(undocumented["human_evidence"], "unknown:structured_field")
+        self.assertEqual(undocumented["screen_class"], "screening_uncertain_insufficient_text")
+        self.assertEqual(undocumented["review_status"], "requires_human_review")
+        self.assertIn("uncertain_reason=human_status_not_documented", undocumented["screen_basis"])
+        self.assertIn("human", build_escalations([undocumented], None)[0]["reason"])
+
+        documented = screen(False)
+        self.assertEqual(documented["human_evidence"], "no:structured_field")
+        self.assertEqual(documented["screen_class"], "non_relevant_context")
 
 
 class ReviewAndReportTests(unittest.TestCase):

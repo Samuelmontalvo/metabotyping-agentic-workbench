@@ -26,6 +26,10 @@ from collections import Counter
 from datetime import UTC, datetime
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+
+from metabotyping_agentic.species import human_status_from_species  # noqa: E402
+
 MW_REST = "https://www.metabolomicsworkbench.org/rest/study/study_id/{sid}/{scope}"
 OUT_DIR = Path("data/live")
 
@@ -403,7 +407,7 @@ def derive_record(sid: str):
 
     title = summary.get("study_title", "unknown")
     species = (summary.get("species") or "").strip()
-    is_human = species.lower() == "homo sapiens"
+    human = human_status_from_species(species)
     n_samples = int((summary.get("number_of_samples") or "0").split()[0] or 0)
 
     # --- sample-level evidence from factors ---
@@ -489,7 +493,7 @@ def derive_record(sid: str):
         "title": title,
         "doi": "",
         "pmid": "",
-        "human": "true" if is_human else "false",
+        "human": "unknown" if human is None else str(human).lower(),
         "exercise": "true" if exercise else "false",
         "actigraphy": "true" if actigraphy else "false",
         "metabolomics": "true",

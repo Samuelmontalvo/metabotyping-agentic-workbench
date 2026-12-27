@@ -68,10 +68,44 @@ def to_plain(value: Any) -> Any:
     return value
 
 
+# What source records hold when nobody filled a field in.
+_UNSTATED_VALUES = frozenset(
+    {
+        "",
+        "-",
+        "n/a",
+        "na",
+        "none",
+        "unknown",
+        "unspecified",
+        "not_reported",
+        "not_available",
+        "not_applicable",
+    }
+)
+
+
+def is_stated(value: Any) -> bool:
+    """Return whether a source field says something, not a null, blank, or placeholder."""
+
+    return str(value).strip().lower().replace(" ", "_") not in _UNSTATED_VALUES
+
+
 def parse_bool(value: Any) -> bool:
     if isinstance(value, bool):
         return value
     return str(value).strip().lower() in {"1", "true", "yes", "y"}
+
+
+def parse_optional_bool(value: Any) -> bool | None:
+    """Return a stated boolean, or ``None`` when the cell is blank or states neither.
+
+    Use this where "not documented" must stay distinct from "documented as false".
+    """
+
+    if parse_bool(value):
+        return True
+    return False if str(value).strip().lower() in {"0", "false", "no", "n"} else None
 
 
 def parse_int(value: Any) -> int | None:

@@ -1,8 +1,19 @@
+import ast
+import inspect
+import re
 import tempfile
 import unittest
 from pathlib import Path
 
+from metabotyping_agentic.discovery.gene_metabolite_evidence import _STATUS_INTERPRETATION
+from metabotyping_agentic.discovery.literature_review import _evidence_tier
+from metabotyping_agentic.evaluation.benchmark import METRIC_NAMES
+from metabotyping_agentic.evaluation.quality_scoring import SCOPE_STATUSES
+from metabotyping_agentic.harmonization.crosswalk import CONSTRUCT_CAVEATS
+from metabotyping_agentic.knowledge.source_registry import build_retrieval_plan, supported_lanes
 from scripts.evaluate_skills import (
+    AGENT_ROOTS,
+    EXPECTED_CANONICAL_AGENT_NAMES,
     _contract_fingerprint,
     _is_normalized_agent_slug,
     _load_claude_agent,
@@ -246,6 +257,86 @@ platforms = ["codex", "claude"]
                 for issue in issues
             )
         )
+
+
+def _contract_bodies(name):
+    """Return one agent's contract text as each host loads it."""
+
+    _, claude, _ = _load_claude_agent(AGENT_ROOTS["claude"] / f"{name}.md")
+    _, codex, _ = _load_codex_agent(AGENT_ROOTS["codex"] / f"{name}.toml")
+    return {"claude": claude, "codex": codex}
+
+
+def _returned_labels(function):
+    """Return every string literal a function returns, including conditional branches."""
+
+    labels = set()
+    for node in ast.walk(ast.parse(inspect.getsource(function))):
+        if not isinstance(node, ast.Return):
+            continue
+        value = node.value
+        for branch in (value.body, value.orelse) if isinstance(value, ast.IfExp) else (value,):
+            if not isinstance(branch, ast.Constant):
+                raise AssertionError(f"{function.__name__} returns a label this test cannot read")
+            labels.add(branch.value)
+    return labels
+
+
+class AgentContractsMatchCodeTests(unittest.TestCase):
+    """Fail when code gains a state or rule that its agent contract never mentions.
+
+    The structural checks score headings and guardrail words, so a contract that
+    describes retired behavior still scores 1.0. These read the values from code.
+    """
+
+    def test_contracts_name_every_state_the_code_emits(self):
+        plan = build_retrieval_plan(supported_lanes()[:1])
+        missing_lane_kinds = {key for key in plan if key.endswith("_lanes")} - {
+            "requested_lanes",
+            "covered_lanes",
+            "missing_lanes",
+        }
+        expected = {
+            "dataset-readiness-reviewer": set(SCOPE_STATUSES),
+            "benchmark-agent": set(METRIC_NAMES),
+            "gene-metabolite-association-auditor": set(_STATUS_INTERPRETATION),
+            "literature-evidence-appraiser": _returned_labels(_evidence_tier),
+            "source-registry-librarian": missing_lane_kinds,
+            "multi-source-orchestrator": missing_lane_kinds,
+        }
+        for agent, labels in expected.items():
+            self.assertGreaterEqual(len(labels), 3, f"no labels were read from code for {agent}")
+            for host, body in _contract_bodies(agent).items():
+                with self.subTest(agent=agent, host=host):
+                    self.assertEqual({label for label in labels if f"`{label}`" not in body}, set())
+
+    def test_mapping_contracts_name_every_construct_caveat(self):
+        pairs = [(common, source) for common, sources in CONSTRUCT_CAVEATS.items() for source in sources]
+        self.assertTrue(pairs)
+        for agent in ("variable-crosswalk", "harmonization-skeptic"):
+            for host, body in _contract_bodies(agent).items():
+                words = set(re.findall(r"[a-z0-9_]+", body.lower()))
+                for common, source in pairs:
+                    with self.subTest(agent=agent, host=host, common=common, source=source):
+                        self.assertLessEqual({common, source}, words)
+
+    def test_every_canonical_contract_labels_its_four_clauses(self):
+        clauses = ("Input contract", "Output contract", "Decision rules", "Review boundary")
+        for agent in sorted(EXPECTED_CANONICAL_AGENT_NAMES):
+            for host, body in _contract_bodies(agent).items():
+                for clause in clauses:
+                    with self.subTest(agent=agent, host=host, clause=clause):
+                        self.assertEqual(len(re.findall(rf"^{clause}:", body, re.MULTILINE)), 1)
+
+    def test_deprecated_aliases_keep_the_canonical_tool_scope(self):
+        # Parity ignores frontmatter, so an alias could regain tools its canonical role gave up.
+        registry, _ = load_agent_alias_registry()
+        self.assertTrue(registry["aliases"])
+        for row in registry["aliases"]:
+            with self.subTest(alias=row["alias"]):
+                alias, _, _ = _load_claude_agent(AGENT_ROOTS["claude"] / f"{row['alias']}.md")
+                canonical, _, _ = _load_claude_agent(AGENT_ROOTS["claude"] / f"{row['canonical']}.md")
+                self.assertEqual(alias.get("tools"), canonical.get("tools"))
 
 
 if __name__ == "__main__":

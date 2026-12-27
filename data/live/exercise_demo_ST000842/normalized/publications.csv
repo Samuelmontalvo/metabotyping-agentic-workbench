@@ -1,0 +1,2 @@
+study_id,title,doi,pmid,human,exercise,actigraphy,metabolomics,genetics,cpet,body_composition,diet,repository_accession,notes
+ST000842,Muscle and plasma before and after exercise,not_reported,not_reported,True,True,False,True,False,False,False,False,ST000842,Live metadata imported from the Metabolomics Workbench REST API. Sample-level factors and quantitative data matrices were not persisted by this adapter. License: CC BY 4.0. Unique factor labels summarized: 8.

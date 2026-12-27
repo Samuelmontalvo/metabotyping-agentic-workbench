@@ -1,0 +1,2 @@
+study_id,repository,accession,public_status,has_metadata,has_codebook,has_data_files,assay_platform,sample_matrix,biospecimen_timing,sample_size,modalities
+ST000842,Metabolomics Workbench,ST000842,public,True,True,True,MS HILIC QTOF; MS Reversed phase QTOF; MS Reversed phase Triple TOF; MS Reversed phase Triple quadrupole,Blood,Sample type:Muscles; Sample type:Plasma; Sample type:Pooled sample; Visit #:1; Visit #:4; Visit #:5; Visit #:Pooled muscles; Visit #:Pooled plasma,62,metabolomics;exercise
